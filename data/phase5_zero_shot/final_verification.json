@@ -1,0 +1,77 @@
+{
+  "phase": "phase5_zero_shot",
+  "created_at_utc": "2026-12-08T16:55:36Z",
+  "manifest_sha256": "e9e27e042136f969f1d582479a5c762bf1f7ea3be97eaa3345be27300c93952e",
+  "checks_sha256": "50f6d08e8186adf5a695636b17a482774321a7629cc57135c1a723e518a34654",
+  "overall_status": "pass",
+  "outputs": {
+    "label": "outputs",
+    "n_files": 15,
+    "missing": [],
+    "size_mismatch": [],
+    "hash_mismatch": [],
+    "passed": true
+  },
+  "figures": {
+    "label": "figures",
+    "n_files": 11,
+    "missing": [],
+    "size_mismatch": [],
+    "hash_mismatch": [],
+    "passed": true
+  },
+  "code": {
+    "label": "code",
+    "n_files": 16,
+    "missing": [],
+    "size_mismatch": [],
+    "hash_mismatch": [],
+    "passed": true
+  },
+  "baseline_phase1_4": {
+    "n_files": 415,
+    "missing": [],
+    "modified": [],
+    "passed": true
+  },
+  "report": {
+    "exists": true,
+    "n_sections": 13,
+    "sections": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "has_13_sections": true,
+    "mentions_zs1": true,
+    "mentions_zs2": true,
+    "mentions_contamination": true,
+    "mentions_softmax": true,
+    "mentions_bootstrap": true
+  },
+  "required_outputs": {
+    "missing": [],
+    "n_required": 8
+  },
+  "checks": {
+    "overall_status": "pass",
+    "n_passed": 12,
+    "n_checks": 12
+  },
+  "structure": {
+    "metrics_rows": 2,
+    "prediction_rows": 5866,
+    "n_figures": 11,
+    "ok": true
+  }
+}

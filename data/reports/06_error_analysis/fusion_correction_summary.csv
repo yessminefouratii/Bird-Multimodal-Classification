@@ -1,0 +1,3 @@
+comparison,corrections,corrections_other_branch_correct,corrections_both_branches_wrong,regressions,regressions_other_branch_correct,regressions_both_branches_wrong,net_corrections
+F2 vs Text-only E2,114,65,49,77,6,71,37
+F2 vs Image-only,426,377,49,70,6,64,356

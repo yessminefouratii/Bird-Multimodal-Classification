@@ -1,0 +1,100 @@
+{
+  "metric": "f1_macro_validation",
+  "rule": {
+    "gain_minimum_points": 1.0,
+    "seeds_above_required": 2,
+    "n_seeds": 3,
+    "strict_degradation_max_points": 2.0,
+    "strict_metric": "f1_macro_present_classes",
+    "simplicity": "F2 prefere a F3 si l'ecart moyen est inferieur a 1 point"
+  },
+  "reference_F1": {
+    "alpha_image": 0.25,
+    "alpha_text": 0.75,
+    "metrics": {
+      "n": 1328,
+      "accuracy": 0.7379518072289156,
+      "precision_macro": 0.7537402227402227,
+      "recall_macro": 0.7385978835978836,
+      "f1_macro": 0.7369266109626997,
+      "f1_weighted": 0.7361622960124432,
+      "top3_accuracy": 0.8930722891566265,
+      "top5_accuracy": 0.9292168674698795
+    },
+    "strict_metrics_macro_present": {
+      "n": 369,
+      "accuracy": 0.7235772357723578,
+      "precision_macro": 0.6857142857142857,
+      "recall_macro": 0.6994821569289654,
+      "f1_macro": 0.6668362960916153,
+      "f1_weighted": 0.7140171556838223,
+      "top3_accuracy": 0.8672086720867209,
+      "top5_accuracy": 0.8997289972899729
+    }
+  },
+  "challengers": {
+    "F2": {
+      "mean_val_f1_macro": 0.7489892928112593,
+      "gain_vs_F1": 0.01206268184855952,
+      "gain_points": 1.206268184855952,
+      "seeds_above_F1": 3,
+      "n_seeds": 3,
+      "strict_macro_present_mean": 0.65900372881421,
+      "strict_drop_vs_F1": 0.007832567277405333,
+      "strict_drop_points": 0.7832567277405333,
+      "gate": null,
+      "passes": true
+    },
+    "F3": {
+      "mean_val_f1_macro": 0.6725414916861121,
+      "gain_vs_F1": -0.06438511927658763,
+      "gain_points": -6.438511927658763,
+      "seeds_above_F1": 0,
+      "n_seeds": 3,
+      "strict_macro_present_mean": 0.6066818141199434,
+      "strict_drop_vs_F1": 0.06015448197167195,
+      "strict_drop_points": 6.015448197167195,
+      "gate": {
+        "mean_gate_mean": 0.004760122935598095,
+        "mean_gate_std": 0.019701323268236592,
+        "stable": false
+      },
+      "passes": false
+    }
+  },
+  "selected": "F2",
+  "selected_seed": 44,
+  "selected_alpha_image": null,
+  "selected_metrics": {
+    "n": 1328,
+    "accuracy": 0.7552710843373494,
+    "precision_macro": 0.7750923890923891,
+    "recall_macro": 0.7559126984126984,
+    "f1_macro": 0.7547750878850832,
+    "f1_weighted": 0.7540179462441773,
+    "top3_accuracy": 0.8975903614457831,
+    "top5_accuracy": 0.9337349397590361
+  },
+  "selected_strict_metrics_macro_present": {
+    "n": 369,
+    "accuracy": 0.7452574525745257,
+    "precision_macro": 0.7127487145092779,
+    "recall_macro": 0.7111334674714956,
+    "f1_macro": 0.6840121928150096,
+    "f1_weighted": 0.7383619391749472,
+    "top3_accuracy": 0.8943089430894309,
+    "top5_accuracy": 0.9186991869918699
+  },
+  "selected_strict_metrics_macro_all_150": {
+    "n": 369,
+    "accuracy": 0.7452574525745257,
+    "precision_macro": 0.6747354497354497,
+    "recall_macro": 0.6732063492063491,
+    "f1_macro": 0.6475315425315424,
+    "f1_weighted": 0.7383619391749472,
+    "top3_accuracy": 0.8943089430894309,
+    "top5_accuracy": 0.9186991869918699
+  },
+  "reason": "F2 est le seul challenger admissible et depasse F1 de 1.21 points en moyenne.",
+  "test_used_for_selection": false
+}

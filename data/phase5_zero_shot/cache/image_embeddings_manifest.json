@@ -1,0 +1,199 @@
+{
+  "step": "image_embedding_extraction",
+  "started_at_utc": "2026-12-08T16:20:52Z",
+  "finished_at_utc": "2026-12-08T16:24:03Z",
+  "model_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "tensor_path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_256x256.pth",
+  "tensor_sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+  "tensor_shape": [
+    2933,
+    3,
+    256,
+    256
+  ],
+  "preprocessing": "CLIPProcessor officiel: resize shortest edge 224, center crop 224, bicubic, CLIP mean/std",
+  "batch_size": 32,
+  "chunk_size": 256,
+  "n_images": 2933,
+  "embedding_dim": 512,
+  "elapsed_seconds": 190.58,
+  "seconds_per_image": 0.065,
+  "peak_memory_mb": 1457.2,
+  "raw_norm_min": 8.005414009094238,
+  "raw_norm_max": 11.247166633605957,
+  "raw_norm_mean": 9.914529800415039,
+  "normalized_norm_min": 0.9999998807907104,
+  "normalized_norm_max": 1.0000001192092896,
+  "chunks": [
+    {
+      "chunk": 0,
+      "start": 0,
+      "end": 256,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_000_00000_00256.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.466
+    },
+    {
+      "chunk": 1,
+      "start": 256,
+      "end": 512,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_001_00256_00512.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.461
+    },
+    {
+      "chunk": 2,
+      "start": 512,
+      "end": 768,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_002_00512_00768.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.263
+    },
+    {
+      "chunk": 3,
+      "start": 768,
+      "end": 1024,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_003_00768_01024.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.253
+    },
+    {
+      "chunk": 4,
+      "start": 1024,
+      "end": 1280,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_004_01024_01280.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.17
+    },
+    {
+      "chunk": 5,
+      "start": 1280,
+      "end": 1536,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_005_01280_01536.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 15.964
+    },
+    {
+      "chunk": 6,
+      "start": 1536,
+      "end": 1792,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_006_01536_01792.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.612
+    },
+    {
+      "chunk": 7,
+      "start": 1792,
+      "end": 2048,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_007_01792_02048.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.103
+    },
+    {
+      "chunk": 8,
+      "start": 2048,
+      "end": 2304,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_008_02048_02304.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.111
+    },
+    {
+      "chunk": 9,
+      "start": 2304,
+      "end": 2560,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_009_02304_02560.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 16.068
+    },
+    {
+      "chunk": 10,
+      "start": 2560,
+      "end": 2816,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_010_02560_02816.npy",
+      "status": "computed",
+      "shape": [
+        256,
+        512
+      ],
+      "seconds": 15.925
+    },
+    {
+      "chunk": 11,
+      "start": 2816,
+      "end": 2933,
+      "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\cache\\image_chunks\\image_chunk_011_02816_02933.npy",
+      "status": "computed",
+      "shape": [
+        117,
+        512
+      ],
+      "seconds": 7.466
+    }
+  ],
+  "output": {
+    "path": "data/phase5_zero_shot/cache/clip_image_embeddings_256.npy",
+    "size_bytes": 6006912,
+    "mtime_utc": "2026-12-08T16:24:03Z",
+    "sha256": "6661a063dafaf9027812a0552a27880cda81803dbc2e8d874a69598575dc4519"
+  },
+  "norms_csv": {
+    "path": "data/phase5_zero_shot/cache/clip_image_embeddings_256_norms.csv",
+    "size_bytes": 126080,
+    "mtime_utc": "2026-12-08T16:24:03Z",
+    "sha256": "70dbc6c89db0f4e12d7f91578649ddc8105c9f90c2c6cee0d322126c7fa58b84"
+  },
+  "log": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\logs\\encode_images.log",
+  "peak_memory_mb_original": null,
+  "peak_memory_method": "psutil.Process().memory_info().peak_wset (Windows peak working set)",
+  "peak_memory_scope": "Control pass: model load + 4 batches of 32 images with the same preprocessing. Representative of the full extraction because the pipeline processes 32-image batches and releases activations between batches; not the original process peak.",
+  "memory_control": {
+    "path": "data/phase5_zero_shot/cache/memory_measurement.json",
+    "n_images": 128,
+    "embedding_max_abs_diff_vs_cache": 0.0,
+    "embedding_min_cosine_vs_cache": 0.9999997615814209,
+    "top1_agreement_with_frozen_zs2": 1.0,
+    "score_max_abs_diff_vs_frozen_zs2": 2.682209014892578e-07
+  }
+}

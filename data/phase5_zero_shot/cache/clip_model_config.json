@@ -1,0 +1,89 @@
+{
+  "phase": "phase5_zero_shot",
+  "created_at_utc": "2026-12-08T16:19:33Z",
+  "model": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "architecture": "CLIP ViT-B/32",
+    "vision_hidden_size": 768,
+    "vision_patch_size": 32,
+    "vision_image_size": 224,
+    "text_hidden_size": 512,
+    "projection_dim": 512,
+    "n_parameters": 151277313,
+    "logit_scale": 100.00000762939453,
+    "eval_mode": true,
+    "requires_grad": false,
+    "fine_tuned": false,
+    "provenance": {
+      "model_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "snapshot_path": "C:\\Users\\21624\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "weights": [
+        {
+          "name": "pytorch_model.bin",
+          "size_bytes": 605247071,
+          "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+          "path": "C:\\Users\\21624\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268\\pytorch_model.bin"
+        }
+      ],
+      "source": "Hugging Face Hub (official OpenAI CLIP checkpoint mirror)",
+      "downloaded_at_utc": "2026-12-08T16:19:30Z"
+    }
+  },
+  "preprocessing": {
+    "source": "CLIPProcessor officiel openai/clip-vit-base-patch32",
+    "resize_shortest_edge": 224,
+    "center_crop": [
+      224,
+      224
+    ],
+    "resample": "bicubic (processor officiel)",
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "input_tensor": "imgs_test_256x256.pth (RGB uint8)"
+  },
+  "prompts": {
+    "templates": [
+      "a photo of a {class_name}.",
+      "a photo of the bird species {class_name}.",
+      "a bird called {class_name}.",
+      "a wildlife photograph of a {class_name}.",
+      "a close-up photo of a {class_name}.",
+      "a {class_name} perched on a branch.",
+      "a natural photograph of a {class_name}."
+    ],
+    "zs1_template_index": 0,
+    "zs2": "mean of 7 L2-normalized template embeddings, then L2",
+    "captions_used": false,
+    "labels_used": false
+  },
+  "inference": {
+    "device": "cpu",
+    "batch_size": 32,
+    "chunk_size": 256,
+    "seed": 42,
+    "torch_inference_mode": true,
+    "softmax_temperature": null,
+    "score": "cosine similarity",
+    "calibrated_probabilities": false
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_cuda_available": false,
+    "transformers": "5.27.0",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "phase": 4,
+  "model": "multimodal_fusion",
+  "timestamp": "2026-12-06 21:19:54",
+  "status": "ok",
+  "duration_s": 6.12,
+  "policy": {
+    "train_only_learning": true,
+    "validation_only_selection": true,
+    "test_sealed": true,
+    "smoke_only": true
+  },
+  "subsets": {
+    "train": 128,
+    "val": 64,
+    "train_classes": 128,
+    "val_classes": 64
+  },
+  "checks": [
+    {
+      "name": "parametres_et_forward_F2",
+      "status": "ok",
+      "details": {
+        "parameters": {
+          "total": 236950,
+          "trainable": 236950,
+          "frozen": 0
+        },
+        "expected": 236950,
+        "logits_shape": [
+          8,
+          150
+        ],
+        "gate_ok": true
+      }
+    },
+    {
+      "name": "parametres_et_forward_F3",
+      "status": "ok",
+      "details": {
+        "parameters": {
+          "total": 237719,
+          "trainable": 237719,
+          "frozen": 0
+        },
+        "expected": 237719,
+        "logits_shape": [
+          8,
+          150
+        ],
+        "gate_ok": true
+      }
+    },
+    {
+      "name": "fusion_tardive",
+      "status": "ok",
+      "details": {
+        "n_alphas": 11,
+        "best_alpha": 0.25,
+        "best_f1_macro": 0.7369266109626997,
+        "strict_n": 369,
+        "strict_classes": 136
+      }
+    },
+    {
+      "name": "entrainement_et_rechargement_F2",
+      "status": "ok",
+      "details": {
+        "best_epoch": 2,
+        "best_val_f1_macro": 0.02666666666666667,
+        "n_epochs_done": 2,
+        "checkpoint": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\smoke\\f2_seed42.pt",
+        "reload_max_abs_diff": 0.0
+      }
+    },
+    {
+      "name": "entrainement_et_rechargement_F3",
+      "status": "ok",
+      "details": {
+        "best_epoch": 2,
+        "best_val_f1_macro": 0.030888888888888886,
+        "n_epochs_done": 2,
+        "checkpoint": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\smoke\\f3_seed42.pt",
+        "reload_max_abs_diff": 0.0
+      }
+    },
+    {
+      "name": "porte_F3",
+      "status": "ok",
+      "details": {
+        "mean": 0.52162766456604,
+        "std": 0.043812353163957596,
+        "min": 0.383291095495224,
+        "max": 0.596428394317627,
+        "fraction_image_gt_half": 0.71875
+      }
+    },
+    {
+      "name": "determinisme_F2",
+      "status": "ok",
+      "details": {
+        "first_f1_macro": 0.02666666666666667,
+        "repeat_f1_macro": 0.02666666666666667,
+        "absolute_diff": 0.0
+      }
+    },
+    {
+      "name": "aucune_sortie_finale",
+      "status": "ok",
+      "details": {
+        "existing": [],
+        "smoke_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\smoke"
+      }
+    }
+  ],
+  "trained": {
+    "F2": {
+      "best_epoch": 2,
+      "best_val_f1_macro": 0.02666666666666667,
+      "parameters": {
+        "total": 236950,
+        "trainable": 236950,
+        "frozen": 0
+      }
+    },
+    "F3": {
+      "best_epoch": 2,
+      "best_val_f1_macro": 0.030888888888888886,
+      "parameters": {
+        "total": 237719,
+        "trainable": 237719,
+        "frozen": 0
+      }
+    }
+  },
+  "artifacts": {
+    "smoke_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\smoke",
+    "report": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\04_multimodal\\smoke_test.json"
+  }
+}

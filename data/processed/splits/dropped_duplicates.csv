@@ -1,0 +1,2 @@
+image_id,image_index_full,tensor_file,tensor_index,image_ref,species_id,species_name,label,pool,n_captions,n_unique_captions,duplicate_group,duplicate_role,reason,kept_image_id
+40339,2477,imgs_train_val_128x128.pth,1636,imgs_train_val_128x128.pth#1636,57,Pigeon_Guillemot,38,train_val,10,9,dup_40195_40339,dropped,"Doublon exact de l'image 40195 aux résolutions 64, 128 et 256 ; retiré pour éviter une fuite entre sous-ensembles.",40195

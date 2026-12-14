@@ -1,0 +1,59 @@
+{
+  "phase": 2,
+  "created_at": "2026-12-05T18:16:16+00:00",
+  "seed": 42,
+  "raw_data_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)",
+  "image": {
+    "source": "imgs_train_val_128x128.pth / imgs_test_128x128.pth",
+    "size": 128,
+    "layout": "NCHW",
+    "normalization_default": "imagenet",
+    "dataset_train_stats": {
+      "split_used": "train",
+      "n_images": 6197,
+      "pixel_scale": "0-1",
+      "mean": [
+        0.48422,
+        0.49268,
+        0.422603
+      ],
+      "std": [
+        0.228394,
+        0.223781,
+        0.25857
+      ]
+    }
+  },
+  "split": {
+    "pool": "150 classes train_val",
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "stratify_by": "label (espèce)",
+    "level": "image (les 10 descriptions suivent l'image)",
+    "zero_shot": "50 classes test officielles conservées séparées"
+  },
+  "duplicate_handling": {
+    "dropped": 40339,
+    "kept": 40195,
+    "reason": "Doublon exact de l'image 40195 aux résolutions 64, 128 et 256 ; retiré pour éviter une fuite entre sous-ensembles."
+  },
+  "text": {
+    "cleaning": "minuscules, ponctuation retirée, <UNKNOWN> supprimé, stop words retirés pour TF-IDF",
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 30000,
+      "sublinear_tf": true
+    },
+    "tfidf_fit_split": "train",
+    "glove_max_len": 32,
+    "glove_padding_id": 0
+  }
+}

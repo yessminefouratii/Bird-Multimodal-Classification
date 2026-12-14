@@ -1,0 +1,102 @@
+# Fichiers analysés
+
+## Code et artefacts
+
+- `src/dataset_audit.py`
+- `src/data_loader.py`
+- `src/preprocess.py`
+- `src/image_preprocessing.py`
+- `src/text_preprocessing.py`
+- `src/transforms.py`
+- `src/eda.py`
+- `src/phase3/model.py`
+- `src/phase3/config.py`
+- `src/phase3/data.py`
+- `src/phase3/train_image_only.py`
+- `src/phase3/evaluate_image_only.py`
+- `src/phase3/metrics.py`
+- `src/phase3/report_image_only.py`
+- `src/phase3_text/model.py`
+- `src/phase3_text/config.py`
+- `src/phase3_text/data.py`
+- `src/phase3_text/train_text_only.py`
+- `src/phase3_text/evaluate_text_only.py`
+- `src/phase3_text/select_text_model.py`
+- `src/phase3_text/metrics.py`
+- `src/phase4/fusion.py`
+- `src/phase4/features.py`
+- `src/phase4/data.py`
+- `src/phase4/config.py`
+- `src/phase4/train_multimodal.py`
+- `src/phase4/report_multimodal.py`
+- `src/phase4/preflight.py`
+- `scripts/evaluate_phase4_test_once.py`
+- `scripts/analyze_phase4_test_errors.py`
+- `scripts/phase5_zero_shot/clip_model.py`
+- `scripts/phase5_zero_shot/encode_images.py`
+- `scripts/phase5_zero_shot/classify.py`
+- `scripts/phase5_zero_shot/metrics.py`
+- `scripts/phase5_zero_shot/seal_labels.py`
+- `scripts/phase5_zero_shot/evaluate.py`
+- `scripts/phase5_zero_shot/make_checks.py`
+- `scripts/phase5_zero_shot/verify_final.py`
+- `streamlit_app/app.py`
+- `streamlit_app/pages/1_Classification.py`
+- `streamlit_app/services/inference.py`
+- `streamlit_app/services/prediction.py`
+- `streamlit_app/services/preprocessing.py`
+- `streamlit_app/services/config.py`
+- `data/reports/preprocessing_summary.json`
+- `data/processed/text/tfidf_config.json`
+- `data/processed/text/glove_config.json`
+- `data/processed/dataset_images.csv`
+- `data/processed/dataset_captions.csv`
+- `data/reports/03_model_training/image_only/metrics.json`
+- `data/reports/03_model_training/image_only/metrics_table.csv`
+- `data/reports/06_error_analysis/model_comparison_test.csv`
+- `data/reports/03_model_training/text_only/metrics.json`
+- `data/reports/03_model_training/text_only/experiments.csv`
+- `data/reports/04_multimodal/metrics.json`
+- `data/reports/04_multimodal/selection.json`
+- `data/reports/04_multimodal/statistical_analysis.json`
+- `data/reports/04_multimodal/seed_metrics.csv`
+- `data/reports/05_final_test_evaluation/metrics.json`
+- `data/reports/05_final_test_evaluation/metrics_summary.csv`
+- `data/reports/05_final_test_evaluation/validation_vs_test.csv`
+- `data/reports/06_error_analysis/error_analysis_report.md`
+- `data/reports/05_final_test_evaluation/per_species_report_test.csv`
+- `data/reports/07_zero_shot/zero_shot_metrics.csv`
+- `data/reports/07_zero_shot/zero_shot_config.json`
+
+## Notebooks
+
+- `notebooks/01_dataset_audit.ipynb` (sorties présentes)
+- `notebooks/02_preprocessing.ipynb` (sorties présentes)
+- `notebooks/03_image_only.ipynb` (sorties présentes)
+- `notebooks/04_text_only.ipynb` (sorties présentes)
+- `notebooks/05_multimodal.ipynb` (sorties présentes)
+- `notebooks/07_phase5_zero_shot.ipynb` (sorties présentes)
+
+## Figures réutilisées
+
+- `data\reports\03_model_training\image_only\figures\confusion_matrix.png`
+- `data\reports\03_model_training\image_only\figures\training_curves_loss.png`
+- `data\reports\03_model_training\image_only\figures\training_curves_macro_f1.png`
+- `data\reports\04_multimodal\figures\fig_calibration.png`
+- `data\reports\04_multimodal\figures\fig_gate_distribution.png`
+- `data\reports\04_multimodal\figures\fig_late_fusion_grid.png`
+- `data\reports\06_error_analysis\figures\confidence_bins_accuracy.png`
+- `data\reports\06_error_analysis\figures\confusion_matrix_f2.png`
+- `data\reports\06_error_analysis\figures\f1_per_species_f2.png`
+- `data\reports\06_error_analysis\figures\f1_top_bottom_species_f2.png`
+- `data\reports\06_error_analysis\figures\top_confused_pairs_f2.png`
+- `data\reports\07_zero_shot\figures\fig01_clip_zero_shot_architecture.png`
+- `data\reports\07_zero_shot\figures\fig04_confusion_matrix_zs2.png`
+- `data\reports\07_zero_shot\figures\fig06_top10_best_species.png`
+- `data\reports\07_zero_shot\figures\fig07_top10_worst_species.png`
+- `data\reports\07_zero_shot\figures\fig09_similarity_distributions.png`
+- `data\reports\figures\audit_duplicate_pair.png`
+- `data\reports\figures\audit_examples_distinctive.png`
+- `data\reports\figures\eda_augmentation_preview.png`
+- `data\reports\figures\eda_caption_lengths.png`
+- `data\reports\figures\eda_repeated_captions.png`

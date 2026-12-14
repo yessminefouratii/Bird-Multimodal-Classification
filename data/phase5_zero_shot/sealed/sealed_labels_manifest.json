@@ -1,0 +1,268 @@
+{
+  "step": "seal_unseen_labels",
+  "created_at_utc": "2026-12-08T16:25:06Z",
+  "policy": "Labels unsealed only after predictions were written and hashed.",
+  "predictions_freeze_sha256": "cb7b2f0a167b86abe92ad6f83f15c917a92e8609e5fda599230276bf9b88aef5",
+  "predictions_freeze_file": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\phase5_zero_shot\\predictions\\predictions_freeze.json",
+  "labels_file": {
+    "path": "data/phase5_zero_shot/sealed/unseen_labels.csv",
+    "size_bytes": 90753,
+    "mtime_utc": "2026-12-08T16:25:06Z",
+    "sha256": "3ee2a3d91dd6efa5487d65c8bcdfdaa039ae35237e0b7dd1417450d32c991944"
+  },
+  "n_images": 2933,
+  "n_classes": 50,
+  "targets": "0..49 sorted by species_id",
+  "class_map": [
+    {
+      "target": 0,
+      "species_id": 0,
+      "species_name": "Black_footed_Albatross"
+    },
+    {
+      "target": 1,
+      "species_id": 3,
+      "species_name": "Groove_billed_Ani"
+    },
+    {
+      "target": 2,
+      "species_id": 5,
+      "species_name": "Least_Auklet"
+    },
+    {
+      "target": 3,
+      "species_id": 7,
+      "species_name": "Rhinoceros_Auklet"
+    },
+    {
+      "target": 4,
+      "species_id": 8,
+      "species_name": "Brewers_Blackbird"
+    },
+    {
+      "target": 5,
+      "species_id": 13,
+      "species_name": "Indigo_Bunting"
+    },
+    {
+      "target": 6,
+      "species_id": 22,
+      "species_name": "Brandts_Cormorant"
+    },
+    {
+      "target": 7,
+      "species_id": 28,
+      "species_name": "American_Crow"
+    },
+    {
+      "target": 8,
+      "species_id": 30,
+      "species_name": "Black_billed_Cuckoo"
+    },
+    {
+      "target": 9,
+      "species_id": 32,
+      "species_name": "Yellow_billed_Cuckoo"
+    },
+    {
+      "target": 10,
+      "species_id": 33,
+      "species_name": "Gray_crowned_Rosy_Finch"
+    },
+    {
+      "target": 11,
+      "species_id": 34,
+      "species_name": "Purple_Finch"
+    },
+    {
+      "target": 12,
+      "species_id": 35,
+      "species_name": "Northern_Flicker"
+    },
+    {
+      "target": 13,
+      "species_id": 36,
+      "species_name": "Acadian_Flycatcher"
+    },
+    {
+      "target": 14,
+      "species_id": 37,
+      "species_name": "Great_Crested_Flycatcher"
+    },
+    {
+      "target": 15,
+      "species_id": 42,
+      "species_name": "Yellow_bellied_Flycatcher"
+    },
+    {
+      "target": 16,
+      "species_id": 48,
+      "species_name": "Boat_tailed_Grackle"
+    },
+    {
+      "target": 17,
+      "species_id": 50,
+      "species_name": "Horned_Grebe"
+    },
+    {
+      "target": 18,
+      "species_id": 52,
+      "species_name": "Western_Grebe"
+    },
+    {
+      "target": 19,
+      "species_id": 65,
+      "species_name": "Western_Gull"
+    },
+    {
+      "target": 20,
+      "species_id": 71,
+      "species_name": "Pomarine_Jaeger"
+    },
+    {
+      "target": 21,
+      "species_id": 78,
+      "species_name": "Belted_Kingfisher"
+    },
+    {
+      "target": 22,
+      "species_id": 82,
+      "species_name": "White_breasted_Kingfisher"
+    },
+    {
+      "target": 23,
+      "species_id": 83,
+      "species_name": "Red_legged_Kittiwake"
+    },
+    {
+      "target": 24,
+      "species_id": 85,
+      "species_name": "Pacific_Loon"
+    },
+    {
+      "target": 25,
+      "species_id": 90,
+      "species_name": "Mockingbird"
+    },
+    {
+      "target": 26,
+      "species_id": 94,
+      "species_name": "Baltimore_Oriole"
+    },
+    {
+      "target": 27,
+      "species_id": 95,
+      "species_name": "Hooded_Oriole"
+    },
+    {
+      "target": 28,
+      "species_id": 97,
+      "species_name": "Scotts_Oriole"
+    },
+    {
+      "target": 29,
+      "species_id": 100,
+      "species_name": "White_Pelican"
+    },
+    {
+      "target": 30,
+      "species_id": 101,
+      "species_name": "Western_Wood_Pewee"
+    },
+    {
+      "target": 31,
+      "species_id": 102,
+      "species_name": "Sayornis"
+    },
+    {
+      "target": 32,
+      "species_id": 111,
+      "species_name": "Great_Grey_Shrike"
+    },
+    {
+      "target": 33,
+      "species_id": 113,
+      "species_name": "Black_throated_Sparrow"
+    },
+    {
+      "target": 34,
+      "species_id": 118,
+      "species_name": "Field_Sparrow"
+    },
+    {
+      "target": 35,
+      "species_id": 120,
+      "species_name": "Grasshopper_Sparrow"
+    },
+    {
+      "target": 36,
+      "species_id": 129,
+      "species_name": "Tree_Sparrow"
+    },
+    {
+      "target": 37,
+      "species_id": 134,
+      "species_name": "Bank_Swallow"
+    },
+    {
+      "target": 38,
+      "species_id": 137,
+      "species_name": "Tree_Swallow"
+    },
+    {
+      "target": 39,
+      "species_id": 146,
+      "species_name": "Least_Tern"
+    },
+    {
+      "target": 40,
+      "species_id": 155,
+      "species_name": "White_eyed_Vireo"
+    },
+    {
+      "target": 41,
+      "species_id": 162,
+      "species_name": "Cape_May_Warbler"
+    },
+    {
+      "target": 42,
+      "species_id": 164,
+      "species_name": "Chestnut_sided_Warbler"
+    },
+    {
+      "target": 43,
+      "species_id": 165,
+      "species_name": "Golden_winged_Warbler"
+    },
+    {
+      "target": 44,
+      "species_id": 179,
+      "species_name": "Wilsons_Warbler"
+    },
+    {
+      "target": 45,
+      "species_id": 182,
+      "species_name": "Northern_Waterthrush"
+    },
+    {
+      "target": 46,
+      "species_id": 184,
+      "species_name": "Bohemian_Waxwing"
+    },
+    {
+      "target": 47,
+      "species_id": 185,
+      "species_name": "Cedar_Waxwing"
+    },
+    {
+      "target": 48,
+      "species_id": 186,
+      "species_name": "American_Three_toed_Woodpecker"
+    },
+    {
+      "target": 49,
+      "species_id": 196,
+      "species_name": "Marsh_Wren"
+    }
+  ]
+}

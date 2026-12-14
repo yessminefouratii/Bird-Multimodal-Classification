@@ -1,0 +1,341 @@
+{
+  "phase": 3,
+  "model": "text_only",
+  "timestamp": "2026-12-06 12:09:37",
+  "status": "ok",
+  "checks": [
+    {
+      "name": "fichiers_requis",
+      "status": "ok",
+      "details": {
+        "n_required_files": 24,
+        "test_evaluated_marker_absent": true,
+        "paths": [
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\dataset_captions.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\dataset_images.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\class_mapping.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\tfidf_config.json",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\glove_config.json",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_vectorizer.joblib",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_matrix.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_token_ids.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_lengths.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_glove_mean.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\image_glove_mean.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\glove_embeddings.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\train_images.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\val_images.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\test_images.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\train_captions.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\val_captions.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\test_captions.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\image_tfidf_train.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\image_tfidf_val.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\image_tfidf_test.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_train.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_val.npz",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_test.npz"
+        ]
+      }
+    },
+    {
+      "name": "perimetre_code_sans_images",
+      "status": "ok",
+      "details": {
+        "scanned_files": [
+          "config.py",
+          "data.py",
+          "metrics.py",
+          "model.py",
+          "utils.py",
+          "train_text_only.py",
+          "select_text_model.py",
+          "evaluate_text_only.py",
+          "report_text_only.py",
+          "build_notebook.py",
+          "run_text_only.py"
+        ],
+        "forbidden_literals": [
+          "imgs_train_val_128x128.pth",
+          "imgs_test_128x128.pth",
+          "imgs_64x64.pth",
+          "imgs_128x128.pth",
+          "torchvision",
+          "PIL",
+          "Image.open"
+        ]
+      }
+    },
+    {
+      "name": "tables_completes",
+      "status": "ok",
+      "details": {
+        "n_images": 11787,
+        "n_captions": 117870,
+        "captions_per_split": {
+          "train": 61970,
+          "val": 13280,
+          "test": 13290,
+          "zero_shot": 29330
+        },
+        "n_supervised_classes": 150,
+        "n_zero_shot_classes": 50,
+        "n_images_less_than_10_unique_captions": 1182,
+        "min_unique_captions_per_image": 7
+      }
+    },
+    {
+      "name": "splits_figes",
+      "status": "ok",
+      "details": {
+        "splits": {
+          "train": {
+            "n_images": 6197,
+            "n_captions": 61970,
+            "caption_rows_shape": [
+              6197,
+              10
+            ],
+            "n_classes": 150,
+            "image_row_min": 12,
+            "image_row_max": 11748
+          },
+          "val": {
+            "n_images": 1328,
+            "n_captions": 13280,
+            "caption_rows_shape": [
+              1328,
+              10
+            ],
+            "n_classes": 150,
+            "image_row_min": 14,
+            "image_row_max": 11753
+          },
+          "test": {
+            "n_images": 1329,
+            "n_captions": 13290,
+            "caption_rows_shape": [
+              1329,
+              10
+            ],
+            "n_classes": 150,
+            "image_row_min": 11,
+            "image_row_max": 11752
+          }
+        },
+        "image_id_intersections": {
+          "train__val": 0,
+          "train__test": 0,
+          "val__test": 0
+        },
+        "caption_row_ranges": {
+          "train": [
+            12,
+            11748
+          ],
+          "val": [
+            14,
+            11753
+          ],
+          "test": [
+            11,
+            11752
+          ]
+        }
+      }
+    },
+    {
+      "name": "tfidf_train_only",
+      "status": "ok",
+      "details": {
+        "vocabulary_size": 15073,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "fit_split": "train uniquement",
+        "splits": {
+          "train": {
+            "image_matrix_shape": [
+              6197,
+              15073
+            ],
+            "caption_matrix_shape": [
+              61970,
+              15073
+            ],
+            "image_nnz": 553944,
+            "caption_nnz": 844127,
+            "image_norm_min": 0.9999997615814209,
+            "image_norm_max": 1.000000238418579,
+            "image_vs_caption_max_diff": 0.0
+          },
+          "val": {
+            "image_matrix_shape": [
+              1328,
+              15073
+            ],
+            "caption_matrix_shape": [
+              13280,
+              15073
+            ],
+            "image_nnz": 116158,
+            "caption_nnz": 177941,
+            "image_norm_min": 0.9999998211860657,
+            "image_norm_max": 1.0000001192092896,
+            "image_vs_caption_max_diff": 0.0
+          },
+          "test": {
+            "image_matrix_shape": [
+              1329,
+              15073
+            ],
+            "caption_matrix_shape": [
+              13290,
+              15073
+            ],
+            "image_nnz": 116425,
+            "caption_nnz": 178383,
+            "image_norm_min": 0.9999998211860657,
+            "image_norm_max": 1.0000001192092896,
+            "image_vs_caption_max_diff": 0.0
+          }
+        },
+        "vectorizer_transform_max_diff": 0.0
+      }
+    },
+    {
+      "name": "glove_et_alignement",
+      "status": "ok",
+      "details": {
+        "token_ids_shape": [
+          117870,
+          32
+        ],
+        "token_ids_dtype": "int32",
+        "length_mean": 16.855230338508527,
+        "length_min": 1,
+        "length_max": 32,
+        "n_zero_length": 0,
+        "max_token_id": 1746,
+        "padding_right": true,
+        "embedding_pad_row_zero": true,
+        "image_glove_mean_max_diff": 5.483627321112294e-07,
+        "n_captions_truncated_config": 2273
+      }
+    },
+    {
+      "name": "audit_repetitions",
+      "status": "ok",
+      "details": {
+        "n_test_images": 1329,
+        "n_test_rows": 13290,
+        "n_train_texts": 52004,
+        "n_test_rows_any_train_match": 2547,
+        "n_test_rows_same_label_match": 1599,
+        "n_test_images_with_same_label_match": 956,
+        "n_test_images_without_same_label_match": 373,
+        "n_test_classes_without_same_label_match": 142,
+        "n_texts_in_multiple_splits": 2413,
+        "n_texts_train_and_test": 941,
+        "strict_image_ids_preview": [
+          671,
+          1071,
+          4483,
+          5019,
+          6550,
+          6744,
+          6885,
+          8511,
+          10859,
+          14627
+        ],
+        "strict_labels_count": 142
+      }
+    },
+    {
+      "name": "modeles_et_masquage_pad",
+      "status": "ok",
+      "details": {
+        "models": {
+          "E2": {
+            "total": 3897494,
+            "trainable": 3897494,
+            "frozen": 0
+          },
+          "E3": {
+            "total": 51606,
+            "trainable": 51606,
+            "frozen": 0
+          },
+          "E4": {
+            "total": 168867,
+            "trainable": 81367,
+            "frozen": 87500,
+            "embedding_frozen": true,
+            "pad_window_positions": [
+              2,
+              3
+            ],
+            "pad_content_logit_max_diff": 0.0
+          }
+        }
+      }
+    },
+    {
+      "name": "integrite_image_only",
+      "status": "ok",
+      "details": {
+        "model_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only",
+        "report_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only",
+        "n_model_files": 8,
+        "n_report_files": 26,
+        "key_hashes": {
+          "best.pt": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+          "metrics.json": "51e61b0223b6c340e59b1d48fd1af80b4e7a36d17def1e2f57e5c80aaac3c5c6",
+          "03_image_only_report.md": "5f2ca0f038df871ae4ca13d3cea4a50852a98077b4a5ee0519e05f94f7c615d8"
+        },
+        "note": "Lecture seule ; aucun fichier Image-only n'est modifié."
+      }
+    },
+    {
+      "name": "environnement",
+      "status": "ok",
+      "details": {
+        "python": "3.11.0",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "torch": "2.15.0+cpu",
+        "torch_threads": 6,
+        "cpu_count": 12,
+        "device": "cpu",
+        "cuda_available": false,
+        "rss_mb": 465.6,
+        "sklearn": "1.9.1",
+        "scipy": "1.17.1",
+        "ram_total_gb": 14.88,
+        "ram_available_gb": 1.32,
+        "ram_warning": false,
+        "recommendation": "RAM disponible suffisante pour le smoke test."
+      }
+    }
+  ],
+  "errors": [],
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 6,
+    "cpu_count": 12,
+    "device": "cpu",
+    "cuda_available": false,
+    "rss_mb": 464.6,
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "ram_total_gb": 14.88,
+    "ram_available_gb": 1.32
+  },
+  "note": "Préflight lecture seule. Aucun entraînement n'a été lancé. Le Test interne n'est pas utilisé."
+}

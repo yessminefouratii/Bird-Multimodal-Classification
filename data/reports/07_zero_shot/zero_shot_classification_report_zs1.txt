@@ -1,0 +1,56 @@
+                                precision    recall  f1-score   support
+
+        Black_footed_Albatross     0.8475    0.8333    0.8403        60
+             Groove_billed_Ani     0.6471    0.7333    0.6875        60
+                  Least_Auklet     0.5000    0.8780    0.6372        41
+             Rhinoceros_Auklet     0.8125    0.5417    0.6500        48
+             Brewers_Blackbird     0.0000    0.0000    0.0000        59
+                Indigo_Bunting     0.9836    1.0000    0.9917        60
+             Brandts_Cormorant     0.8723    0.6949    0.7736        59
+                 American_Crow     0.6667    0.6667    0.6667        60
+           Black_billed_Cuckoo     0.5165    0.7833    0.6225        60
+          Yellow_billed_Cuckoo     0.6774    0.3559    0.4667        59
+       Gray_crowned_Rosy_Finch     0.8269    0.7288    0.7748        59
+                  Purple_Finch     0.9365    0.9833    0.9593        60
+              Northern_Flicker     0.9365    0.9833    0.9593        60
+            Acadian_Flycatcher     0.2043    0.8136    0.3265        59
+      Great_Crested_Flycatcher     0.3333    0.0500    0.0870        60
+     Yellow_bellied_Flycatcher     0.1000    0.0508    0.0674        59
+           Boat_tailed_Grackle     0.4737    0.9000    0.6207        60
+                  Horned_Grebe     0.9286    0.6500    0.7647        60
+                 Western_Grebe     0.7229    1.0000    0.8392        60
+                  Western_Gull     0.6951    0.9500    0.8028        60
+               Pomarine_Jaeger     0.6053    0.3833    0.4694        60
+             Belted_Kingfisher     0.9500    0.9500    0.9500        60
+     White_breasted_Kingfisher     1.0000    0.8833    0.9381        60
+          Red_legged_Kittiwake     0.9130    0.7925    0.8485        53
+                  Pacific_Loon     0.8594    0.9167    0.8871        60
+                   Mockingbird     0.8000    0.6000    0.6857        60
+              Baltimore_Oriole     0.8293    0.5667    0.6733        60
+                 Hooded_Oriole     0.4274    0.8333    0.5650        60
+                 Scotts_Oriole     0.3333    0.0333    0.0606        60
+                 White_Pelican     0.9800    0.9800    0.9800        50
+            Western_Wood_Pewee     0.3252    0.6667    0.4372        60
+                      Sayornis     0.0000    0.0000    0.0000        60
+             Great_Grey_Shrike     0.8413    0.8833    0.8618        60
+        Black_throated_Sparrow     0.9333    0.4667    0.6222        60
+                 Field_Sparrow     0.5392    0.9322    0.6832        59
+           Grasshopper_Sparrow     0.9783    0.7500    0.8491        60
+                  Tree_Sparrow     0.7931    0.3833    0.5169        60
+                  Bank_Swallow     0.6667    0.2034    0.3117        59
+                  Tree_Swallow     0.8209    0.9167    0.8661        60
+                    Least_Tern     0.9355    0.9667    0.9508        60
+              White_eyed_Vireo     0.4773    0.3500    0.4038        60
+              Cape_May_Warbler     0.6875    0.9167    0.7857        60
+        Chestnut_sided_Warbler     0.8611    0.5167    0.6458        60
+         Golden_winged_Warbler     0.6883    0.8983    0.7794        59
+               Wilsons_Warbler     0.9474    0.6000    0.7347        60
+          Northern_Waterthrush     0.7910    0.8833    0.8346        60
+              Bohemian_Waxwing     0.8462    0.9167    0.8800        60
+                 Cedar_Waxwing     0.8966    0.8667    0.8814        60
+American_Three_toed_Woodpecker     1.0000    0.9400    0.9691        50
+                    Marsh_Wren     0.9206    0.9667    0.9431        60
+
+                      accuracy                         0.6891      2933
+                     macro avg     0.7066    0.6912    0.6710      2933
+                  weighted avg     0.7057    0.6891    0.6695      2933

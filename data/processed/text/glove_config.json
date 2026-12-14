@@ -1,0 +1,30 @@
+{
+  "max_len": 32,
+  "source": "metadata.pth → img_id_to_encoded_caps",
+  "special_tokens_removed": [
+    0,
+    1747,
+    1748,
+    1749
+  ],
+  "padding_id": 0,
+  "length_mean": 16.973,
+  "length_median": 15,
+  "length_p95": 28.0,
+  "length_max_original": 84,
+  "length_max_after_padding": 32,
+  "coverage_at_max_len_pct": 98.07,
+  "truncation_rate_pct": 1.93,
+  "n_captions_truncated": 2273,
+  "n_unknown_tokens_removed": 5961,
+  "n_zero_length_captions": 0,
+  "files": {
+    "caption_token_ids": "caption_token_ids.npy (N_captions × max_len, int32)",
+    "caption_lengths": "caption_lengths.npy (N_captions, longueurs après troncature)",
+    "caption_lengths_original": "caption_lengths_original.npy (N_captions, avant troncature)",
+    "caption_glove_mean": "caption_glove_mean.npy (N_captions × 50)",
+    "image_glove_mean": "image_glove_mean.npy (N_images × 50)",
+    "glove_embeddings": "glove_embeddings.npy (1750 × 50)",
+    "vocabulary": "glove_vocabulary.json"
+  }
+}

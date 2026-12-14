@@ -1,0 +1,28 @@
+{
+  "phase": 4,
+  "selected_model": "F2",
+  "selected_seed": 44,
+  "selected_alpha_image": null,
+  "val_f1_macro": 0.7547750878850832,
+  "val_accuracy": 0.7552710843373494,
+  "val_top3_accuracy": 0.8975903614457831,
+  "val_top5_accuracy": 0.9337349397590361,
+  "strict_n": 369,
+  "strict_macro_present_f1": 0.6840121928150096,
+  "baseline_image_val_f1_macro": 0.4441085742719668,
+  "baseline_text_val_f1_macro": 0.6941200494868148,
+  "late_fusion_val_f1_macro": 0.7369266109626997,
+  "gain_vs_text_points": 6.065503839826835,
+  "gain_vs_image_points": 31.066651361311635,
+  "test_evaluated_phase4": false,
+  "test_used_for_selection": false,
+  "duration_s": 79.37,
+  "artifacts": {
+    "metrics_json": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\04_multimodal\\metrics.json",
+    "metrics_table": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\04_multimodal\\metrics_table.csv",
+    "selection": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\selection.json",
+    "predictions": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\04_multimodal\\predictions_val.csv",
+    "report": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\04_multimodal\\05_multimodal_report.md",
+    "notebook": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\notebooks\\05_multimodal.ipynb"
+  }
+}

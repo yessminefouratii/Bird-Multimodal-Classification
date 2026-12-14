@@ -1,0 +1,88 @@
+{
+  "best_f1": [
+    {
+      "label": 18,
+      "species": "Bronzed_Cowbird",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    {
+      "label": 32,
+      "species": "Eared_Grebe",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    {
+      "label": 35,
+      "species": "Evening_Grosbeak",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    {
+      "label": 37,
+      "species": "Rose_breasted_Grosbeak",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    {
+      "label": 49,
+      "species": "Green_Violetear",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    }
+  ],
+  "worst_f1": [
+    {
+      "label": 72,
+      "species": "Whip_poor_Will",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7
+    },
+    {
+      "label": 23,
+      "species": "Least_Flycatcher",
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "support": 8
+    },
+    {
+      "label": 93,
+      "species": "Vesper_Sparrow",
+      "precision": 0.13333333333333333,
+      "recall": 0.2222222222222222,
+      "f1": 0.16666666666666666,
+      "support": 9
+    },
+    {
+      "label": 89,
+      "species": "Nelsons_Sparrow",
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "f1": 0.18181818181818182,
+      "support": 9
+    },
+    {
+      "label": 112,
+      "species": "Philadelphia_Vireo",
+      "precision": 0.2222222222222222,
+      "recall": 0.2222222222222222,
+      "f1": 0.2222222222222222,
+      "support": 9
+    }
+  ],
+  "n_classes": 150,
+  "n_support_zero": 0
+}

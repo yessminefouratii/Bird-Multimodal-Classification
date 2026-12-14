@@ -1,0 +1,22 @@
+{
+  "evaluated_at": "2026-12-05 22:46:25",
+  "checkpoint": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\best.pt",
+    "stage": "finetune",
+    "epoch": 14,
+    "global_epoch": 19,
+    "best_val_macro_f1": 0.4441085742719668
+  },
+  "metrics": {
+    "n": 1329,
+    "accuracy": 0.4469525959367946,
+    "precision_macro": 0.489439690798824,
+    "recall_macro": 0.44800264550264546,
+    "f1_macro": 0.4440453319045088,
+    "f1_weighted": 0.4433687150089626,
+    "top3_accuracy": 0.6471030850263356,
+    "top5_accuracy": 0.7268623024830699,
+    "loss_ce": 2.218021792159931
+  },
+  "note": "Évaluation unique du Test interne. Aucune sélection de modèle sur ce split."
+}

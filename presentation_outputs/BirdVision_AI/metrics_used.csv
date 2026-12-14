@@ -1,0 +1,359 @@
+slide,model,scope,metric,value,raw_value,source
+5,CUB-200-2011,Dataset,Images brutes,11788,11788,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Images finales,11787,11787,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Descriptions,117870,117870,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Espèces,200,200,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Classes Seen,150,150,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Classes Unseen,50,50,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Images Seen,8854,8854,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Images Unseen,2933,2933,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Train,6197,6197,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Validation,1328,1328,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Test interne,1329,1329,data/reports/preprocessing_summary.json
+5,CUB-200-2011,Dataset,Zero-shot,2933,2933,data/reports/preprocessing_summary.json
+12,Image-only,Validation,Accuracy,44.95 %,0.4495481927710843,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,Precision macro,48.46 %,0.4845540066801677,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,Recall macro,45.07 %,0.4507407407407408,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,F1 macro,44.41 %,0.4441085742719668,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,Top-3 accuracy,67.85 %,0.6784638554216867,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,Top-5 accuracy,75.60 %,0.7560240963855421,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Validation,Loss CE,2.7442,2.7442333928073745,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Accuracy,44.70 %,0.4469525959367946,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Precision macro,48.94 %,0.489439690798824,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Recall macro,44.80 %,0.44800264550264546,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,F1 macro,44.40 %,0.4440453319045088,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Precision weighted,48.89 %,0.488865,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Recall weighted,44.70 %,0.446953,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,F1 weighted,44.34 %,0.4433687150089626,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Top-3 accuracy,64.71 %,0.6471030850263356,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Top-5 accuracy,72.69 %,0.7268623024830699,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Test interne,Loss CE,2.2180,2.218021792159931,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Checkpoint,Best epoch,14,14,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Checkpoint,Global epoch,19,19,data/reports/03_model_training/image_only/metrics.json
+12,Image-only,Model,Paramètres,1299382,1299382,models/phase3/image_only/model_summary.txt
+14,E1,Validation,Accuracy,67.39 %,0.6739457831325302,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Precision macro,68.53 %,0.6852847250788427,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Recall macro,67.46 %,0.6746164021164021,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,F1 macro,66.83 %,0.6683360978347518,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Precision weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Recall weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,F1 weighted,66.75 %,0.6675385073858722,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Top-3 accuracy,83.43 %,0.8343373493975904,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Top-5 accuracy,88.70 %,0.8870481927710844,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Validation,Loss CE,non calculé / non sauvegardé,,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Model,Paramètres,2261100,2261100,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Model,Paramètres entraînables,2261100,2261100,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv + model_summary.txt
+15,E1,Training,Temps d'entraînement (s),16.3829,16.382926099933684,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Selection,Best C,1.0000,1.0,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Test interne,Status,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+14,E2,Validation,Accuracy,69.58 %,0.6957831325301205,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Precision macro,70.99 %,0.7099224294224293,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Recall macro,69.67 %,0.6966534391534391,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,F1 macro,69.41 %,0.6941200494868148,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Precision weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Recall weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,F1 weighted,69.31 %,0.693141888638977,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Top-3 accuracy,86.67 %,0.8667168674698795,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Top-5 accuracy,91.64 %,0.9164156626506024,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+15,E2,Validation,Loss CE,1.4735,1.4735001713396556,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+15,E2,Model,Paramètres,3897494,3897494,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+15,E2,Model,Paramètres entraînables,3897494,3897494,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv + model_summary.txt
+15,E2,Training,Temps d'entraînement (s),260.1315,260.1315260999836,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+15,E2,Training,Best epoch,14,14,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+15,E2,Test interne,Status,évalué une fois,évalué une fois,data/reports/03_model_training/text_only/metrics.json
+14,E3,Validation,Accuracy,32.91 %,0.32906626506024095,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Precision macro,31.59 %,0.31594784814382737,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Recall macro,32.87 %,0.3287037037037037,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,F1 macro,29.45 %,0.29447832303906674,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Precision weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Recall weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,F1 weighted,29.42 %,0.2942498715396994,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Top-3 accuracy,53.39 %,0.5338855421686747,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Top-5 accuracy,63.18 %,0.6317771084337349,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Validation,Loss CE,2.9395,2.939521177705512,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Model,Paramètres,51606,51606,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Model,Paramètres entraînables,51606,51606,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv + model_summary.txt
+15,E3,Training,Temps d'entraînement (s),16.5223,16.522292600013316,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Training,Best epoch,29,29,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Test interne,Status,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+14,E4,Validation,Accuracy,66.87 %,0.6686746987951807,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Precision macro,69.55 %,0.6955109656139068,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Recall macro,66.96 %,0.6695502645502645,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,F1 macro,66.43 %,0.6642812235576717,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Precision weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Recall weighted,non calculé / non sauvegardé,,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,F1 weighted,66.32 %,0.6632083003448385,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Top-3 accuracy,84.04 %,0.8403614457831325,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Top-5 accuracy,90.44 %,0.9043674698795181,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Validation,Loss CE,1.4016,1.4015541995864316,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Model,Paramètres,168867,168867,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Model,Paramètres entraînables,81367,81367,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv + model_summary.txt
+15,E4,Training,Temps d'entraînement (s),293.0520,293.05199429998174,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Training,Best epoch,24,24,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Test interne,Status,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+19,F1 tardive,Validation,Accuracy,73.80 %,0.7379518072289156,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Precision macro,75.37 %,0.7537402227402227,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Recall macro,73.86 %,0.7385978835978836,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,F1 macro,73.69 %,0.7369266109626997,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,F1 weighted,73.62 %,0.7361622960124432,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Top-3 accuracy,89.31 %,0.8930722891566265,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Top-5 accuracy,92.92 %,0.9292168674698795,data/reports/04_multimodal/selection.json
+19,F2 seed 44,Validation,Accuracy,75.53 %,0.7552710843373494,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Precision macro,77.51 %,0.7750923890923891,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Recall macro,75.59 %,0.7559126984126984,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,F1 macro,75.48 %,0.7547750878850832,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Precision weighted,77.43 %,0.7742541824808392,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Recall weighted,75.53 %,0.7552710843373494,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,F1 weighted,75.40 %,0.7540179462441773,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Top-3 accuracy,89.76 %,0.8975903614457831,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Top-5 accuracy,93.37 %,0.9337349397590361,data/reports/05_final_test_evaluation/metrics.json + data/reports/05_final_test_evaluation/metrics_summary.csv
+19,F2 seed 44,Validation,Loss CE,1.7744,1.7743511257401432,models\phase4\fusion\f2\history_seed44.csv
+19,F2 moyenne 3 seeds,Validation,F1 macro,74.90 %,0.7489892928112593,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,F1 macro,67.25 %,0.6725414916861121,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Validation,Accuracy,75.10 %,0.751004016064257,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,Accuracy,67.85 %,0.6784638554216867,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Validation,Top-3,89.68 %,0.8968373493975904,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,Top-3,84.29 %,0.8428714859437751,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Validation,Top-5,93.00 %,0.9299698795180723,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,Top-5,89.11 %,0.8910642570281125,data/reports/04_multimodal/seed_metrics.csv
+19,F1 tardive,Validation,Precision macro,non calculé / non sauvegardé,,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Validation,Precision macro,non calculé / non sauvegardé,,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,Precision macro,non calculé / non sauvegardé,,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Strict subset,F1 macro,68.40 %,0.6840121928150096,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Best epoch,2,2,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,F1 macro,75.14 %,0.751449,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Accuracy,75.23 %,0.752259,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Top-3,90.29 %,0.902861,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Top-5,93.60 %,0.935994,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Strict F1,63.28 %,0.632805,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 42,Strict F1 150,60.33 %,0.603274,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Best epoch,4,4,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,F1 macro,74.07 %,0.740743,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Accuracy,74.55 %,0.745482,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Top-3,89.01 %,0.89006,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Top-5,92.02 %,0.920181,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Strict F1,66.02 %,0.660194,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 43,Strict F1 150,62.06 %,0.620582,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Best epoch,2,2,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,F1 macro,75.48 %,0.754775,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Accuracy,75.53 %,0.755271,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Top-3,89.76 %,0.89759,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Top-5,93.37 %,0.933735,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Strict F1,68.40 %,0.684012,data/reports/04_multimodal/seed_metrics.csv
+22,F2,F2 seed 44,Strict F1 150,64.75 %,0.647532,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 42,Gate moyenne,0.0138,0.013773,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 42,Gate std,0.0580,0.057994,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 42,Gate min,0.0000,4e-06,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 42,Gate max,0.6474,0.647357,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 42,Fraction image > .5,0.60 %,0.006024,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 43,Gate moyenne,0.0004,0.000375,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 43,Gate std,0.0009,0.000852,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 43,Gate min,0.0000,1e-06,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 43,Gate max,0.0128,0.012775,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 43,Fraction image > .5,0.00 %,0.0,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 44,Gate moyenne,0.0001,0.000131,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 44,Gate std,0.0003,0.000258,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 44,Gate min,0.0000,1e-06,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 44,Gate max,0.0038,0.00382,data/reports/04_multimodal/seed_metrics.csv
+20,F3,F3 seed 44,Fraction image > .5,0.00 %,0.0,data/reports/04_multimodal/seed_metrics.csv
+21,F2 seed 44,Model,Paramètres,236950,236950,data/reports/05_final_test_evaluation/metrics.json
+24,Image-only,Test interne,Accuracy,44.70 %,0.446953,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Precision macro,48.94 %,0.48944,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Recall macro,44.80 %,0.448003,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,F1 macro,44.40 %,0.444045,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Precision weighted,48.89 %,0.488865,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Recall weighted,44.70 %,0.446953,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,F1 weighted,44.34 %,0.443369,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Top-3 accuracy,64.71 %,0.647103,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Top-5 accuracy,72.69 %,0.726862,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Image-only,Test interne,Loss CE,2.2180,2.218021792159931,data/reports/06_error_analysis/model_comparison_test.csv + data/reports/03_model_training/image_only/metrics.json
+24,Text-only E2,Test interne,Accuracy,68.70 %,0.6869826937547028,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Precision macro,69.92 %,0.6991697675962382,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Recall macro,68.57 %,0.6857142857142856,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,F1 macro,67.98 %,0.6798411294488155,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Precision weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Recall weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,F1 weighted,68.07 %,0.6807442731753977,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Top-3 accuracy,86.00 %,0.8600451467268623,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Top-5 accuracy,90.37 %,0.9036869826937547,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Loss CE,1.5009,1.5009244691168482,data/reports/03_model_training/text_only/metrics.json
+24,Fusion F2,Test interne,Accuracy,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Precision macro,72.88 %,0.7287855015355015,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Recall macro,71.35 %,0.7135449735449735,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,F1 macro,70.71 %,0.7070974461841335,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Precision weighted,72.97 %,0.7297413845664411,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Recall weighted,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,F1 weighted,70.81 %,0.708083213190524,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Top-3 accuracy,88.64 %,0.8863807373965388,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Top-5 accuracy,91.95 %,0.9194883370955605,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,Loss CE,1.2216,1.2215572595596313,data/reports/05_final_test_evaluation/metrics.json
+24,Fusion F2,Test interne,precision_weighted,72.97 %,0.729741,data/reports/06_error_analysis/model_comparison_test.csv
+24,Fusion F2,Test interne,recall_weighted,71.48 %,0.714823,data/reports/06_error_analysis/model_comparison_test.csv
+24,Fusion F2,Test interne,f1_weighted,70.81 %,0.708083,data/reports/06_error_analysis/model_comparison_test.csv
+28,Fusion F2,Test strict,Accuracy,66.22 %,0.6621983914209115,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Precision macro,66.67 %,0.6666914682539683,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Recall macro,66.68 %,0.6668154761904762,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,F1 macro,63.43 %,0.6342811894895228,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Precision weighted,71.92 %,0.7192231584322737,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Recall weighted,66.22 %,0.6621983914209115,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,F1 weighted,65.86 %,0.6585989524327326,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Top-3 accuracy,83.91 %,0.839142091152815,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,Top-5 accuracy,87.67 %,0.8766756032171582,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Accuracy,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Precision macro,72.88 %,0.7287855015355015,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Recall macro,71.35 %,0.7135449735449735,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,F1 macro,70.71 %,0.7070974461841335,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Precision weighted,72.97 %,0.7297413845664411,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Recall weighted,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,F1 weighted,70.81 %,0.708083213190524,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Top-3 accuracy,88.64 %,0.8863807373965388,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test complet,Top-5 accuracy,91.95 %,0.9194883370955605,data/reports/05_final_test_evaluation/metrics.json
+28,Text-only E2,Test strict,Accuracy,64.08 %,0.6407506702412868,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Precision macro,60.24 %,0.6023650793650794,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Recall macro,60.27 %,0.6026984126984126,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,F1 macro,57.08 %,0.5708471898471899,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Precision weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Recall weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,F1 weighted,63.51 %,0.6350947235665734,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Top-3 accuracy,80.97 %,0.8096514745308311,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Top-5 accuracy,86.33 %,0.8632707774798928,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Accuracy,68.70 %,0.6869826937547028,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Precision macro,69.92 %,0.6991697675962382,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Recall macro,68.57 %,0.6857142857142856,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,F1 macro,67.98 %,0.6798411294488155,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Precision weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Recall weighted,non calculé / non sauvegardé,,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,F1 weighted,68.07 %,0.6807442731753977,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Top-3 accuracy,86.00 %,0.8600451467268623,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Top-5 accuracy,90.37 %,0.9036869826937547,data/reports/03_model_training/text_only/metrics.json
+28,Image-only,Test strict,Status,non calculé / non sauvegardé,,data/reports/05_final_test_evaluation/metrics.json + data/reports/03_model_training/image_only/metrics.json
+28,Fusion F2,Test strict,F1 macro sur 150 classes,60.89 %,0.6089099419099419,data/reports/05_final_test_evaluation/metrics.json
+28,Fusion F2,Test strict,F1 macro classes présentes,63.43 %,0.6342811894895228,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Validation,Accuracy,75.53 %,0.7552710843373494,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Precision macro,77.51 %,0.7750923890923891,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Recall macro,75.59 %,0.7559126984126984,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,F1 macro,75.48 %,0.7547750878850832,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Precision weighted,77.43 %,0.7742541824808392,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Recall weighted,75.53 %,0.7552710843373494,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,F1 weighted,75.40 %,0.7540179462441773,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Top-3 accuracy,89.76 %,0.8975903614457831,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation,Top-5 accuracy,93.37 %,0.9337349397590361,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Test interne,Accuracy,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Precision macro,72.88 %,0.7287855015355015,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Recall macro,71.35 %,0.7135449735449735,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,F1 macro,70.71 %,0.7070974461841335,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Precision weighted,72.97 %,0.7297413845664411,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Recall weighted,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,F1 weighted,70.81 %,0.708083213190524,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Top-3 accuracy,88.64 %,0.8863807373965388,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test interne,Top-5 accuracy,91.95 %,0.9194883370955605,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Accuracy,66.22 %,0.6621983914209115,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Precision macro,66.67 %,0.6666914682539683,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Recall macro,66.68 %,0.6668154761904762,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,F1 macro,63.43 %,0.6342811894895228,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Precision weighted,71.92 %,0.7192231584322737,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Recall weighted,66.22 %,0.6621983914209115,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,F1 weighted,65.86 %,0.6585989524327326,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Top-3 accuracy,83.91 %,0.839142091152815,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Test strict,Top-5 accuracy,87.67 %,0.8766756032171582,data/reports/05_final_test_evaluation/metrics.json
+26,Fusion F2,Validation strict,Accuracy,74.53 %,0.7452574525745257,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Precision macro,71.27 %,0.7127487145092779,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Recall macro,71.11 %,0.7111334674714956,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,F1 macro,68.40 %,0.6840121928150096,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,F1 weighted,73.84 %,0.7383619391749472,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Top-3 accuracy,89.43 %,0.8943089430894309,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Top-5 accuracy,91.87 %,0.9186991869918699,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Accuracy,41.73 %,0.4173441734417344,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Precision macro,41.94 %,0.4194388944388945,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Recall macro,39.02 %,0.3901653901653902,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,F1 macro,37.07 %,0.3706673280099853,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,F1 weighted,42.00 %,0.4200456273627005,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Top-3 accuracy,65.04 %,0.6504065040650406,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Top-5 accuracy,71.82 %,0.7181571815718157,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Accuracy,68.29 %,0.6829268292682927,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Precision macro,64.07 %,0.6407444668008049,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Recall macro,64.14 %,0.6414151576123407,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,F1 macro,61.98 %,0.6197909680304046,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,F1 weighted,67.71 %,0.6771365039657723,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Top-3 accuracy,83.74 %,0.8373983739837398,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Top-5 accuracy,89.43 %,0.8943089430894309,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Accuracy,72.36 %,0.7235772357723578,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Precision macro,68.57 %,0.6857142857142857,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Recall macro,69.95 %,0.6994821569289654,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,F1 macro,66.68 %,0.6668362960916153,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,F1 weighted,71.40 %,0.7140171556838223,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Top-3 accuracy,86.72 %,0.8672086720867209,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Top-5 accuracy,89.97 %,0.8997289972899729,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Accuracy,74.53 %,0.7452574525745257,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Precision macro,71.27 %,0.7127487145092779,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Recall macro,71.11 %,0.7111334674714956,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,F1 macro,68.40 %,0.6840121928150096,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Precision weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Recall weighted,non calculé / non sauvegardé,,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,F1 weighted,73.84 %,0.7383619391749472,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Top-3 accuracy,89.43 %,0.8943089430894309,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Top-5 accuracy,91.87 %,0.9186991869918699,data/reports/04_multimodal/metrics.json
+27,Fusion F2,Test interne,Accuracy,71.48 %,0.7148231753197893,data/reports/05_final_test_evaluation/metrics.json
+27,Fusion F2,Test interne,Accuracy IC95 low,68.92 %,0.6892400300978179,data/reports/05_final_test_evaluation/metrics.json + bootstrap_ci_test.json
+27,Fusion F2,Test interne,Accuracy IC95 high,73.97 %,0.7396538750940557,data/reports/05_final_test_evaluation/metrics.json + bootstrap_ci_test.json
+27,Fusion F2,Test interne,F1 macro,70.71 %,0.7070974461841335,data/reports/05_final_test_evaluation/metrics.json
+27,Fusion F2,Test interne,F1 macro IC95 low,67.31 %,0.6731321953170634,data/reports/05_final_test_evaluation/metrics.json + bootstrap_ci_test.json
+27,Fusion F2,Test interne,F1 macro IC95 high,71.90 %,0.7190397740241402,data/reports/05_final_test_evaluation/metrics.json + bootstrap_ci_test.json
+27,F2 vs F1,Validation,Δ F1 macro (points),1.7848,1.784847692238345,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,Bootstrap IC95 low (points),-0.0130,-0.012991856394723713,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,Bootstrap IC95 high (points),3.5886,3.588616222699894,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,p / Holm,0.0527,0.05266666666666667,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs Texte,Validation,Δ F1 macro (points),6.0655,6.065503839826835,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs Texte,Validation,Bootstrap IC95 low (points),4.0675,4.067450098276956,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs Texte,Validation,Bootstrap IC95 high (points),8.0836,8.083594936101816,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs Texte,Validation,p / Holm,0.0010,0.000999666777740753,data/reports/04_multimodal/statistical_analysis.json
+27,F1 vs Texte,Validation,Δ F1 macro (points),4.2807,4.280656147588491,data/reports/04_multimodal/statistical_analysis.json
+27,F1 vs Texte,Validation,Bootstrap IC95 low (points),2.7898,2.7898237646240416,data/reports/04_multimodal/statistical_analysis.json
+27,F1 vs Texte,Validation,Bootstrap IC95 high (points),5.8952,5.895209745620166,data/reports/04_multimodal/statistical_analysis.json
+27,F1 vs Texte,Validation,p / Holm,0.0010,0.000999666777740753,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,McNemar a_correct_b_wrong,92,92,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,McNemar a_wrong_b_correct,69,69,data/reports/04_multimodal/statistical_analysis.json
+27,F2 vs F1,Validation,McNemar p_exact,0.0826,0.08262582271649331,data/reports/04_multimodal/statistical_analysis.json
+32,Fusion F2,Test interne,F1=100 classes,10,10,data/reports/05_final_test_evaluation/per_species_report_test.csv
+32,Fusion F2,Test interne,F2 vs E2 améliorées,81,81,data/reports/06_error_analysis/species_delta_f2_vs_text.csv
+32,Fusion F2,Test interne,F2 vs E2 dégradées,49,49,data/reports/06_error_analysis/species_delta_f2_vs_text.csv
+32,Fusion F2,Test interne,F2 vs E2 inchangées,20,20,data/reports/06_error_analysis/species_delta_f2_vs_text.csv
+33,Common_Raven,Confusions,→ Fish_Crow,7,7,data/reports/06_error_analysis/figures/top_confused_pairs_f2.png
+33,Whip_poor_Will,Confusions,→ Chuck_wills_Widow,6,6,data/reports/06_error_analysis/figures/top_confused_pairs_f2.png
+33,Barn_Swallow,Confusions,→ Cliff_Swallow,4,4,data/reports/06_error_analysis/figures/top_confused_pairs_f2.png
+33,Common_Tern,Confusions,→ Artic_Tern,4,4,data/reports/06_error_analysis/figures/top_confused_pairs_f2.png
+33,Bairds_Sparrow,Confusions,→ Henslows_Sparrow,3,3,data/reports/06_error_analysis/figures/top_confused_pairs_f2.png
+34,Fusion F2,Test interne,Confiance correcte,0.6053,0.6053,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+34,Fusion F2,Test interne,Confiance incorrecte,0.2873,0.2873,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+34,Fusion F2,Validation,ECE Validation,0.2393,0.2393,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+34,Fusion F2,Validation,Confiance moyenne Validation,51.59 %,0.5159,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+34,Fusion F2,Validation,Accuracy Validation,75.50 %,0.755,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+34,Fusion F2,Test interne,ECE Test,non calculé / non sauvegardé,,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration
+37,CLIP ZS-1,50 classes Unseen,Accuracy Top-1,68.91 %,0.689056,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,Accuracy Top-1,69.11 %,0.691101,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,Top-3 accuracy,89.84 %,0.898398,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,Top-3 accuracy,90.56 %,0.905557,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,Top-5 accuracy,95.09 %,0.950904,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,Top-5 accuracy,95.33 %,0.95329,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,Precision macro,70.66 %,0.706567,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,Precision macro,71.27 %,0.712689,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,Recall macro,69.12 %,0.691203,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,Recall macro,69.30 %,0.692958,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,F1 macro,67.10 %,0.671043,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,F1 macro,67.41 %,0.674126,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,F1 weighted,66.95 %,0.669488,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,F1 weighted,67.27 %,0.672656,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,n images,2933,2933,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-1,50 classes Unseen,n classes,50,50,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,n images,2933,2933,data/reports/07_zero_shot/zero_shot_metrics.csv
+37,CLIP ZS-2,50 classes Unseen,n classes,50,50,data/reports/07_zero_shot/zero_shot_metrics.csv

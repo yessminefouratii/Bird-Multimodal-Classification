@@ -1,0 +1,622 @@
+{
+  "phase": "final_test_evaluation",
+  "created_at": "2026-12-06 23:14:49",
+  "checkpoint": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\seed44.pt",
+    "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+    "epoch": 2,
+    "parameters": 236950,
+    "validation_f1": 0.7547750878850832,
+    "fusion": "F2",
+    "seed": 44,
+    "test_used_for_selection": false
+  },
+  "selection": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\selection.json",
+    "sha256": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568",
+    "selected": "F2",
+    "seed": 44,
+    "metric": "f1_macro_validation",
+    "reason": "F2 est le seul challenger admissible et depasse F1 de 1.21 points en moyenne."
+  },
+  "test": {
+    "metrics": {
+      "n": 1329,
+      "accuracy": 0.7148231753197893,
+      "precision_macro": 0.7287855015355015,
+      "recall_macro": 0.7135449735449735,
+      "f1_macro": 0.7070974461841335,
+      "precision_weighted": 0.7297413845664411,
+      "recall_weighted": 0.7148231753197893,
+      "f1_weighted": 0.708083213190524,
+      "top3_accuracy": 0.8863807373965388,
+      "top5_accuracy": 0.9194883370955605,
+      "loss_ce": 1.2215572595596313
+    },
+    "strict_present": {
+      "n": 373,
+      "accuracy": 0.6621983914209115,
+      "precision_macro": 0.6666914682539683,
+      "recall_macro": 0.6668154761904762,
+      "f1_macro": 0.6342811894895228,
+      "precision_weighted": 0.7192231584322737,
+      "recall_weighted": 0.6621983914209115,
+      "f1_weighted": 0.6585989524327326,
+      "top3_accuracy": 0.839142091152815,
+      "top5_accuracy": 0.8766756032171582,
+      "loss_ce": 1.4500285387039185
+    },
+    "strict_all_150": {
+      "n": 373,
+      "accuracy": 0.6621983914209115,
+      "precision_macro": 0.6400238095238094,
+      "recall_macro": 0.6401428571428571,
+      "f1_macro": 0.6089099419099419,
+      "precision_weighted": 0.7192231584322737,
+      "recall_weighted": 0.6621983914209115,
+      "f1_weighted": 0.6585989524327326,
+      "top3_accuracy": 0.839142091152815,
+      "top5_accuracy": 0.8766756032171582,
+      "loss_ce": 1.4500285387039185
+    },
+    "bootstrap_ci_95": {
+      "n_boot": 1000,
+      "seed": 20261207,
+      "accuracy": {
+        "low": 0.6892400300978179,
+        "high": 0.7396538750940557,
+        "mean": 0.7149683972911964,
+        "std": 0.01249525139409837
+      },
+      "f1_macro": {
+        "low": 0.6731321953170634,
+        "high": 0.7190397740241402,
+        "mean": 0.6967132064586662,
+        "std": 0.011494850920786184
+      }
+    },
+    "strict_bootstrap_ci_95": {
+      "n_boot": 1000,
+      "seed": 20261208,
+      "label_set": "present",
+      "accuracy": {
+        "low": 0.6138739946380697,
+        "high": 0.7078418230563003,
+        "mean": 0.6617640750670242,
+        "std": 0.024372672056468942
+      },
+      "f1_macro": {
+        "low": 0.5432540445704686,
+        "high": 0.6431889947044591,
+        "mean": 0.5941793634723813,
+        "std": 0.025079458084498317
+      }
+    }
+  },
+  "validation": {
+    "metrics": {
+      "n": 1328,
+      "accuracy": 0.7552710843373494,
+      "precision_macro": 0.7750923890923891,
+      "recall_macro": 0.7559126984126984,
+      "f1_macro": 0.7547750878850832,
+      "precision_weighted": 0.7742541824808392,
+      "recall_weighted": 0.7552710843373494,
+      "f1_weighted": 0.7540179462441773,
+      "top3_accuracy": 0.8975903614457831,
+      "top5_accuracy": 0.9337349397590361
+    },
+    "strict_present": {
+      "n": 369,
+      "accuracy": 0.7452574525745257,
+      "precision_macro": 0.7127487145092779,
+      "recall_macro": 0.7111334674714956,
+      "f1_macro": 0.6840121928150096,
+      "precision_weighted": 0.7835441132189098,
+      "recall_weighted": 0.7452574525745257,
+      "f1_weighted": 0.7383619391749472,
+      "top3_accuracy": 0.8943089430894309,
+      "top5_accuracy": 0.9186991869918699
+    },
+    "strict_all_150": {
+      "n": 369,
+      "accuracy": 0.7452574525745257,
+      "precision_macro": 0.6747354497354497,
+      "recall_macro": 0.6732063492063491,
+      "f1_macro": 0.6475315425315424,
+      "precision_weighted": 0.7835441132189098,
+      "recall_weighted": 0.7452574525745257,
+      "f1_weighted": 0.7383619391749472,
+      "top3_accuracy": 0.8943089430894309,
+      "top5_accuracy": 0.9186991869918699
+    }
+  },
+  "comparison": [
+    {
+      "scope": "overall_150",
+      "metric": "accuracy",
+      "validation": 0.7552710843373494,
+      "test": 0.7148231753197893,
+      "delta_points": -4.044790901756001
+    },
+    {
+      "scope": "overall_150",
+      "metric": "precision_macro",
+      "validation": 0.7750923890923891,
+      "test": 0.7287855015355015,
+      "delta_points": -4.630688755688761
+    },
+    {
+      "scope": "overall_150",
+      "metric": "recall_macro",
+      "validation": 0.7559126984126984,
+      "test": 0.7135449735449735,
+      "delta_points": -4.236772486772489
+    },
+    {
+      "scope": "overall_150",
+      "metric": "f1_macro",
+      "validation": 0.7547750878850832,
+      "test": 0.7070974461841335,
+      "delta_points": -4.767764170094968
+    },
+    {
+      "scope": "overall_150",
+      "metric": "precision_weighted",
+      "validation": 0.7742541824808392,
+      "test": 0.7297413845664411,
+      "delta_points": -4.451279791439811
+    },
+    {
+      "scope": "overall_150",
+      "metric": "recall_weighted",
+      "validation": 0.7552710843373494,
+      "test": 0.7148231753197893,
+      "delta_points": -4.044790901756001
+    },
+    {
+      "scope": "overall_150",
+      "metric": "f1_weighted",
+      "validation": 0.7540179462441773,
+      "test": 0.708083213190524,
+      "delta_points": -4.593473305365325
+    },
+    {
+      "scope": "overall_150",
+      "metric": "top3_accuracy",
+      "validation": 0.8975903614457831,
+      "test": 0.8863807373965388,
+      "delta_points": -1.1209624049244304
+    },
+    {
+      "scope": "overall_150",
+      "metric": "top5_accuracy",
+      "validation": 0.9337349397590361,
+      "test": 0.9194883370955605,
+      "delta_points": -1.424660266347555
+    },
+    {
+      "scope": "strict_present",
+      "metric": "accuracy",
+      "validation": 0.7452574525745257,
+      "test": 0.6621983914209115,
+      "delta_points": -8.305906115361417
+    },
+    {
+      "scope": "strict_present",
+      "metric": "precision_macro",
+      "validation": 0.7127487145092779,
+      "test": 0.6666914682539683,
+      "delta_points": -4.605724625530961
+    },
+    {
+      "scope": "strict_present",
+      "metric": "recall_macro",
+      "validation": 0.7111334674714956,
+      "test": 0.6668154761904762,
+      "delta_points": -4.431799128101943
+    },
+    {
+      "scope": "strict_present",
+      "metric": "f1_macro",
+      "validation": 0.6840121928150096,
+      "test": 0.6342811894895228,
+      "delta_points": -4.9731003325486745
+    },
+    {
+      "scope": "strict_present",
+      "metric": "precision_weighted",
+      "validation": 0.7835441132189098,
+      "test": 0.7192231584322737,
+      "delta_points": -6.432095478663613
+    },
+    {
+      "scope": "strict_present",
+      "metric": "recall_weighted",
+      "validation": 0.7452574525745257,
+      "test": 0.6621983914209115,
+      "delta_points": -8.305906115361417
+    },
+    {
+      "scope": "strict_present",
+      "metric": "f1_weighted",
+      "validation": 0.7383619391749472,
+      "test": 0.6585989524327326,
+      "delta_points": -7.976298674221461
+    },
+    {
+      "scope": "strict_present",
+      "metric": "top3_accuracy",
+      "validation": 0.8943089430894309,
+      "test": 0.839142091152815,
+      "delta_points": -5.516685193661585
+    },
+    {
+      "scope": "strict_present",
+      "metric": "top5_accuracy",
+      "validation": 0.9186991869918699,
+      "test": 0.8766756032171582,
+      "delta_points": -4.202358377471171
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "accuracy",
+      "validation": 0.7452574525745257,
+      "test": 0.6621983914209115,
+      "delta_points": -8.305906115361417
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "precision_macro",
+      "validation": 0.6747354497354497,
+      "test": 0.6400238095238094,
+      "delta_points": -3.4711640211640304
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "recall_macro",
+      "validation": 0.6732063492063491,
+      "test": 0.6401428571428571,
+      "delta_points": -3.3063492063492017
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "f1_macro",
+      "validation": 0.6475315425315424,
+      "test": 0.6089099419099419,
+      "delta_points": -3.8621600621600582
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "precision_weighted",
+      "validation": 0.7835441132189098,
+      "test": 0.7192231584322737,
+      "delta_points": -6.432095478663613
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "recall_weighted",
+      "validation": 0.7452574525745257,
+      "test": 0.6621983914209115,
+      "delta_points": -8.305906115361417
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "f1_weighted",
+      "validation": 0.7383619391749472,
+      "test": 0.6585989524327326,
+      "delta_points": -7.976298674221461
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "top3_accuracy",
+      "validation": 0.8943089430894309,
+      "test": 0.839142091152815,
+      "delta_points": -5.516685193661585
+    },
+    {
+      "scope": "strict_all_150",
+      "metric": "top5_accuracy",
+      "validation": 0.9186991869918699,
+      "test": 0.8766756032171582,
+      "delta_points": -4.202358377471171
+    }
+  ],
+  "per_class_extremes": {
+    "best_f1": [
+      {
+        "label": 18,
+        "species": "Bronzed_Cowbird",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "label": 32,
+        "species": "Eared_Grebe",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "label": 35,
+        "species": "Evening_Grosbeak",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "label": 37,
+        "species": "Rose_breasted_Grosbeak",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      {
+        "label": 49,
+        "species": "Green_Violetear",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      }
+    ],
+    "worst_f1": [
+      {
+        "label": 72,
+        "species": "Whip_poor_Will",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 7
+      },
+      {
+        "label": 23,
+        "species": "Least_Flycatcher",
+        "precision": 0.125,
+        "recall": 0.125,
+        "f1": 0.125,
+        "support": 8
+      },
+      {
+        "label": 93,
+        "species": "Vesper_Sparrow",
+        "precision": 0.13333333333333333,
+        "recall": 0.2222222222222222,
+        "f1": 0.16666666666666666,
+        "support": 9
+      },
+      {
+        "label": 89,
+        "species": "Nelsons_Sparrow",
+        "precision": 0.5,
+        "recall": 0.1111111111111111,
+        "f1": 0.18181818181818182,
+        "support": 9
+      },
+      {
+        "label": 112,
+        "species": "Philadelphia_Vireo",
+        "precision": 0.2222222222222222,
+        "recall": 0.2222222222222222,
+        "f1": 0.2222222222222222,
+        "support": 9
+      }
+    ],
+    "n_classes": 150,
+    "n_support_zero": 0
+  },
+  "top_confused_pairs": [
+    {
+      "true_label": 74,
+      "true_species": "Common_Raven",
+      "predicted_label": 21,
+      "predicted_species": "Fish_Crow",
+      "count": 7,
+      "true_support": 9,
+      "rate_within_species": 0.7777777777777778
+    },
+    {
+      "true_label": 72,
+      "true_species": "Whip_poor_Will",
+      "predicted_label": 15,
+      "predicted_species": "Chuck_wills_Widow",
+      "count": 6,
+      "true_support": 7,
+      "rate_within_species": 0.8571428571428571
+    },
+    {
+      "true_label": 97,
+      "true_species": "Barn_Swallow",
+      "predicted_label": 98,
+      "predicted_species": "Cliff_Swallow",
+      "count": 4,
+      "true_support": 9,
+      "rate_within_species": 0.4444444444444444
+    },
+    {
+      "true_label": 104,
+      "true_species": "Common_Tern",
+      "predicted_label": 101,
+      "predicted_species": "Artic_Tern",
+      "count": 4,
+      "true_support": 9,
+      "rate_within_species": 0.4444444444444444
+    },
+    {
+      "true_label": 79,
+      "true_species": "Bairds_Sparrow",
+      "predicted_label": 86,
+      "predicted_species": "Henslows_Sparrow",
+      "count": 3,
+      "true_support": 7,
+      "rate_within_species": 0.42857142857142855
+    },
+    {
+      "true_label": 80,
+      "true_species": "Brewers_Sparrow",
+      "predicted_label": 93,
+      "predicted_species": "Vesper_Sparrow",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 98,
+      "true_species": "Cliff_Swallow",
+      "predicted_label": 97,
+      "predicted_species": "Barn_Swallow",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 106,
+      "true_species": "Forsters_Tern",
+      "predicted_label": 104,
+      "predicted_species": "Common_Tern",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 131,
+      "true_species": "Prairie_Warbler",
+      "predicted_label": 119,
+      "predicted_species": "Blue_winged_Warbler",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 44,
+      "true_species": "Ring_billed_Gull",
+      "predicted_label": 39,
+      "predicted_species": "California_Gull",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 5,
+      "true_species": "Rusty_Blackbird",
+      "predicted_label": 19,
+      "predicted_species": "Shiny_Cowbird",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.3333333333333333
+    },
+    {
+      "true_label": 46,
+      "true_species": "Annas_Hummingbird",
+      "predicted_label": 47,
+      "predicted_species": "Ruby_throated_Hummingbird",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 143,
+      "true_species": "Bewicks_Wren",
+      "predicted_label": 147,
+      "predicted_species": "Rock_Wren",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 34,
+      "true_species": "Blue_Grosbeak",
+      "predicted_label": 52,
+      "predicted_species": "Florida_Jay",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 51,
+      "true_species": "Blue_Jay",
+      "predicted_label": 52,
+      "predicted_species": "Florida_Jay",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 80,
+      "true_species": "Brewers_Sparrow",
+      "predicted_label": 82,
+      "predicted_species": "Clay_colored_Sparrow",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 144,
+      "true_species": "Cactus_Wren",
+      "predicted_label": 109,
+      "predicted_species": "Sage_Thrasher",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 39,
+      "true_species": "California_Gull",
+      "predicted_label": 40,
+      "predicted_species": "Glaucous_winged_Gull",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 39,
+      "true_species": "California_Gull",
+      "predicted_label": 42,
+      "predicted_species": "Herring_Gull",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    },
+    {
+      "true_label": 103,
+      "true_species": "Caspian_Tern",
+      "predicted_label": 105,
+      "predicted_species": "Elegant_Tern",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.2222222222222222
+    }
+  ],
+  "audit": {
+    "n_test_images": 1329,
+    "n_test_rows": 13290,
+    "n_test_rows_any_train_match": 2547,
+    "n_test_rows_same_label_match": 1599,
+    "n_test_images_with_same_label_match": 956,
+    "n_test_images_without_same_label_match": 373,
+    "n_test_classes_without_same_label_match": 142
+  },
+  "policy": {
+    "test_evaluated_once": true,
+    "test_used_for_selection": false,
+    "retraining": false,
+    "hyperparameter_tuning": false,
+    "threshold_or_calibration_change": false,
+    "tfidf_mode": "transform_only",
+    "zero_shot_opened": false,
+    "model_modified_after_test": false
+  },
+  "post_run_corrections": [
+    {
+      "artifact": "test.strict_bootstrap_ci_95",
+      "reason": "Macro F1 bootstrap recalculee sur les classes presentes, coherente avec l estimation ponctuelle stricte (label_set=present).",
+      "model_inference": false,
+      "test_labels_used": true
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+target,species_id,species_name,template_index,prompt
+0,0,Black_footed_Albatross,0,a photo of a Black footed Albatross.
+0,0,Black_footed_Albatross,1,a photo of the bird species Black footed Albatross.
+0,0,Black_footed_Albatross,2,a bird called Black footed Albatross.
+0,0,Black_footed_Albatross,3,a wildlife photograph of a Black footed Albatross.
+0,0,Black_footed_Albatross,4,a close-up photo of a Black footed Albatross.
+0,0,Black_footed_Albatross,5,a Black footed Albatross perched on a branch.
+0,0,Black_footed_Albatross,6,a natural photograph of a Black footed Albatross.
+1,3,Groove_billed_Ani,0,a photo of a Groove billed Ani.
+1,3,Groove_billed_Ani,1,a photo of the bird species Groove billed Ani.
+1,3,Groove_billed_Ani,2,a bird called Groove billed Ani.
+1,3,Groove_billed_Ani,3,a wildlife photograph of a Groove billed Ani.
+1,3,Groove_billed_Ani,4,a close-up photo of a Groove billed Ani.
+1,3,Groove_billed_Ani,5,a Groove billed Ani perched on a branch.
+1,3,Groove_billed_Ani,6,a natural photograph of a Groove billed Ani.
+2,5,Least_Auklet,0,a photo of a Least Auklet.
+2,5,Least_Auklet,1,a photo of the bird species Least Auklet.
+2,5,Least_Auklet,2,a bird called Least Auklet.
+2,5,Least_Auklet,3,a wildlife photograph of a Least Auklet.
+2,5,Least_Auklet,4,a close-up photo of a Least Auklet.
+2,5,Least_Auklet,5,a Least Auklet perched on a branch.
+2,5,Least_Auklet,6,a natural photograph of a Least Auklet.
+3,7,Rhinoceros_Auklet,0,a photo of a Rhinoceros Auklet.
+3,7,Rhinoceros_Auklet,1,a photo of the bird species Rhinoceros Auklet.
+3,7,Rhinoceros_Auklet,2,a bird called Rhinoceros Auklet.
+3,7,Rhinoceros_Auklet,3,a wildlife photograph of a Rhinoceros Auklet.
+3,7,Rhinoceros_Auklet,4,a close-up photo of a Rhinoceros Auklet.
+3,7,Rhinoceros_Auklet,5,a Rhinoceros Auklet perched on a branch.
+3,7,Rhinoceros_Auklet,6,a natural photograph of a Rhinoceros Auklet.
+4,8,Brewers_Blackbird,0,a photo of a Brewers Blackbird.
+4,8,Brewers_Blackbird,1,a photo of the bird species Brewers Blackbird.
+4,8,Brewers_Blackbird,2,a bird called Brewers Blackbird.
+4,8,Brewers_Blackbird,3,a wildlife photograph of a Brewers Blackbird.
+4,8,Brewers_Blackbird,4,a close-up photo of a Brewers Blackbird.
+4,8,Brewers_Blackbird,5,a Brewers Blackbird perched on a branch.
+4,8,Brewers_Blackbird,6,a natural photograph of a Brewers Blackbird.
+5,13,Indigo_Bunting,0,a photo of a Indigo Bunting.
+5,13,Indigo_Bunting,1,a photo of the bird species Indigo Bunting.
+5,13,Indigo_Bunting,2,a bird called Indigo Bunting.
+5,13,Indigo_Bunting,3,a wildlife photograph of a Indigo Bunting.
+5,13,Indigo_Bunting,4,a close-up photo of a Indigo Bunting.
+5,13,Indigo_Bunting,5,a Indigo Bunting perched on a branch.
+5,13,Indigo_Bunting,6,a natural photograph of a Indigo Bunting.
+6,22,Brandts_Cormorant,0,a photo of a Brandts Cormorant.
+6,22,Brandts_Cormorant,1,a photo of the bird species Brandts Cormorant.
+6,22,Brandts_Cormorant,2,a bird called Brandts Cormorant.
+6,22,Brandts_Cormorant,3,a wildlife photograph of a Brandts Cormorant.
+6,22,Brandts_Cormorant,4,a close-up photo of a Brandts Cormorant.
+6,22,Brandts_Cormorant,5,a Brandts Cormorant perched on a branch.
+6,22,Brandts_Cormorant,6,a natural photograph of a Brandts Cormorant.
+7,28,American_Crow,0,a photo of a American Crow.
+7,28,American_Crow,1,a photo of the bird species American Crow.
+7,28,American_Crow,2,a bird called American Crow.
+7,28,American_Crow,3,a wildlife photograph of a American Crow.
+7,28,American_Crow,4,a close-up photo of a American Crow.
+7,28,American_Crow,5,a American Crow perched on a branch.
+7,28,American_Crow,6,a natural photograph of a American Crow.
+8,30,Black_billed_Cuckoo,0,a photo of a Black billed Cuckoo.
+8,30,Black_billed_Cuckoo,1,a photo of the bird species Black billed Cuckoo.
+8,30,Black_billed_Cuckoo,2,a bird called Black billed Cuckoo.
+8,30,Black_billed_Cuckoo,3,a wildlife photograph of a Black billed Cuckoo.
+8,30,Black_billed_Cuckoo,4,a close-up photo of a Black billed Cuckoo.
+8,30,Black_billed_Cuckoo,5,a Black billed Cuckoo perched on a branch.
+8,30,Black_billed_Cuckoo,6,a natural photograph of a Black billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,0,a photo of a Yellow billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,1,a photo of the bird species Yellow billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,2,a bird called Yellow billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,3,a wildlife photograph of a Yellow billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,4,a close-up photo of a Yellow billed Cuckoo.
+9,32,Yellow_billed_Cuckoo,5,a Yellow billed Cuckoo perched on a branch.
+9,32,Yellow_billed_Cuckoo,6,a natural photograph of a Yellow billed Cuckoo.
+10,33,Gray_crowned_Rosy_Finch,0,a photo of a Gray crowned Rosy Finch.
+10,33,Gray_crowned_Rosy_Finch,1,a photo of the bird species Gray crowned Rosy Finch.
+10,33,Gray_crowned_Rosy_Finch,2,a bird called Gray crowned Rosy Finch.
+10,33,Gray_crowned_Rosy_Finch,3,a wildlife photograph of a Gray crowned Rosy Finch.
+10,33,Gray_crowned_Rosy_Finch,4,a close-up photo of a Gray crowned Rosy Finch.
+10,33,Gray_crowned_Rosy_Finch,5,a Gray crowned Rosy Finch perched on a branch.
+10,33,Gray_crowned_Rosy_Finch,6,a natural photograph of a Gray crowned Rosy Finch.
+11,34,Purple_Finch,0,a photo of a Purple Finch.
+11,34,Purple_Finch,1,a photo of the bird species Purple Finch.
+11,34,Purple_Finch,2,a bird called Purple Finch.
+11,34,Purple_Finch,3,a wildlife photograph of a Purple Finch.
+11,34,Purple_Finch,4,a close-up photo of a Purple Finch.
+11,34,Purple_Finch,5,a Purple Finch perched on a branch.
+11,34,Purple_Finch,6,a natural photograph of a Purple Finch.
+12,35,Northern_Flicker,0,a photo of a Northern Flicker.
+12,35,Northern_Flicker,1,a photo of the bird species Northern Flicker.
+12,35,Northern_Flicker,2,a bird called Northern Flicker.
+12,35,Northern_Flicker,3,a wildlife photograph of a Northern Flicker.
+12,35,Northern_Flicker,4,a close-up photo of a Northern Flicker.
+12,35,Northern_Flicker,5,a Northern Flicker perched on a branch.
+12,35,Northern_Flicker,6,a natural photograph of a Northern Flicker.
+13,36,Acadian_Flycatcher,0,a photo of a Acadian Flycatcher.
+13,36,Acadian_Flycatcher,1,a photo of the bird species Acadian Flycatcher.
+13,36,Acadian_Flycatcher,2,a bird called Acadian Flycatcher.
+13,36,Acadian_Flycatcher,3,a wildlife photograph of a Acadian Flycatcher.
+13,36,Acadian_Flycatcher,4,a close-up photo of a Acadian Flycatcher.
+13,36,Acadian_Flycatcher,5,a Acadian Flycatcher perched on a branch.
+13,36,Acadian_Flycatcher,6,a natural photograph of a Acadian Flycatcher.
+14,37,Great_Crested_Flycatcher,0,a photo of a Great Crested Flycatcher.
+14,37,Great_Crested_Flycatcher,1,a photo of the bird species Great Crested Flycatcher.
+14,37,Great_Crested_Flycatcher,2,a bird called Great Crested Flycatcher.
+14,37,Great_Crested_Flycatcher,3,a wildlife photograph of a Great Crested Flycatcher.
+14,37,Great_Crested_Flycatcher,4,a close-up photo of a Great Crested Flycatcher.
+14,37,Great_Crested_Flycatcher,5,a Great Crested Flycatcher perched on a branch.
+14,37,Great_Crested_Flycatcher,6,a natural photograph of a Great Crested Flycatcher.
+15,42,Yellow_bellied_Flycatcher,0,a photo of a Yellow bellied Flycatcher.
+15,42,Yellow_bellied_Flycatcher,1,a photo of the bird species Yellow bellied Flycatcher.
+15,42,Yellow_bellied_Flycatcher,2,a bird called Yellow bellied Flycatcher.
+15,42,Yellow_bellied_Flycatcher,3,a wildlife photograph of a Yellow bellied Flycatcher.
+15,42,Yellow_bellied_Flycatcher,4,a close-up photo of a Yellow bellied Flycatcher.
+15,42,Yellow_bellied_Flycatcher,5,a Yellow bellied Flycatcher perched on a branch.
+15,42,Yellow_bellied_Flycatcher,6,a natural photograph of a Yellow bellied Flycatcher.
+16,48,Boat_tailed_Grackle,0,a photo of a Boat tailed Grackle.
+16,48,Boat_tailed_Grackle,1,a photo of the bird species Boat tailed Grackle.
+16,48,Boat_tailed_Grackle,2,a bird called Boat tailed Grackle.
+16,48,Boat_tailed_Grackle,3,a wildlife photograph of a Boat tailed Grackle.
+16,48,Boat_tailed_Grackle,4,a close-up photo of a Boat tailed Grackle.
+16,48,Boat_tailed_Grackle,5,a Boat tailed Grackle perched on a branch.
+16,48,Boat_tailed_Grackle,6,a natural photograph of a Boat tailed Grackle.
+17,50,Horned_Grebe,0,a photo of a Horned Grebe.
+17,50,Horned_Grebe,1,a photo of the bird species Horned Grebe.
+17,50,Horned_Grebe,2,a bird called Horned Grebe.
+17,50,Horned_Grebe,3,a wildlife photograph of a Horned Grebe.
+17,50,Horned_Grebe,4,a close-up photo of a Horned Grebe.
+17,50,Horned_Grebe,5,a Horned Grebe perched on a branch.
+17,50,Horned_Grebe,6,a natural photograph of a Horned Grebe.
+18,52,Western_Grebe,0,a photo of a Western Grebe.
+18,52,Western_Grebe,1,a photo of the bird species Western Grebe.
+18,52,Western_Grebe,2,a bird called Western Grebe.
+18,52,Western_Grebe,3,a wildlife photograph of a Western Grebe.
+18,52,Western_Grebe,4,a close-up photo of a Western Grebe.
+18,52,Western_Grebe,5,a Western Grebe perched on a branch.
+18,52,Western_Grebe,6,a natural photograph of a Western Grebe.
+19,65,Western_Gull,0,a photo of a Western Gull.
+19,65,Western_Gull,1,a photo of the bird species Western Gull.
+19,65,Western_Gull,2,a bird called Western Gull.
+19,65,Western_Gull,3,a wildlife photograph of a Western Gull.
+19,65,Western_Gull,4,a close-up photo of a Western Gull.
+19,65,Western_Gull,5,a Western Gull perched on a branch.
+19,65,Western_Gull,6,a natural photograph of a Western Gull.
+20,71,Pomarine_Jaeger,0,a photo of a Pomarine Jaeger.
+20,71,Pomarine_Jaeger,1,a photo of the bird species Pomarine Jaeger.
+20,71,Pomarine_Jaeger,2,a bird called Pomarine Jaeger.
+20,71,Pomarine_Jaeger,3,a wildlife photograph of a Pomarine Jaeger.
+20,71,Pomarine_Jaeger,4,a close-up photo of a Pomarine Jaeger.
+20,71,Pomarine_Jaeger,5,a Pomarine Jaeger perched on a branch.
+20,71,Pomarine_Jaeger,6,a natural photograph of a Pomarine Jaeger.
+21,78,Belted_Kingfisher,0,a photo of a Belted Kingfisher.
+21,78,Belted_Kingfisher,1,a photo of the bird species Belted Kingfisher.
+21,78,Belted_Kingfisher,2,a bird called Belted Kingfisher.
+21,78,Belted_Kingfisher,3,a wildlife photograph of a Belted Kingfisher.
+21,78,Belted_Kingfisher,4,a close-up photo of a Belted Kingfisher.
+21,78,Belted_Kingfisher,5,a Belted Kingfisher perched on a branch.
+21,78,Belted_Kingfisher,6,a natural photograph of a Belted Kingfisher.
+22,82,White_breasted_Kingfisher,0,a photo of a White breasted Kingfisher.
+22,82,White_breasted_Kingfisher,1,a photo of the bird species White breasted Kingfisher.
+22,82,White_breasted_Kingfisher,2,a bird called White breasted Kingfisher.
+22,82,White_breasted_Kingfisher,3,a wildlife photograph of a White breasted Kingfisher.
+22,82,White_breasted_Kingfisher,4,a close-up photo of a White breasted Kingfisher.
+22,82,White_breasted_Kingfisher,5,a White breasted Kingfisher perched on a branch.
+22,82,White_breasted_Kingfisher,6,a natural photograph of a White breasted Kingfisher.
+23,83,Red_legged_Kittiwake,0,a photo of a Red legged Kittiwake.
+23,83,Red_legged_Kittiwake,1,a photo of the bird species Red legged Kittiwake.
+23,83,Red_legged_Kittiwake,2,a bird called Red legged Kittiwake.
+23,83,Red_legged_Kittiwake,3,a wildlife photograph of a Red legged Kittiwake.
+23,83,Red_legged_Kittiwake,4,a close-up photo of a Red legged Kittiwake.
+23,83,Red_legged_Kittiwake,5,a Red legged Kittiwake perched on a branch.
+23,83,Red_legged_Kittiwake,6,a natural photograph of a Red legged Kittiwake.
+24,85,Pacific_Loon,0,a photo of a Pacific Loon.
+24,85,Pacific_Loon,1,a photo of the bird species Pacific Loon.
+24,85,Pacific_Loon,2,a bird called Pacific Loon.
+24,85,Pacific_Loon,3,a wildlife photograph of a Pacific Loon.
+24,85,Pacific_Loon,4,a close-up photo of a Pacific Loon.
+24,85,Pacific_Loon,5,a Pacific Loon perched on a branch.
+24,85,Pacific_Loon,6,a natural photograph of a Pacific Loon.
+25,90,Mockingbird,0,a photo of a Mockingbird.
+25,90,Mockingbird,1,a photo of the bird species Mockingbird.
+25,90,Mockingbird,2,a bird called Mockingbird.
+25,90,Mockingbird,3,a wildlife photograph of a Mockingbird.
+25,90,Mockingbird,4,a close-up photo of a Mockingbird.
+25,90,Mockingbird,5,a Mockingbird perched on a branch.
+25,90,Mockingbird,6,a natural photograph of a Mockingbird.
+26,94,Baltimore_Oriole,0,a photo of a Baltimore Oriole.
+26,94,Baltimore_Oriole,1,a photo of the bird species Baltimore Oriole.
+26,94,Baltimore_Oriole,2,a bird called Baltimore Oriole.
+26,94,Baltimore_Oriole,3,a wildlife photograph of a Baltimore Oriole.
+26,94,Baltimore_Oriole,4,a close-up photo of a Baltimore Oriole.
+26,94,Baltimore_Oriole,5,a Baltimore Oriole perched on a branch.
+26,94,Baltimore_Oriole,6,a natural photograph of a Baltimore Oriole.
+27,95,Hooded_Oriole,0,a photo of a Hooded Oriole.
+27,95,Hooded_Oriole,1,a photo of the bird species Hooded Oriole.
+27,95,Hooded_Oriole,2,a bird called Hooded Oriole.
+27,95,Hooded_Oriole,3,a wildlife photograph of a Hooded Oriole.
+27,95,Hooded_Oriole,4,a close-up photo of a Hooded Oriole.
+27,95,Hooded_Oriole,5,a Hooded Oriole perched on a branch.
+27,95,Hooded_Oriole,6,a natural photograph of a Hooded Oriole.
+28,97,Scotts_Oriole,0,a photo of a Scotts Oriole.
+28,97,Scotts_Oriole,1,a photo of the bird species Scotts Oriole.
+28,97,Scotts_Oriole,2,a bird called Scotts Oriole.
+28,97,Scotts_Oriole,3,a wildlife photograph of a Scotts Oriole.
+28,97,Scotts_Oriole,4,a close-up photo of a Scotts Oriole.
+28,97,Scotts_Oriole,5,a Scotts Oriole perched on a branch.
+28,97,Scotts_Oriole,6,a natural photograph of a Scotts Oriole.
+29,100,White_Pelican,0,a photo of a White Pelican.
+29,100,White_Pelican,1,a photo of the bird species White Pelican.
+29,100,White_Pelican,2,a bird called White Pelican.
+29,100,White_Pelican,3,a wildlife photograph of a White Pelican.
+29,100,White_Pelican,4,a close-up photo of a White Pelican.
+29,100,White_Pelican,5,a White Pelican perched on a branch.
+29,100,White_Pelican,6,a natural photograph of a White Pelican.
+30,101,Western_Wood_Pewee,0,a photo of a Western Wood Pewee.
+30,101,Western_Wood_Pewee,1,a photo of the bird species Western Wood Pewee.
+30,101,Western_Wood_Pewee,2,a bird called Western Wood Pewee.
+30,101,Western_Wood_Pewee,3,a wildlife photograph of a Western Wood Pewee.
+30,101,Western_Wood_Pewee,4,a close-up photo of a Western Wood Pewee.
+30,101,Western_Wood_Pewee,5,a Western Wood Pewee perched on a branch.
+30,101,Western_Wood_Pewee,6,a natural photograph of a Western Wood Pewee.
+31,102,Sayornis,0,a photo of a Sayornis.
+31,102,Sayornis,1,a photo of the bird species Sayornis.
+31,102,Sayornis,2,a bird called Sayornis.
+31,102,Sayornis,3,a wildlife photograph of a Sayornis.
+31,102,Sayornis,4,a close-up photo of a Sayornis.
+31,102,Sayornis,5,a Sayornis perched on a branch.
+31,102,Sayornis,6,a natural photograph of a Sayornis.
+32,111,Great_Grey_Shrike,0,a photo of a Great Grey Shrike.
+32,111,Great_Grey_Shrike,1,a photo of the bird species Great Grey Shrike.
+32,111,Great_Grey_Shrike,2,a bird called Great Grey Shrike.
+32,111,Great_Grey_Shrike,3,a wildlife photograph of a Great Grey Shrike.
+32,111,Great_Grey_Shrike,4,a close-up photo of a Great Grey Shrike.
+32,111,Great_Grey_Shrike,5,a Great Grey Shrike perched on a branch.
+32,111,Great_Grey_Shrike,6,a natural photograph of a Great Grey Shrike.
+33,113,Black_throated_Sparrow,0,a photo of a Black throated Sparrow.
+33,113,Black_throated_Sparrow,1,a photo of the bird species Black throated Sparrow.
+33,113,Black_throated_Sparrow,2,a bird called Black throated Sparrow.
+33,113,Black_throated_Sparrow,3,a wildlife photograph of a Black throated Sparrow.
+33,113,Black_throated_Sparrow,4,a close-up photo of a Black throated Sparrow.
+33,113,Black_throated_Sparrow,5,a Black throated Sparrow perched on a branch.
+33,113,Black_throated_Sparrow,6,a natural photograph of a Black throated Sparrow.
+34,118,Field_Sparrow,0,a photo of a Field Sparrow.
+34,118,Field_Sparrow,1,a photo of the bird species Field Sparrow.
+34,118,Field_Sparrow,2,a bird called Field Sparrow.
+34,118,Field_Sparrow,3,a wildlife photograph of a Field Sparrow.
+34,118,Field_Sparrow,4,a close-up photo of a Field Sparrow.
+34,118,Field_Sparrow,5,a Field Sparrow perched on a branch.
+34,118,Field_Sparrow,6,a natural photograph of a Field Sparrow.
+35,120,Grasshopper_Sparrow,0,a photo of a Grasshopper Sparrow.
+35,120,Grasshopper_Sparrow,1,a photo of the bird species Grasshopper Sparrow.
+35,120,Grasshopper_Sparrow,2,a bird called Grasshopper Sparrow.
+35,120,Grasshopper_Sparrow,3,a wildlife photograph of a Grasshopper Sparrow.
+35,120,Grasshopper_Sparrow,4,a close-up photo of a Grasshopper Sparrow.
+35,120,Grasshopper_Sparrow,5,a Grasshopper Sparrow perched on a branch.
+35,120,Grasshopper_Sparrow,6,a natural photograph of a Grasshopper Sparrow.
+36,129,Tree_Sparrow,0,a photo of a Tree Sparrow.
+36,129,Tree_Sparrow,1,a photo of the bird species Tree Sparrow.
+36,129,Tree_Sparrow,2,a bird called Tree Sparrow.
+36,129,Tree_Sparrow,3,a wildlife photograph of a Tree Sparrow.
+36,129,Tree_Sparrow,4,a close-up photo of a Tree Sparrow.
+36,129,Tree_Sparrow,5,a Tree Sparrow perched on a branch.
+36,129,Tree_Sparrow,6,a natural photograph of a Tree Sparrow.
+37,134,Bank_Swallow,0,a photo of a Bank Swallow.
+37,134,Bank_Swallow,1,a photo of the bird species Bank Swallow.
+37,134,Bank_Swallow,2,a bird called Bank Swallow.
+37,134,Bank_Swallow,3,a wildlife photograph of a Bank Swallow.
+37,134,Bank_Swallow,4,a close-up photo of a Bank Swallow.
+37,134,Bank_Swallow,5,a Bank Swallow perched on a branch.
+37,134,Bank_Swallow,6,a natural photograph of a Bank Swallow.
+38,137,Tree_Swallow,0,a photo of a Tree Swallow.
+38,137,Tree_Swallow,1,a photo of the bird species Tree Swallow.
+38,137,Tree_Swallow,2,a bird called Tree Swallow.
+38,137,Tree_Swallow,3,a wildlife photograph of a Tree Swallow.
+38,137,Tree_Swallow,4,a close-up photo of a Tree Swallow.
+38,137,Tree_Swallow,5,a Tree Swallow perched on a branch.
+38,137,Tree_Swallow,6,a natural photograph of a Tree Swallow.
+39,146,Least_Tern,0,a photo of a Least Tern.
+39,146,Least_Tern,1,a photo of the bird species Least Tern.
+39,146,Least_Tern,2,a bird called Least Tern.
+39,146,Least_Tern,3,a wildlife photograph of a Least Tern.
+39,146,Least_Tern,4,a close-up photo of a Least Tern.
+39,146,Least_Tern,5,a Least Tern perched on a branch.
+39,146,Least_Tern,6,a natural photograph of a Least Tern.
+40,155,White_eyed_Vireo,0,a photo of a White eyed Vireo.
+40,155,White_eyed_Vireo,1,a photo of the bird species White eyed Vireo.
+40,155,White_eyed_Vireo,2,a bird called White eyed Vireo.
+40,155,White_eyed_Vireo,3,a wildlife photograph of a White eyed Vireo.
+40,155,White_eyed_Vireo,4,a close-up photo of a White eyed Vireo.
+40,155,White_eyed_Vireo,5,a White eyed Vireo perched on a branch.
+40,155,White_eyed_Vireo,6,a natural photograph of a White eyed Vireo.
+41,162,Cape_May_Warbler,0,a photo of a Cape May Warbler.
+41,162,Cape_May_Warbler,1,a photo of the bird species Cape May Warbler.
+41,162,Cape_May_Warbler,2,a bird called Cape May Warbler.
+41,162,Cape_May_Warbler,3,a wildlife photograph of a Cape May Warbler.
+41,162,Cape_May_Warbler,4,a close-up photo of a Cape May Warbler.
+41,162,Cape_May_Warbler,5,a Cape May Warbler perched on a branch.
+41,162,Cape_May_Warbler,6,a natural photograph of a Cape May Warbler.
+42,164,Chestnut_sided_Warbler,0,a photo of a Chestnut sided Warbler.
+42,164,Chestnut_sided_Warbler,1,a photo of the bird species Chestnut sided Warbler.
+42,164,Chestnut_sided_Warbler,2,a bird called Chestnut sided Warbler.
+42,164,Chestnut_sided_Warbler,3,a wildlife photograph of a Chestnut sided Warbler.
+42,164,Chestnut_sided_Warbler,4,a close-up photo of a Chestnut sided Warbler.
+42,164,Chestnut_sided_Warbler,5,a Chestnut sided Warbler perched on a branch.
+42,164,Chestnut_sided_Warbler,6,a natural photograph of a Chestnut sided Warbler.
+43,165,Golden_winged_Warbler,0,a photo of a Golden winged Warbler.
+43,165,Golden_winged_Warbler,1,a photo of the bird species Golden winged Warbler.
+43,165,Golden_winged_Warbler,2,a bird called Golden winged Warbler.
+43,165,Golden_winged_Warbler,3,a wildlife photograph of a Golden winged Warbler.
+43,165,Golden_winged_Warbler,4,a close-up photo of a Golden winged Warbler.
+43,165,Golden_winged_Warbler,5,a Golden winged Warbler perched on a branch.
+43,165,Golden_winged_Warbler,6,a natural photograph of a Golden winged Warbler.
+44,179,Wilsons_Warbler,0,a photo of a Wilsons Warbler.
+44,179,Wilsons_Warbler,1,a photo of the bird species Wilsons Warbler.
+44,179,Wilsons_Warbler,2,a bird called Wilsons Warbler.
+44,179,Wilsons_Warbler,3,a wildlife photograph of a Wilsons Warbler.
+44,179,Wilsons_Warbler,4,a close-up photo of a Wilsons Warbler.
+44,179,Wilsons_Warbler,5,a Wilsons Warbler perched on a branch.
+44,179,Wilsons_Warbler,6,a natural photograph of a Wilsons Warbler.
+45,182,Northern_Waterthrush,0,a photo of a Northern Waterthrush.
+45,182,Northern_Waterthrush,1,a photo of the bird species Northern Waterthrush.
+45,182,Northern_Waterthrush,2,a bird called Northern Waterthrush.
+45,182,Northern_Waterthrush,3,a wildlife photograph of a Northern Waterthrush.
+45,182,Northern_Waterthrush,4,a close-up photo of a Northern Waterthrush.
+45,182,Northern_Waterthrush,5,a Northern Waterthrush perched on a branch.
+45,182,Northern_Waterthrush,6,a natural photograph of a Northern Waterthrush.
+46,184,Bohemian_Waxwing,0,a photo of a Bohemian Waxwing.
+46,184,Bohemian_Waxwing,1,a photo of the bird species Bohemian Waxwing.
+46,184,Bohemian_Waxwing,2,a bird called Bohemian Waxwing.
+46,184,Bohemian_Waxwing,3,a wildlife photograph of a Bohemian Waxwing.
+46,184,Bohemian_Waxwing,4,a close-up photo of a Bohemian Waxwing.
+46,184,Bohemian_Waxwing,5,a Bohemian Waxwing perched on a branch.
+46,184,Bohemian_Waxwing,6,a natural photograph of a Bohemian Waxwing.
+47,185,Cedar_Waxwing,0,a photo of a Cedar Waxwing.
+47,185,Cedar_Waxwing,1,a photo of the bird species Cedar Waxwing.
+47,185,Cedar_Waxwing,2,a bird called Cedar Waxwing.
+47,185,Cedar_Waxwing,3,a wildlife photograph of a Cedar Waxwing.
+47,185,Cedar_Waxwing,4,a close-up photo of a Cedar Waxwing.
+47,185,Cedar_Waxwing,5,a Cedar Waxwing perched on a branch.
+47,185,Cedar_Waxwing,6,a natural photograph of a Cedar Waxwing.
+48,186,American_Three_toed_Woodpecker,0,a photo of a American Three toed Woodpecker.
+48,186,American_Three_toed_Woodpecker,1,a photo of the bird species American Three toed Woodpecker.
+48,186,American_Three_toed_Woodpecker,2,a bird called American Three toed Woodpecker.
+48,186,American_Three_toed_Woodpecker,3,a wildlife photograph of a American Three toed Woodpecker.
+48,186,American_Three_toed_Woodpecker,4,a close-up photo of a American Three toed Woodpecker.
+48,186,American_Three_toed_Woodpecker,5,a American Three toed Woodpecker perched on a branch.
+48,186,American_Three_toed_Woodpecker,6,a natural photograph of a American Three toed Woodpecker.
+49,196,Marsh_Wren,0,a photo of a Marsh Wren.
+49,196,Marsh_Wren,1,a photo of the bird species Marsh Wren.
+49,196,Marsh_Wren,2,a bird called Marsh Wren.
+49,196,Marsh_Wren,3,a wildlife photograph of a Marsh Wren.
+49,196,Marsh_Wren,4,a close-up photo of a Marsh Wren.
+49,196,Marsh_Wren,5,a Marsh Wren perched on a branch.
+49,196,Marsh_Wren,6,a natural photograph of a Marsh Wren.

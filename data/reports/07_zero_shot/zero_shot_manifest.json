@@ -1,0 +1,499 @@
+{
+  "phase": "phase5_zero_shot",
+  "created_at_utc": "2026-12-08T16:55:29Z",
+  "status": "complete",
+  "objective": "CLIP ViT-B/32 zero-shot sur les 50 classes Unseen de CUB-200-2011.",
+  "model": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "architecture": "CLIP ViT-B/32",
+    "n_parameters": 151277313,
+    "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    "weight_size_bytes": 605247071,
+    "fine_tuned": false,
+    "eval_mode": true,
+    "requires_grad": false
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_cuda_available": false,
+    "transformers": "5.27.0",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "dataset": {
+    "n_images": 2933,
+    "n_classes": 50,
+    "n_captions": 29330,
+    "image_tensor": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_256x256.pth",
+    "image_tensor_sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+    "preprocessing": "CLIPProcessor officiel: resize shortest edge 224, center crop 224, bicubic, CLIP mean/std"
+  },
+  "inference": {
+    "device": "cpu",
+    "batch_size": 32,
+    "chunk_size": 256,
+    "elapsed_seconds": 190.58,
+    "seconds_per_image": 0.065,
+    "peak_memory_mb": 1457.2,
+    "peak_memory_method": "psutil.Process().memory_info().peak_wset (Windows peak working set)",
+    "peak_memory_scope": "Control pass: model load + 4 batches of 32 images with the same preprocessing. Representative of the full extraction because the pipeline processes 32-image batches and releases activations between batches; not the original process peak.",
+    "memory_control": {
+      "path": "data/phase5_zero_shot/cache/memory_measurement.json",
+      "n_images": 128,
+      "embedding_max_abs_diff_vs_cache": 0.0,
+      "embedding_min_cosine_vs_cache": 0.9999997615814209,
+      "top1_agreement_with_frozen_zs2": 1.0,
+      "score_max_abs_diff_vs_frozen_zs2": 2.682209014892578e-07
+    },
+    "embedding_shape": [
+      2933,
+      512
+    ]
+  },
+  "prompts": {
+    "templates": [
+      "a photo of a {class_name}.",
+      "a photo of the bird species {class_name}.",
+      "a bird called {class_name}.",
+      "a wildlife photograph of a {class_name}.",
+      "a close-up photo of a {class_name}.",
+      "a {class_name} perched on a branch.",
+      "a natural photograph of a {class_name}."
+    ],
+    "zs1": "Template unique 'a photo of a {class_name}.' par espèce.",
+    "zs2": "Moyenne des 7 embeddings de templates L2-normalisés, puis normalisation L2.",
+    "n_prompts": 350,
+    "files": {
+      "classes": {
+        "path": "data/phase5_zero_shot/cache/unseen_classes.csv",
+        "size_bytes": 2138,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "62250c5357aad4823b6e2a8b445a8d100e08dc25110bd8737d040fd5395af872"
+      },
+      "prompts": {
+        "path": "data/phase5_zero_shot/cache/unseen_prompts.csv",
+        "size_bytes": 23362,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "5031535d0849d50373bc59cb7a393c83e23f136691f60533f806402ba358e768"
+      },
+      "zs1": {
+        "path": "data/phase5_zero_shot/cache/clip_text_zs1.npy",
+        "size_bytes": 102528,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "ab8bdd35b848dd80ab6559d7d6fcd64a41c7cf95b3d515b394a2dfa27ee8bd1b"
+      },
+      "zs2": {
+        "path": "data/phase5_zero_shot/cache/clip_text_zs2.npy",
+        "size_bytes": 102528,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "47d09b5bb5532331c37ce78763c8ef80603acb47c28a62691cc304ae78628e2e"
+      },
+      "all7": {
+        "path": "data/phase5_zero_shot/cache/clip_text_all7_normalized.npy",
+        "size_bytes": 716928,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "ecb37b23fb6f5f7390a8f3fb427f705504b019a445d4ca8787912c6c152f0b66"
+      }
+    }
+  },
+  "predictions": {
+    "freeze_sha256": "cb7b2f0a167b86abe92ad6f83f15c917a92e8609e5fda599230276bf9b88aef5",
+    "labels_sha256": "3ee2a3d91dd6efa5487d65c8bcdfdaa039ae35237e0b7dd1417450d32c991944",
+    "labels_unsealed_after_predictions": true,
+    "variants": {
+      "zs1": {
+        "predictions": {
+          "path": "data/phase5_zero_shot/predictions/predictions_zs1_label_free.csv",
+          "size_bytes": 478627,
+          "mtime_utc": "2026-12-08T16:24:33Z",
+          "sha256": "c2498707b137f3d41a9f4e4bae49d75acada823aacd0c930f6b96e45bd550ccb"
+        },
+        "scores": {
+          "path": "data/phase5_zero_shot/predictions/scores_zs1.npy",
+          "size_bytes": 586728,
+          "mtime_utc": "2026-12-08T16:24:33Z",
+          "sha256": "b335adcfbcc924e16f548d7237984292ed56da78d38e44225c212587f86e7552"
+        }
+      },
+      "zs2": {
+        "predictions": {
+          "path": "data/phase5_zero_shot/predictions/predictions_zs2_label_free.csv",
+          "size_bytes": 472235,
+          "mtime_utc": "2026-12-08T16:24:33Z",
+          "sha256": "20f4253ea12a8f10f1241293dd91367243c405d91dd582b1849225d65b3a5033"
+        },
+        "scores": {
+          "path": "data/phase5_zero_shot/predictions/scores_zs2.npy",
+          "size_bytes": 586728,
+          "mtime_utc": "2026-12-08T16:24:33Z",
+          "sha256": "d5ea366c8768ec40c94e3225c49006bcd0ee03433e8d617cfb3617c60f6672c8"
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "zs1": {
+        "n_images": 2933,
+        "n_classes": 50,
+        "accuracy_top1": 0.689055574497102,
+        "precision_macro": 0.706566902512795,
+        "recall_macro": 0.6912026875807612,
+        "f1_macro": 0.6710425720192521,
+        "f1_weighted": 0.6694879315372892,
+        "top3_accuracy": 0.8983975451755881,
+        "top5_accuracy": 0.9509035117627003,
+        "top1_hits": 2021,
+        "top3_hits": 2635,
+        "top5_hits": 2789
+      },
+      "zs2": {
+        "n_images": 2933,
+        "n_classes": 50,
+        "accuracy_top1": 0.6911012615069895,
+        "precision_macro": 0.7126888092689698,
+        "recall_macro": 0.6929583372982755,
+        "f1_macro": 0.674126391738217,
+        "f1_weighted": 0.672655818353527,
+        "top3_accuracy": 0.9055574497101944,
+        "top5_accuracy": 0.9532901466075691,
+        "top1_hits": 2027,
+        "top3_hits": 2656,
+        "top5_hits": 2796
+      }
+    },
+    "bootstrap": {
+      "zs1": {
+        "accuracy": {
+          "mean": 0.6889120354585748,
+          "std": 0.008560739166862771,
+          "low_95": 0.6713262870780771,
+          "high_95": 0.7051056938288441
+        },
+        "f1_macro": {
+          "mean": 0.6697057413085518,
+          "std": 0.007036168143233943,
+          "low_95": 0.6558109735852686,
+          "high_95": 0.6832461815211793
+        }
+      },
+      "zs2": {
+        "accuracy": {
+          "mean": 0.6911742243436754,
+          "std": 0.008703750414684713,
+          "low_95": 0.67336345039209,
+          "high_95": 0.7081571769519264
+        },
+        "f1_macro": {
+          "mean": 0.6729784177790338,
+          "std": 0.007191047738849837,
+          "low_95": 0.6592268207602822,
+          "high_95": 0.6877125914613765
+        }
+      },
+      "delta_zs2_minus_zs1": {
+        "accuracy": {
+          "mean": 0.002262188885100578,
+          "std": 0.003688589464599317,
+          "low_95": -0.005114217524718745,
+          "high_95": 0.00920559154449374
+        },
+        "f1_macro": {
+          "mean": 0.0032726764704819394,
+          "std": 0.0039037625640617676,
+          "low_95": -0.004293400550938483,
+          "high_95": 0.010864995095347354
+        }
+      }
+    },
+    "paired_comparison": {
+      "both_correct": 1968,
+      "zs1_only_correct": 53,
+      "zs2_only_correct": 59,
+      "both_wrong": 853,
+      "top1_prediction_agreement": 0.9423798158881691,
+      "note": "Descriptive only. No variant is selected using Unseen labels."
+    }
+  },
+  "outputs": {
+    "zero_shot_report.md": {
+      "path": "data/reports/07_zero_shot/zero_shot_report.md",
+      "size_bytes": 32955,
+      "mtime_utc": "2026-12-08T16:55:23Z",
+      "sha256": "3384a2cb42b44809ed5efdb4b75154af115dc05c74d176ffc29a5235d2a1ba86"
+    },
+    "zero_shot_config.json": {
+      "path": "data/reports/07_zero_shot/zero_shot_config.json",
+      "size_bytes": 14400,
+      "mtime_utc": "2026-12-08T16:42:07Z",
+      "sha256": "375b72b1be52390c25fbd6b0fb43e8494ee74d7283c624c4b6cd25a23a6ce8dc"
+    },
+    "zero_shot_metrics.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_metrics.csv",
+      "size_bytes": 501,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "ac79453fd9459ae80dc7d63824ef87c5a458069f15724eee27bf9f72190bd16e"
+    },
+    "zero_shot_per_species.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_per_species.csv",
+      "size_bytes": 9700,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "440f31c6e9b9fdb40b7631fc5eda53aa501b0d0850bca306388debfb7d3ee888"
+    },
+    "zero_shot_predictions.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_predictions.csv",
+      "size_bytes": 1579284,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "f201256ab4805a964a57c9a8cae03d491f1ed8902a0145f91501d76c0e05d4f9"
+    },
+    "zero_shot_confusion_matrix.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "5c1cc63206ed3dcfc682613394fb9a5002e39ec8b1073d8e37bc8a1fac5279b3"
+    },
+    "zero_shot_confusion_matrix_long.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_long.csv",
+      "size_bytes": 29033,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "6cba9729eaaa8750934c573abd0c504baa4219448dabf415c569d208cc25cfab"
+    },
+    "zero_shot_confusion_matrix_zs1.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_zs1.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:09Z",
+      "sha256": "98aa154bbe5be5e5ce387ff06cebe13db1e4927fdd7eac30ea90bf2f98fd6075"
+    },
+    "zero_shot_confusion_matrix_zs2.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_zs2.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "5c1cc63206ed3dcfc682613394fb9a5002e39ec8b1073d8e37bc8a1fac5279b3"
+    },
+    "zero_shot_top_confusions.csv": {
+      "path": "data/reports/07_zero_shot/zero_shot_top_confusions.csv",
+      "size_bytes": 3756,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "2a9cdd2310eeb762b6e430a10e68373c19e333da03a1ca67f627429f99e44e72"
+    },
+    "zero_shot_classification_report_zs1.txt": {
+      "path": "data/reports/07_zero_shot/zero_shot_classification_report_zs1.txt",
+      "size_bytes": 3946,
+      "mtime_utc": "2026-12-08T16:50:09Z",
+      "sha256": "a7e189f21f97e610cff09dbd696fb1e5fb2749399d83deb90d56dd03752dbe84"
+    },
+    "zero_shot_classification_report_zs2.txt": {
+      "path": "data/reports/07_zero_shot/zero_shot_classification_report_zs2.txt",
+      "size_bytes": 3946,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "e2fe03251717dbdf98429092b0e1d2313bcb28d0e2d1de1bfadbc1758b0224ed"
+    },
+    "zero_shot_checks.json": {
+      "path": "data/reports/07_zero_shot/zero_shot_checks.json",
+      "size_bytes": 12326,
+      "mtime_utc": "2026-12-08T16:51:09Z",
+      "sha256": "50f6d08e8186adf5a695636b17a482774321a7629cc57135c1a723e518a34654"
+    },
+    "zero_shot_audit_phase5.md": {
+      "path": "data/reports/07_zero_shot/zero_shot_audit_phase5.md",
+      "size_bytes": 9879,
+      "mtime_utc": "2026-12-08T16:15:53Z",
+      "sha256": "8ebc358e0b58011d2dd898bde744cdb19916d40bc6e8d0f2f44170d0b5ffe919"
+    },
+    "zero_shot_audit_phase5.json": {
+      "path": "data/reports/07_zero_shot/zero_shot_audit_phase5.json",
+      "size_bytes": 18217,
+      "mtime_utc": "2026-12-08T16:15:53Z",
+      "sha256": "deab8138044dcb4735350f4f33c9fc1ace0fbcc769a1494841f99629b57a8a87"
+    }
+  },
+  "figures": {
+    "fig01_clip_zero_shot_architecture.png": {
+      "path": "data/reports/07_zero_shot/figures/fig01_clip_zero_shot_architecture.png",
+      "size_bytes": 172993,
+      "mtime_utc": "2026-12-08T16:32:08Z",
+      "sha256": "93e5406c5cd99194e992fa2aef587df49978ee6ba4c7168eebd1b1aee19351b0"
+    },
+    "fig02_unseen_images_per_species.png": {
+      "path": "data/reports/07_zero_shot/figures/fig02_unseen_images_per_species.png",
+      "size_bytes": 266787,
+      "mtime_utc": "2026-12-08T16:32:09Z",
+      "sha256": "d2730c541a5302b146e457083fd580de2fdd1edbb2bae4eee6d107714f967f38"
+    },
+    "fig03_zs1_vs_zs2.png": {
+      "path": "data/reports/07_zero_shot/figures/fig03_zs1_vs_zs2.png",
+      "size_bytes": 112012,
+      "mtime_utc": "2026-12-08T16:32:10Z",
+      "sha256": "a07d57086a34f95ef87ac70905e977f9bfe3c86a70437f27e6745f9fdf16f048"
+    },
+    "fig04_confusion_matrix_zs2.png": {
+      "path": "data/reports/07_zero_shot/figures/fig04_confusion_matrix_zs2.png",
+      "size_bytes": 354595,
+      "mtime_utc": "2026-12-08T16:32:13Z",
+      "sha256": "f93cd991f3daf82ad10cfe47eca276e874ddb54cfc80e01050f49c45934a0f25"
+    },
+    "fig04b_confusion_matrix_zs1.png": {
+      "path": "data/reports/07_zero_shot/figures/fig04b_confusion_matrix_zs1.png",
+      "size_bytes": 354045,
+      "mtime_utc": "2026-12-08T16:32:16Z",
+      "sha256": "e337909e69084c74eaebf22fb5a95312babdd065495787bc61afa5f5946758dd"
+    },
+    "fig05_f1_per_species.png": {
+      "path": "data/reports/07_zero_shot/figures/fig05_f1_per_species.png",
+      "size_bytes": 296193,
+      "mtime_utc": "2026-12-08T16:32:18Z",
+      "sha256": "79bde35124d27c417cfaec49833b2b9ae83a2b31d8078d0f44cdf867d5bb7b39"
+    },
+    "fig06_top10_best_species.png": {
+      "path": "data/reports/07_zero_shot/figures/fig06_top10_best_species.png",
+      "size_bytes": 129868,
+      "mtime_utc": "2026-12-08T16:32:18Z",
+      "sha256": "f70ccfff3e5b0d793d2b157907e153dfce5f1d5335873887dd47dd44a776eb67"
+    },
+    "fig07_top10_worst_species.png": {
+      "path": "data/reports/07_zero_shot/figures/fig07_top10_worst_species.png",
+      "size_bytes": 125917,
+      "mtime_utc": "2026-12-08T16:32:19Z",
+      "sha256": "f7a9543a77d9944af082e0f18ee5d4da28cefe644ccedb806c07eb9a4d0c333a"
+    },
+    "fig08_examples_correct_incorrect.png": {
+      "path": "data/reports/07_zero_shot/figures/fig08_examples_correct_incorrect.png",
+      "size_bytes": 4159912,
+      "mtime_utc": "2026-12-08T16:32:26Z",
+      "sha256": "dd0fb41ba631099056e878700a14a69d95aeeda8679b011ea7f0ed175960ea83"
+    },
+    "fig09_similarity_distributions.png": {
+      "path": "data/reports/07_zero_shot/figures/fig09_similarity_distributions.png",
+      "size_bytes": 143692,
+      "mtime_utc": "2026-12-08T16:32:27Z",
+      "sha256": "b45fbec3dfce8dbbab92069077482c03ec76780e7567a410022eb74e705ba608"
+    },
+    "fig10_topk_curve.png": {
+      "path": "data/reports/07_zero_shot/figures/fig10_topk_curve.png",
+      "size_bytes": 120492,
+      "mtime_utc": "2026-12-08T16:32:31Z",
+      "sha256": "31171687964336e98585e1b2d82f6e318f2aff4b6339f21ae0e0cbf2a247b70c"
+    }
+  },
+  "n_figures": 11,
+  "expected_outputs": [
+    "zero_shot_report.md",
+    "zero_shot_metrics.csv",
+    "zero_shot_per_species.csv",
+    "zero_shot_predictions.csv",
+    "zero_shot_confusion_matrix.csv",
+    "zero_shot_config.json",
+    "zero_shot_checks.json"
+  ],
+  "code": {
+    "directory": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\scripts\\phase5_zero_shot",
+    "files": [
+      {
+        "path": "scripts/phase5_zero_shot/audit_unseen.py",
+        "size_bytes": 18835,
+        "mtime_utc": "2026-12-08T16:15:30Z",
+        "sha256": "f65fc78fe2d0c035b107a2f35b13534cb34a54be5b4a3ebc12f72e379d05257f"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/baseline_hashes.py",
+        "size_bytes": 3242,
+        "mtime_utc": "2026-12-08T16:12:01Z",
+        "sha256": "bfaabef98897b1e63d30cb97e600458473619f4aec9023d65bcf8c880e598abe"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/bootstrap_ci.py",
+        "size_bytes": 3430,
+        "mtime_utc": "2026-12-08T16:33:56Z",
+        "sha256": "fabd985c203eadb7eb542fc63dea66abb91ef130f267d98dbeb1af3e851c9aa6"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/classify.py",
+        "size_bytes": 5647,
+        "mtime_utc": "2026-12-08T16:24:27Z",
+        "sha256": "1694ddf5305a7afe60fe22a214babc2829b2664604ecab8c2d47b2984ef83209"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/clip_model.py",
+        "size_bytes": 10269,
+        "mtime_utc": "2026-12-08T16:19:10Z",
+        "sha256": "ac6f3f96bad17428906ba642e4fd36e274ef25bf55fc7d4291f8579708b134d7"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/common.py",
+        "size_bytes": 5627,
+        "mtime_utc": "2026-12-08T16:12:01Z",
+        "sha256": "b758cca8b156c8444e5796e5b2cb243d3de21a776bf9f885e7e3dac3737909cf"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/encode_images.py",
+        "size_bytes": 9034,
+        "mtime_utc": "2026-12-08T16:20:29Z",
+        "sha256": "c8f6b1e3680af7b5fee30375b04c1bef52b4b5085ef9cf899be639ed480423b6"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/evaluate.py",
+        "size_bytes": 13471,
+        "mtime_utc": "2026-12-08T16:49:37Z",
+        "sha256": "24fd2c4799ccd5cedcbbf079afa4de828a520e8f81252f94080821c3ad3571e2"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/figures.py",
+        "size_bytes": 19020,
+        "mtime_utc": "2026-12-08T16:31:59Z",
+        "sha256": "395b5c6ac2f174762866dc379e646a8a9b68ef18d49bc70787d68d4eb8b4a5ec"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_checks.py",
+        "size_bytes": 26311,
+        "mtime_utc": "2026-12-08T16:49:54Z",
+        "sha256": "b8e1647f4dc615160cb2050926f1195a901b8e4a861c377300fe95a1f2045bf4"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_config.py",
+        "size_bytes": 6626,
+        "mtime_utc": "2026-12-08T16:41:43Z",
+        "sha256": "b7f7446739ee74f065e0798c61bcedd5698d0f018851928c26aef810cbee24ea"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_manifest.py",
+        "size_bytes": 6156,
+        "mtime_utc": "2026-12-08T16:50:00Z",
+        "sha256": "b04a90f72a041e53429e618450cef1129ac79a649fd94093d48ce941a6623e78"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/measure_memory.py",
+        "size_bytes": 4389,
+        "mtime_utc": "2026-12-08T16:40:59Z",
+        "sha256": "812eee308cf945c791ba718dcd912f801eead017f36aa34d1e38bc383242707f"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/metrics.py",
+        "size_bytes": 5483,
+        "mtime_utc": "2026-12-08T16:25:28Z",
+        "sha256": "a3d5e5ed5410f9a6667da5cc2a0038097401ee15d97b863424fbc65b3cba947a"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/seal_labels.py",
+        "size_bytes": 2674,
+        "mtime_utc": "2026-12-08T16:25:01Z",
+        "sha256": "701a0012d00726d7201f20e1783ad318eae8c6b1df871b17a8b8660ef2486b3f"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/verify_final.py",
+        "size_bytes": 5651,
+        "mtime_utc": "2026-12-08T16:48:22Z",
+        "sha256": "c369d5f80ab5d0eac874cdc4e219576b2971fbfe9224a96a7131a6f363952bd1"
+      }
+    ]
+  },
+  "notes": [
+    "Aucun artefact Phase 1-4 n'a été modifié.",
+    "Aucun entraînement supervisé sur les images Unseen.",
+    "Aucune caption Unseen utilisée pour les prompts.",
+    "Les labels Unseen ont été scellés puis lus uniquement après le gel des prédictions."
+  ]
+}

@@ -1,0 +1,3 @@
+split,n,loss,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,top3_accuracy,top5_accuracy
+validation_best,1328,2.744233,0.449548,0.484554,0.450741,0.444109,0.442690,0.678464,0.756024
+test_internal,1329,2.218022,0.446953,0.489440,0.448003,0.444045,0.443369,0.647103,0.726862

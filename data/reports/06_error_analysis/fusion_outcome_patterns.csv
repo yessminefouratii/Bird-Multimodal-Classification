@@ -1,0 +1,9 @@
+fusion_outcome,n,mean_confidence,f2_correct,share
+"Tous corrects (F2, Image, Texte)",459,0.737347,1.000000,0.345372
+"F2 + Image corrects, Texte faux",65,0.437321,1.000000,0.048909
+"F2 + Texte corrects, Image faux",377,0.517286,1.000000,0.283672
+F2 seule correcte (les deux branches fausses),49,0.267688,1.000000,0.036870
+F2 seule fausse (les deux branches correctes),6,0.296189,0.000000,0.004515
+"F2 + Image faux, Texte correct",64,0.316602,0.000000,0.048157
+"F2 + Texte faux, Image correct",71,0.300074,0.000000,0.053424
+"Tous faux (F2, Image, Texte)",238,0.275334,0.000000,0.179082

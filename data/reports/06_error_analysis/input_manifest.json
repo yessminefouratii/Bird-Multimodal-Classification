@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-07 00:25:46",
+  "inputs": {
+    "f2_predictions": {
+      "path": "data/reports/05_final_test_evaluation/predictions_test.csv",
+      "size_bytes": 144831,
+      "sha256": "4c8ac5fec2871cb0ae281e2ae9c3ba45c5a968012fe09136b2c745b67bf892ca"
+    },
+    "f2_probabilities": {
+      "path": "data/reports/05_final_test_evaluation/probabilities_test.npy",
+      "size_bytes": 797528,
+      "sha256": "7c89f049123c33db0506ac21f5acae8d69d8d27532af5a7a873af0b8949ad5b6"
+    },
+    "f2_metrics": {
+      "path": "data/reports/05_final_test_evaluation/metrics.json",
+      "size_bytes": 17982,
+      "sha256": "c8047ade39d668d2acd9263675f9c78deae48969e3371431ec4f94f2c1e87d1e"
+    },
+    "f2_metrics_summary": {
+      "path": "data/reports/05_final_test_evaluation/metrics_summary.csv",
+      "size_bytes": 1318,
+      "sha256": "709807760a47280925202620cdf189233c8401d24655dd982c44151cf327ffd1"
+    },
+    "f2_per_species": {
+      "path": "data/reports/05_final_test_evaluation/per_species_report_test.csv",
+      "size_bytes": 7498,
+      "sha256": "ce84835ec01d9c8b0d5e4a275af60ba1c1687b8596e1e132b9dbfb8279bf65ee"
+    },
+    "f2_confusion_matrix": {
+      "path": "data/reports/05_final_test_evaluation/confusion_matrix_test.csv",
+      "size_bytes": 48622,
+      "sha256": "4d071ab7008c2dc3bc2c393394aa681a47e104950f1580e42a74c8fc142665a3"
+    },
+    "image_predictions": {
+      "path": "data/reports/03_model_training/image_only/predictions_test.csv",
+      "size_bytes": 110639,
+      "sha256": "b892253b5e698e8fe88f46bb0541110683f1122701101794caa6eb8729b5ad4c"
+    },
+    "image_probabilities": {
+      "path": "data/reports/03_model_training/image_only/test_probabilities.npy",
+      "size_bytes": 797528,
+      "sha256": "ea4652ae9f5677fd47664a9038d6b3acfca9e54bfb213953fa5697b81a395756"
+    },
+    "image_test_evaluated": {
+      "path": "data/reports/03_model_training/image_only/test_evaluated.json",
+      "size_bytes": 756,
+      "sha256": "83cf1a0be4b66a9b3f92b940741f6612368d0390959b41bbe5f185e02c33e85a"
+    },
+    "text_predictions": {
+      "path": "data/reports/03_model_training/text_only/predictions_test.csv",
+      "size_bytes": 117604,
+      "sha256": "5b489b1814402ca237b91261abffd98405b6f827bdac2e499474af073948c4c7"
+    },
+    "text_probabilities": {
+      "path": "data/reports/03_model_training/text_only/test_probabilities.npy",
+      "size_bytes": 797528,
+      "sha256": "9a95fe93aaf516f0d1b80c497d529a812816730ddeda2924ebebaf9e49a75f29"
+    },
+    "text_test_evaluated": {
+      "path": "data/reports/03_model_training/text_only/test_evaluated.json",
+      "size_bytes": 1339,
+      "sha256": "2f607fe676024b412ad6809c3b9ba332d230df9fc8462e94a467cf73490eff84"
+    },
+    "class_mapping": {
+      "path": "data/processed/metadata/class_mapping.csv",
+      "size_bytes": 6902,
+      "sha256": "f560321e5b60a6c648c1d0d9eb45d1865885ff6ecb45f2ea30345e5f0c248c68"
+    },
+    "f2_checkpoint": {
+      "path": "models/phase4/fusion/f2/seed44.pt",
+      "size_bytes": 2857885,
+      "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57"
+    },
+    "selection": {
+      "path": "models/phase4/fusion/selection.json",
+      "size_bytes": 3276,
+      "sha256": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568"
+    },
+    "image_checkpoint": {
+      "path": "models/phase3/image_only/best.pt",
+      "size_bytes": 13033447,
+      "sha256": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68"
+    },
+    "text_checkpoint": {
+      "path": "models/phase3/text_only/experiments/tfidf_mlp/best.pt",
+      "size_bytes": 46784241,
+      "sha256": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f"
+    },
+    "test_images": {
+      "path": "data/processed/splits/test_images.csv",
+      "size_bytes": 169647,
+      "sha256": "fb5ca7ca9f7325cd536258750dbeb14010ce97ba499a54d63455b7edc1516aa4"
+    },
+    "test_captions": {
+      "path": "data/processed/splits/test_captions.csv",
+      "size_bytes": 3807562,
+      "sha256": "2878e3a21148856a0a65b7334443f033ff1f8a8b92ed434757fb6e0f29a71f08"
+    },
+    "image_tfidf_test": {
+      "path": "data/processed/text/image_tfidf_test.npz",
+      "size_bytes": 598723,
+      "sha256": "41bcf20831b22240ebc8ed62739c98761b07ec9784d9378f6d7d6575598a008a"
+    },
+    "caption_tfidf_test": {
+      "path": "data/processed/text/caption_tfidf_test.npz",
+      "size_bytes": 836668,
+      "sha256": "bf185714453d42c918ba39486a5ca4252542bc3a8c4dd147e89c8111f833f2db"
+    },
+    "caption_vectorizer": {
+      "path": "data/processed/text/caption_tfidf_vectorizer.joblib",
+      "size_bytes": 567899,
+      "sha256": "0b745ebe3ad69e7341b9b696f156f1ccac433323ffac01a86aad01fbf986570c"
+    }
+  },
+  "unchanged": true
+}

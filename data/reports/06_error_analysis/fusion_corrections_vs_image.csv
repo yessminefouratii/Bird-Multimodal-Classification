@@ -1,0 +1,427 @@
+image_id,true_label,true_species,image_pred_label,image_pred_species,image_correct,image_confidence,text_pred_label,text_pred_species,text_correct,text_confidence,fusion_pred_label,fusion_pred_species,fusion_confidence,true_class_probability,true_class_rank,strict_subset,case
+116356,85,Harriss_Sparrow,84,Fox_Sparrow,False,0.474842,82,Clay_colored_Sparrow,False,0.342042,85,Harriss_Sparrow,0.625692,0.625692,1,False,Les deux branches fausses
+137703,99,Scarlet_Tanager,26,Vermilion_Flycatcher,False,0.712384,26,Vermilion_Flycatcher,False,0.539675,99,Scarlet_Tanager,0.474600,0.474600,1,False,Les deux branches fausses
+176849,136,Yellow_Warbler,120,Canada_Warbler,False,0.395211,128,Orange_crowned_Warbler,False,0.284086,136,Yellow_Warbler,0.474112,0.474112,1,False,Les deux branches fausses
+110848,82,Clay_colored_Sparrow,56,Gray_Kingbird,False,0.319724,89,Nelsons_Sparrow,False,0.185455,82,Clay_colored_Sparrow,0.458302,0.458302,1,False,Les deux branches fausses
+117334,88,Lincolns_Sparrow,77,Geococcyx,False,0.658606,86,Henslows_Sparrow,False,0.296006,88,Lincolns_Sparrow,0.458027,0.458027,1,False,Les deux branches fausses
+162057,119,Blue_winged_Warbler,122,Hooded_Warbler,False,0.656243,132,Prothonotary_Warbler,False,0.145523,119,Blue_winged_Warbler,0.444996,0.444996,1,False,Les deux branches fausses
+49179,43,Ivory_Gull,44,Ring_billed_Gull,False,0.357571,140,Red_cockaded_Woodpecker,False,0.219707,43,Ivory_Gull,0.413271,0.413271,1,False,Les deux branches fausses
+71212,57,Green_Kingfisher,7,Bobolink,False,0.459147,110,Black_capped_Vireo,False,0.284914,57,Green_Kingfisher,0.408286,0.408286,1,True,Les deux branches fausses
+152174,106,Forsters_Tern,104,Common_Tern,False,0.349404,104,Common_Tern,False,0.305700,106,Forsters_Tern,0.390157,0.390157,1,False,Les deux branches fausses
+161802,119,Blue_winged_Warbler,113,Red_eyed_Vireo,False,0.107861,130,Pine_Warbler,False,0.393652,119,Blue_winged_Warbler,0.380866,0.380866,1,False,Les deux branches fausses
+794601,22,Mangrove_Cuckoo,52,Florida_Jay,False,0.107130,24,Olive_sided_Flycatcher,False,0.072936,22,Mangrove_Cuckoo,0.350829,0.350829,1,False,Les deux branches fausses
+177604,137,Louisiana_Waterthrush,88,Lincolns_Sparrow,False,0.175697,69,Ovenbird,False,0.221357,137,Louisiana_Waterthrush,0.342911,0.342911,1,False,Les deux branches fausses
+796445,109,Sage_Thrasher,93,Vesper_Sparrow,False,0.221233,108,Brown_Thrasher,False,0.316339,109,Sage_Thrasher,0.340487,0.340487,1,False,Les deux branches fausses
+795013,56,Gray_Kingbird,0,Laysan_Albatross,False,0.393400,114,Warbling_Vireo,False,0.215034,56,Gray_Kingbird,0.323633,0.323633,1,True,Les deux branches fausses
+161772,119,Blue_winged_Warbler,30,American_Goldfinch,False,0.499560,6,Yellow_headed_Blackbird,False,0.211380,119,Blue_winged_Warbler,0.317453,0.317453,1,False,Les deux branches fausses
+161844,119,Blue_winged_Warbler,127,Nashville_Warbler,False,0.177048,131,Prairie_Warbler,False,0.212656,119,Blue_winged_Warbler,0.311995,0.311995,1,False,Les deux branches fausses
+86196,67,White_breasted_Nuthatch,140,Red_cockaded_Woodpecker,False,0.249993,78,Loggerhead_Shrike,False,0.223337,67,White_breasted_Nuthatch,0.291480,0.291480,1,False,Les deux branches fausses
+35224,33,Pied_billed_Grebe,29,Gadwall,False,0.656764,15,Chuck_wills_Widow,False,0.106494,33,Pied_billed_Grebe,0.282555,0.282555,1,True,Les deux branches fausses
+172602,131,Prairie_Warbler,111,Blue_headed_Vireo,False,0.291328,149,Common_Yellowthroat,False,0.074542,131,Prairie_Warbler,0.252558,0.252558,1,True,Les deux branches fausses
+796987,15,Chuck_wills_Widow,92,Song_Sparrow,False,0.125178,88,Lincolns_Sparrow,False,0.111846,15,Chuck_wills_Widow,0.252298,0.252298,1,False,Les deux branches fausses
+167347,127,Nashville_Warbler,19,Shiny_Cowbird,False,0.260418,120,Canada_Warbler,False,0.171060,127,Nashville_Warbler,0.250670,0.250670,1,False,Les deux branches fausses
+113001,83,House_Sparrow,18,Bronzed_Cowbird,False,0.123511,86,Henslows_Sparrow,False,0.143662,83,House_Sparrow,0.249480,0.249480,1,False,Les deux branches fausses
+114816,84,Fox_Sparrow,88,Lincolns_Sparrow,False,0.239209,92,Song_Sparrow,False,0.139036,84,Fox_Sparrow,0.247079,0.247079,1,False,Les deux branches fausses
+100213,71,American_Pipit,108,Brown_Thrasher,False,0.515749,146,House_Wren,False,0.102860,71,American_Pipit,0.246216,0.246216,1,True,Les deux branches fausses
+86057,67,White_breasted_Nuthatch,66,Clarks_Nutcracker,False,0.314781,102,Black_Tern,False,0.083449,67,White_breasted_Nuthatch,0.234549,0.234549,1,False,Les deux branches fausses
+187111,146,House_Wren,148,Winter_Wren,False,0.609958,92,Song_Sparrow,False,0.086010,146,House_Wren,0.228434,0.228434,1,False,Les deux branches fausses
+169885,129,Palm_Warbler,128,Orange_crowned_Warbler,False,0.209548,112,Philadelphia_Vireo,False,0.131764,129,Palm_Warbler,0.218155,0.218155,1,True,Les deux branches fausses
+69731,55,Tropical_Kingbird,58,Pied_Kingfisher,False,0.122974,124,Magnolia_Warbler,False,0.259071,55,Tropical_Kingbird,0.215147,0.215147,1,False,Les deux branches fausses
+796541,86,Henslows_Sparrow,23,Least_Flycatcher,False,0.091082,90,Savannah_Sparrow,False,0.078206,86,Henslows_Sparrow,0.214351,0.214351,1,True,Les deux branches fausses
+100181,71,American_Pipit,90,Savannah_Sparrow,False,0.173247,116,Bay_breasted_Warbler,False,0.180882,71,American_Pipit,0.211626,0.211626,1,False,Les deux branches fausses
+795257,137,Louisiana_Waterthrush,88,Lincolns_Sparrow,False,0.270732,91,Seaside_Sparrow,False,0.156928,137,Louisiana_Waterthrush,0.211402,0.211402,1,False,Les deux branches fausses
+23849,17,Pelagic_Cormorant,16,Red_faced_Cormorant,False,0.917224,51,Blue_Jay,False,0.131996,17,Pelagic_Cormorant,0.211120,0.211120,1,False,Les deux branches fausses
+128918,95,White_throated_Sparrow,138,Pileated_Woodpecker,False,0.170177,31,European_Goldfinch,False,0.129502,95,White_throated_Sparrow,0.208302,0.208302,1,True,Les deux branches fausses
+61656,51,Blue_Jay,34,Blue_Grosbeak,False,0.101306,121,Cerulean_Warbler,False,0.461648,51,Blue_Jay,0.198602,0.198602,1,True,Les deux branches fausses
+70082,56,Gray_Kingbird,12,Gray_Catbird,False,0.717703,24,Olive_sided_Flycatcher,False,0.123244,56,Gray_Kingbird,0.193902,0.193902,1,False,Les deux branches fausses
+38953,36,Pine_Grosbeak,10,Cardinal,False,0.346018,26,Vermilion_Flycatcher,False,0.279070,36,Pine_Grosbeak,0.193365,0.193365,1,False,Les deux branches fausses
+156233,111,Blue_headed_Vireo,135,Worm_eating_Warbler,False,0.265130,116,Bay_breasted_Warbler,False,0.125320,111,Blue_headed_Vireo,0.187763,0.187763,1,False,Les deux branches fausses
+156049,111,Blue_headed_Vireo,23,Least_Flycatcher,False,0.107366,127,Nashville_Warbler,False,0.556577,111,Blue_headed_Vireo,0.177142,0.177142,1,True,Les deux branches fausses
+48655,42,Herring_Gull,104,Common_Tern,False,0.575707,106,Forsters_Tern,False,0.117281,42,Herring_Gull,0.174428,0.174428,1,False,Les deux branches fausses
+150873,105,Elegant_Tern,101,Artic_Tern,False,0.459826,103,Caspian_Tern,False,0.337558,105,Elegant_Tern,0.172490,0.172490,1,False,Les deux branches fausses
+797081,50,Long_tailed_Jaeger,98,Cliff_Swallow,False,0.238254,67,White_breasted_Nuthatch,False,0.169320,50,Long_tailed_Jaeger,0.166835,0.166835,1,False,Les deux branches fausses
+796998,15,Chuck_wills_Widow,84,Fox_Sparrow,False,0.166216,65,Nighthawk,False,0.253142,15,Chuck_wills_Widow,0.162150,0.162150,1,True,Les deux branches fausses
+158492,114,Warbling_Vireo,69,Ovenbird,False,0.490791,24,Olive_sided_Flycatcher,False,0.117277,114,Warbling_Vireo,0.150808,0.150808,1,False,Les deux branches fausses
+116660,85,Harriss_Sparrow,77,Geococcyx,False,0.172223,93,Vesper_Sparrow,False,0.122085,85,Harriss_Sparrow,0.150699,0.150699,1,False,Les deux branches fausses
+144731,102,Black_Tern,66,Clarks_Nutcracker,False,0.227045,56,Gray_Kingbird,False,0.193831,102,Black_Tern,0.150438,0.150438,1,True,Les deux branches fausses
+151243,106,Forsters_Tern,102,Black_Tern,False,0.698669,43,Ivory_Gull,False,0.179480,106,Forsters_Tern,0.139985,0.139985,1,True,Les deux branches fausses
+160370,117,Black_and_white_Warbler,56,Gray_Kingbird,False,0.425701,137,Louisiana_Waterthrush,False,0.122647,117,Black_and_white_Warbler,0.129209,0.129209,1,False,Les deux branches fausses
+155246,108,Brown_Thrasher,86,Henslows_Sparrow,False,0.355553,20,Brown_Creeper,False,0.076387,108,Brown_Thrasher,0.117072,0.117072,1,False,Les deux branches fausses
+117040,87,Le_Contes_Sparrow,143,Bewicks_Wren,False,0.209322,89,Nelsons_Sparrow,False,0.120539,87,Le_Contes_Sparrow,0.110793,0.110793,1,True,Les deux branches fausses
+795696,49,Green_Violetear,48,Rufous_Hummingbird,False,0.371348,49,Green_Violetear,True,0.919838,49,Green_Violetear,0.932253,0.932253,1,False,Texte correct
+797358,75,White_necked_Raven,19,Shiny_Cowbird,False,0.822168,75,White_necked_Raven,True,0.937944,75,White_necked_Raven,0.926291,0.926291,1,False,Texte correct
+100967,73,Horned_Puffin,38,Pigeon_Guillemot,False,0.187251,73,Horned_Puffin,True,0.953166,73,Horned_Puffin,0.915560,0.915560,1,False,Texte correct
+4242,4,Red_winged_Blackbird,7,Bobolink,False,0.786467,4,Red_winged_Blackbird,True,0.825205,4,Red_winged_Blackbird,0.913239,0.913239,1,False,Texte correct
+35379,33,Pied_billed_Grebe,29,Gadwall,False,0.544490,33,Pied_billed_Grebe,True,0.663537,33,Pied_billed_Grebe,0.912452,0.912452,1,False,Texte correct
+165535,124,Magnolia_Warbler,69,Ovenbird,False,0.236019,124,Magnolia_Warbler,True,0.600554,124,Magnolia_Warbler,0.911518,0.911518,1,False,Texte correct
+22676,14,Eastern_Towhee,68,Orchard_Oriole,False,0.233416,14,Eastern_Towhee,True,0.933163,14,Eastern_Towhee,0.905980,0.905980,1,False,Texte correct
+15047,8,Lazuli_Bunting,36,Pine_Grosbeak,False,0.248092,8,Lazuli_Bunting,True,0.655691,8,Lazuli_Bunting,0.902475,0.902475,1,True,Texte correct
+41810,25,Scissor_tailed_Flycatcher,93,Vesper_Sparrow,False,0.187812,25,Scissor_tailed_Flycatcher,True,0.830420,25,Scissor_tailed_Flycatcher,0.891082,0.891082,1,True,Texte correct
+39434,37,Rose_breasted_Grosbeak,51,Blue_Jay,False,0.290686,37,Rose_breasted_Grosbeak,True,0.839463,37,Rose_breasted_Grosbeak,0.890308,0.890308,1,True,Texte correct
+189245,147,Rock_Wren,93,Vesper_Sparrow,False,0.202068,147,Rock_Wren,True,0.272050,147,Rock_Wren,0.881282,0.881282,1,False,Texte correct
+49169,43,Ivory_Gull,104,Common_Tern,False,0.276402,43,Ivory_Gull,True,0.798256,43,Ivory_Gull,0.881132,0.881132,1,False,Texte correct
+24032,18,Bronzed_Cowbird,2,Crested_Auklet,False,0.415434,18,Bronzed_Cowbird,True,0.870551,18,Bronzed_Cowbird,0.873206,0.873206,1,False,Texte correct
+15231,9,Painted_Bunting,10,Cardinal,False,0.905143,9,Painted_Bunting,True,0.868075,9,Painted_Bunting,0.872529,0.872529,1,False,Texte correct
+160547,117,Black_and_white_Warbler,87,Le_Contes_Sparrow,False,0.451447,117,Black_and_white_Warbler,True,0.813618,117,Black_and_white_Warbler,0.870084,0.870084,1,True,Texte correct
+85815,67,White_breasted_Nuthatch,121,Cerulean_Warbler,False,0.486207,67,White_breasted_Nuthatch,True,0.555590,67,White_breasted_Nuthatch,0.865308,0.865308,1,False,Texte correct
+37119,34,Blue_Grosbeak,30,American_Goldfinch,False,0.105905,34,Blue_Grosbeak,True,0.801300,34,Blue_Grosbeak,0.864365,0.864365,1,True,Texte correct
+795245,137,Louisiana_Waterthrush,80,Brewers_Sparrow,False,0.340060,137,Louisiana_Waterthrush,True,0.563917,137,Louisiana_Waterthrush,0.864242,0.864242,1,False,Texte correct
+74696,60,Horned_Lark,94,White_crowned_Sparrow,False,0.310518,60,Horned_Lark,True,0.380910,60,Horned_Lark,0.858678,0.858678,1,False,Texte correct
+11073,7,Bobolink,75,White_necked_Raven,False,0.509578,7,Bobolink,True,0.931497,7,Bobolink,0.848758,0.848758,1,False,Texte correct
+183096,141,Red_headed_Woodpecker,38,Pigeon_Guillemot,False,0.306746,141,Red_headed_Woodpecker,True,0.860617,141,Red_headed_Woodpecker,0.847575,0.847575,1,False,Texte correct
+138287,99,Scarlet_Tanager,10,Cardinal,False,0.314983,99,Scarlet_Tanager,True,0.888112,99,Scarlet_Tanager,0.845583,0.845583,1,False,Texte correct
+14672,8,Lazuli_Bunting,34,Blue_Grosbeak,False,0.084428,8,Lazuli_Bunting,True,0.838642,8,Lazuli_Bunting,0.844663,0.844663,1,True,Texte correct
+795647,49,Green_Violetear,8,Lazuli_Bunting,False,0.575524,49,Green_Violetear,True,0.689778,49,Green_Violetear,0.836913,0.836913,1,False,Texte correct
+102653,75,White_necked_Raven,74,Common_Raven,False,0.413450,75,White_necked_Raven,True,0.749840,75,White_necked_Raven,0.836378,0.836378,1,False,Texte correct
+31922,30,American_Goldfinch,46,Annas_Hummingbird,False,0.476600,30,American_Goldfinch,True,0.947738,30,American_Goldfinch,0.836196,0.836196,1,False,Texte correct
+168740,129,Palm_Warbler,147,Rock_Wren,False,0.188243,129,Palm_Warbler,True,0.450193,129,Palm_Warbler,0.833373,0.833373,1,False,Texte correct
+179965,138,Pileated_Woodpecker,3,Parakeet_Auklet,False,0.765421,138,Pileated_Woodpecker,True,0.712947,138,Pileated_Woodpecker,0.833080,0.833080,1,False,Texte correct
+70313,56,Gray_Kingbird,25,Scissor_tailed_Flycatcher,False,0.549472,56,Gray_Kingbird,True,0.485831,56,Gray_Kingbird,0.831632,0.831632,1,False,Texte correct
+14775,8,Lazuli_Bunting,67,White_breasted_Nuthatch,False,0.134436,8,Lazuli_Bunting,True,0.797084,8,Lazuli_Bunting,0.831051,0.831051,1,False,Texte correct
+33313,31,European_Goldfinch,114,Warbling_Vireo,False,0.079273,31,European_Goldfinch,True,0.869763,31,European_Goldfinch,0.830111,0.830111,1,False,Texte correct
+795980,3,Parakeet_Auklet,2,Crested_Auklet,False,0.392599,3,Parakeet_Auklet,True,0.763240,3,Parakeet_Auklet,0.825059,0.825059,1,False,Texte correct
+796798,11,Spotted_Catbird,79,Bairds_Sparrow,False,0.380069,11,Spotted_Catbird,True,0.807543,11,Spotted_Catbird,0.824241,0.824241,1,True,Texte correct
+795638,49,Green_Violetear,108,Brown_Thrasher,False,0.291256,49,Green_Violetear,True,0.860210,49,Green_Violetear,0.819734,0.819734,1,False,Texte correct
+110948,82,Clay_colored_Sparrow,93,Vesper_Sparrow,False,0.126297,82,Clay_colored_Sparrow,True,0.503178,82,Clay_colored_Sparrow,0.817307,0.817307,1,False,Texte correct
+170867,129,Palm_Warbler,107,Green_tailed_Towhee,False,0.144077,129,Palm_Warbler,True,0.779170,129,Palm_Warbler,0.817194,0.817194,1,False,Texte correct
+35949,33,Pied_billed_Grebe,29,Gadwall,False,0.217867,33,Pied_billed_Grebe,True,0.329363,33,Pied_billed_Grebe,0.813676,0.813676,1,True,Texte correct
+19044,10,Cardinal,100,Summer_Tanager,False,0.619762,10,Cardinal,True,0.646820,10,Cardinal,0.809822,0.809822,1,False,Texte correct
+14988,34,Blue_Grosbeak,67,White_breasted_Nuthatch,False,0.197105,34,Blue_Grosbeak,True,0.578616,34,Blue_Grosbeak,0.808955,0.808955,1,False,Texte correct
+23523,17,Pelagic_Cormorant,16,Red_faced_Cormorant,False,0.512046,17,Pelagic_Cormorant,True,0.696785,17,Pelagic_Cormorant,0.807176,0.807176,1,False,Texte correct
+16515,9,Painted_Bunting,26,Vermilion_Flycatcher,False,0.548170,9,Painted_Bunting,True,0.767672,9,Painted_Bunting,0.804721,0.804721,1,False,Texte correct
+6015,4,Red_winged_Blackbird,92,Song_Sparrow,False,0.208237,4,Red_winged_Blackbird,True,0.705798,4,Red_winged_Blackbird,0.802643,0.802643,1,False,Texte correct
+16930,9,Painted_Bunting,34,Blue_Grosbeak,False,0.644310,9,Painted_Bunting,True,0.843523,9,Painted_Bunting,0.801671,0.801671,1,False,Texte correct
+797414,107,Green_tailed_Towhee,148,Winter_Wren,False,0.196705,107,Green_tailed_Towhee,True,0.857827,107,Green_tailed_Towhee,0.801328,0.801328,1,False,Texte correct
+65662,53,Green_Jay,52,Florida_Jay,False,0.150945,53,Green_Jay,True,0.591226,53,Green_Jay,0.794618,0.794618,1,False,Texte correct
+62199,51,Blue_Jay,96,Cape_Glossy_Starling,False,0.198902,51,Blue_Jay,True,0.410402,51,Blue_Jay,0.792571,0.792571,1,False,Texte correct
+796361,1,Sooty_Albatross,98,Cliff_Swallow,False,0.147168,1,Sooty_Albatross,True,0.601220,1,Sooty_Albatross,0.792352,0.792352,1,False,Texte correct
+176150,135,Worm_eating_Warbler,133,Swainsons_Warbler,False,0.869283,135,Worm_eating_Warbler,True,0.894263,135,Worm_eating_Warbler,0.780736,0.780736,1,False,Texte correct
+104057,76,American_Redstart,68,Orchard_Oriole,False,0.642557,76,American_Redstart,True,0.598631,76,American_Redstart,0.779763,0.779763,1,False,Texte correct
+143355,101,Artic_Tern,105,Elegant_Tern,False,0.337244,101,Artic_Tern,True,0.538003,101,Artic_Tern,0.778446,0.778446,1,False,Texte correct
+138199,99,Scarlet_Tanager,100,Summer_Tanager,False,0.605425,99,Scarlet_Tanager,True,0.407320,99,Scarlet_Tanager,0.772880,0.772880,1,False,Texte correct
+795571,135,Worm_eating_Warbler,69,Ovenbird,False,0.706548,135,Worm_eating_Warbler,True,0.816803,135,Worm_eating_Warbler,0.762310,0.762310,1,False,Texte correct
+91383,68,Orchard_Oriole,100,Summer_Tanager,False,0.162059,68,Orchard_Oriole,True,0.491154,68,Orchard_Oriole,0.758801,0.758801,1,False,Texte correct
+796216,18,Bronzed_Cowbird,74,Common_Raven,False,0.721137,18,Bronzed_Cowbird,True,0.801040,18,Bronzed_Cowbird,0.757023,0.757023,1,False,Texte correct
+62974,51,Blue_Jay,66,Clarks_Nutcracker,False,0.302781,51,Blue_Jay,True,0.521699,51,Blue_Jay,0.755565,0.755565,1,True,Texte correct
+144089,102,Black_Tern,0,Laysan_Albatross,False,0.354076,102,Black_Tern,True,0.750599,102,Black_Tern,0.754311,0.754311,1,False,Texte correct
+92020,68,Orchard_Oriole,11,Spotted_Catbird,False,0.156967,68,Orchard_Oriole,True,0.602145,68,Orchard_Oriole,0.753791,0.753791,1,True,Texte correct
+31411,29,Gadwall,77,Geococcyx,False,0.907680,29,Gadwall,True,0.637270,29,Gadwall,0.752305,0.752305,1,False,Texte correct
+26077,21,Fish_Crow,75,White_necked_Raven,False,0.565772,21,Fish_Crow,True,0.606091,21,Fish_Crow,0.750969,0.750969,1,False,Texte correct
+129225,96,Cape_Glossy_Starling,34,Blue_Grosbeak,False,0.463491,96,Cape_Glossy_Starling,True,0.796137,96,Cape_Glossy_Starling,0.750458,0.750458,1,True,Texte correct
+155478,109,Sage_Thrasher,5,Rusty_Blackbird,False,0.234552,109,Sage_Thrasher,True,0.348848,109,Sage_Thrasher,0.750382,0.750382,1,True,Texte correct
+74396,60,Horned_Lark,71,American_Pipit,False,0.420519,60,Horned_Lark,True,0.475545,60,Horned_Lark,0.750323,0.750323,1,False,Texte correct
+101018,73,Horned_Puffin,77,Geococcyx,False,0.233078,73,Horned_Puffin,True,0.921078,73,Horned_Puffin,0.750187,0.750187,1,False,Texte correct
+40209,38,Pigeon_Guillemot,29,Gadwall,False,0.525460,38,Pigeon_Guillemot,True,0.560566,38,Pigeon_Guillemot,0.748628,0.748628,1,False,Texte correct
+31979,30,American_Goldfinch,130,Pine_Warbler,False,0.202471,30,American_Goldfinch,True,0.411353,30,American_Goldfinch,0.748313,0.748313,1,False,Texte correct
+796521,91,Seaside_Sparrow,15,Chuck_wills_Widow,False,0.193635,91,Seaside_Sparrow,True,0.738588,91,Seaside_Sparrow,0.746716,0.746716,1,False,Texte correct
+160031,117,Black_and_white_Warbler,121,Cerulean_Warbler,False,0.314050,117,Black_and_white_Warbler,True,0.253794,117,Black_and_white_Warbler,0.743160,0.743160,1,False,Texte correct
+15209,9,Painted_Bunting,59,Ringed_Kingfisher,False,0.204220,9,Painted_Bunting,True,0.867883,9,Painted_Bunting,0.742166,0.742166,1,False,Texte correct
+176954,136,Yellow_Warbler,122,Hooded_Warbler,False,0.340487,136,Yellow_Warbler,True,0.666500,136,Yellow_Warbler,0.739588,0.739588,1,False,Texte correct
+156348,111,Blue_headed_Vireo,117,Black_and_white_Warbler,False,0.237149,111,Blue_headed_Vireo,True,0.271066,111,Blue_headed_Vireo,0.737459,0.737459,1,True,Texte correct
+75985,61,Mallard,48,Rufous_Hummingbird,False,0.109958,61,Mallard,True,0.896615,61,Mallard,0.736391,0.736391,1,True,Texte correct
+155482,109,Sage_Thrasher,79,Bairds_Sparrow,False,0.376665,109,Sage_Thrasher,True,0.365591,109,Sage_Thrasher,0.734458,0.734458,1,True,Texte correct
+182803,141,Red_headed_Woodpecker,138,Pileated_Woodpecker,False,0.406169,141,Red_headed_Woodpecker,True,0.763764,141,Red_headed_Woodpecker,0.731057,0.731057,1,True,Texte correct
+32323,30,American_Goldfinch,6,Yellow_headed_Blackbird,False,0.262799,30,American_Goldfinch,True,0.636348,30,American_Goldfinch,0.730682,0.730682,1,False,Texte correct
+91444,68,Orchard_Oriole,95,White_throated_Sparrow,False,0.233193,68,Orchard_Oriole,True,0.371472,68,Orchard_Oriole,0.729903,0.729903,1,False,Texte correct
+128982,95,White_throated_Sparrow,15,Chuck_wills_Widow,False,0.287396,95,White_throated_Sparrow,True,0.535073,95,White_throated_Sparrow,0.727462,0.727462,1,False,Texte correct
+796963,15,Chuck_wills_Widow,144,Cactus_Wren,False,0.315443,15,Chuck_wills_Widow,True,0.316904,15,Chuck_wills_Widow,0.727083,0.727083,1,False,Texte correct
+104849,78,Loggerhead_Shrike,56,Gray_Kingbird,False,0.412974,78,Loggerhead_Shrike,True,0.639276,78,Loggerhead_Shrike,0.722433,0.722433,1,False,Texte correct
+160440,117,Black_and_white_Warbler,90,Savannah_Sparrow,False,0.322752,117,Black_and_white_Warbler,True,0.298832,117,Black_and_white_Warbler,0.720480,0.720480,1,False,Texte correct
+795553,135,Worm_eating_Warbler,123,Kentucky_Warbler,False,0.852069,135,Worm_eating_Warbler,True,0.874912,135,Worm_eating_Warbler,0.719607,0.719607,1,False,Texte correct
+797471,110,Black_capped_Vireo,22,Mangrove_Cuckoo,False,0.084036,110,Black_capped_Vireo,True,0.402558,110,Black_capped_Vireo,0.719483,0.719483,1,True,Texte correct
+794938,2,Crested_Auklet,16,Red_faced_Cormorant,False,0.432306,2,Crested_Auklet,True,0.581776,2,Crested_Auklet,0.719201,0.719201,1,False,Texte correct
+49298,43,Ivory_Gull,44,Ring_billed_Gull,False,0.351428,43,Ivory_Gull,True,0.738295,43,Ivory_Gull,0.719048,0.719048,1,False,Texte correct
+24351,19,Shiny_Cowbird,50,Long_tailed_Jaeger,False,0.135071,19,Shiny_Cowbird,True,0.264103,19,Shiny_Cowbird,0.714938,0.714938,1,False,Texte correct
+172618,131,Prairie_Warbler,136,Yellow_Warbler,False,0.226692,131,Prairie_Warbler,True,0.784353,131,Prairie_Warbler,0.713245,0.713245,1,False,Texte correct
+32225,30,American_Goldfinch,35,Evening_Grosbeak,False,0.615636,30,American_Goldfinch,True,0.360875,30,American_Goldfinch,0.709295,0.709295,1,False,Texte correct
+32725,30,American_Goldfinch,25,Scissor_tailed_Flycatcher,False,0.579292,30,American_Goldfinch,True,0.766603,30,American_Goldfinch,0.707771,0.707771,1,False,Texte correct
+184046,142,Downy_Woodpecker,138,Pileated_Woodpecker,False,0.797327,142,Downy_Woodpecker,True,0.823435,142,Downy_Woodpecker,0.706137,0.706137,1,False,Texte correct
+796262,18,Bronzed_Cowbird,19,Shiny_Cowbird,False,0.494885,18,Bronzed_Cowbird,True,0.692687,18,Bronzed_Cowbird,0.704147,0.704147,1,False,Texte correct
+65719,53,Green_Jay,122,Hooded_Warbler,False,0.311278,53,Green_Jay,True,0.640553,53,Green_Jay,0.702640,0.702640,1,True,Texte correct
+796850,19,Shiny_Cowbird,18,Bronzed_Cowbird,False,0.805160,19,Shiny_Cowbird,True,0.396181,19,Shiny_Cowbird,0.701222,0.701222,1,False,Texte correct
+44435,40,Glaucous_winged_Gull,39,California_Gull,False,0.247065,40,Glaucous_winged_Gull,True,0.453697,40,Glaucous_winged_Gull,0.698879,0.698879,1,False,Texte correct
+42795,27,Frigatebird,59,Ringed_Kingfisher,False,0.133798,27,Frigatebird,True,0.482634,27,Frigatebird,0.697826,0.697826,1,False,Texte correct
+73029,59,Ringed_Kingfisher,57,Green_Kingfisher,False,0.200789,59,Ringed_Kingfisher,True,0.583990,59,Ringed_Kingfisher,0.694774,0.694774,1,True,Texte correct
+795973,3,Parakeet_Auklet,102,Black_Tern,False,0.263336,3,Parakeet_Auklet,True,0.634286,3,Parakeet_Auklet,0.691967,0.691967,1,False,Texte correct
+184715,143,Bewicks_Wren,83,House_Sparrow,False,0.187428,143,Bewicks_Wren,True,0.584846,143,Bewicks_Wren,0.689081,0.689081,1,False,Texte correct
+103729,76,American_Redstart,4,Red_winged_Blackbird,False,0.404443,76,American_Redstart,True,0.243926,76,American_Redstart,0.688103,0.688103,1,False,Texte correct
+190665,149,Common_Yellowthroat,128,Orange_crowned_Warbler,False,0.170189,149,Common_Yellowthroat,True,0.539491,149,Common_Yellowthroat,0.687705,0.687705,1,False,Texte correct
+106367,78,Loggerhead_Shrike,104,Common_Tern,False,0.152811,78,Loggerhead_Shrike,True,0.656519,78,Loggerhead_Shrike,0.686023,0.686023,1,False,Texte correct
+794798,112,Philadelphia_Vireo,114,Warbling_Vireo,False,0.330108,112,Philadelphia_Vireo,True,0.237048,112,Philadelphia_Vireo,0.678946,0.678946,1,False,Texte correct
+172709,131,Prairie_Warbler,62,Western_Meadowlark,False,0.168176,131,Prairie_Warbler,True,0.700906,131,Prairie_Warbler,0.676035,0.676035,1,False,Texte correct
+14863,8,Lazuli_Bunting,54,Dark_eyed_Junco,False,0.357360,8,Lazuli_Bunting,True,0.767324,8,Lazuli_Bunting,0.673557,0.673557,1,False,Texte correct
+141617,101,Artic_Tern,78,Loggerhead_Shrike,False,0.317732,101,Artic_Tern,True,0.281025,101,Artic_Tern,0.673188,0.673188,1,False,Texte correct
+796856,19,Shiny_Cowbird,74,Common_Raven,False,0.324081,19,Shiny_Cowbird,True,0.349165,19,Shiny_Cowbird,0.671434,0.671434,1,False,Texte correct
+190720,149,Common_Yellowthroat,13,Yellow_breasted_Chat,False,0.256342,149,Common_Yellowthroat,True,0.617944,149,Common_Yellowthroat,0.671288,0.671288,1,True,Texte correct
+188964,147,Rock_Wren,75,White_necked_Raven,False,0.119356,147,Rock_Wren,True,0.293855,147,Rock_Wren,0.669429,0.669429,1,True,Texte correct
+65017,52,Florida_Jay,24,Olive_sided_Flycatcher,False,0.337871,52,Florida_Jay,True,0.425469,52,Florida_Jay,0.669239,0.669239,1,False,Texte correct
+183913,142,Downy_Woodpecker,140,Red_cockaded_Woodpecker,False,0.258463,142,Downy_Woodpecker,True,0.475622,142,Downy_Woodpecker,0.668680,0.668680,1,False,Texte correct
+173443,132,Prothonotary_Warbler,130,Pine_Warbler,False,0.289722,132,Prothonotary_Warbler,True,0.586847,132,Prothonotary_Warbler,0.667995,0.667995,1,False,Texte correct
+795635,49,Green_Violetear,23,Least_Flycatcher,False,0.173008,49,Green_Violetear,True,0.735225,49,Green_Violetear,0.667635,0.667635,1,False,Texte correct
+36991,34,Blue_Grosbeak,130,Pine_Warbler,False,0.196922,34,Blue_Grosbeak,True,0.680580,34,Blue_Grosbeak,0.661807,0.661807,1,False,Texte correct
+189283,147,Rock_Wren,148,Winter_Wren,False,0.487158,147,Rock_Wren,True,0.465210,147,Rock_Wren,0.659905,0.659905,1,False,Texte correct
+34049,32,Eared_Grebe,29,Gadwall,False,0.163533,32,Eared_Grebe,True,0.171487,32,Eared_Grebe,0.655785,0.655785,1,False,Texte correct
+795263,137,Louisiana_Waterthrush,71,American_Pipit,False,0.292397,137,Louisiana_Waterthrush,True,0.394369,137,Louisiana_Waterthrush,0.655480,0.655480,1,False,Texte correct
+182647,140,Red_cockaded_Woodpecker,67,White_breasted_Nuthatch,False,0.219957,140,Red_cockaded_Woodpecker,True,0.834483,140,Red_cockaded_Woodpecker,0.655455,0.655455,1,False,Texte correct
+42253,26,Vermilion_Flycatcher,100,Summer_Tanager,False,0.449277,26,Vermilion_Flycatcher,True,0.351217,26,Vermilion_Flycatcher,0.655050,0.655050,1,False,Texte correct
+21796,13,Yellow_breasted_Chat,30,American_Goldfinch,False,0.244450,13,Yellow_breasted_Chat,True,0.466123,13,Yellow_breasted_Chat,0.653144,0.653144,1,True,Texte correct
+795907,123,Kentucky_Warbler,131,Prairie_Warbler,False,0.120663,123,Kentucky_Warbler,True,0.726977,123,Kentucky_Warbler,0.650838,0.650838,1,False,Texte correct
+148048,104,Common_Tern,28,Northern_Fulmar,False,0.199850,104,Common_Tern,True,0.461053,104,Common_Tern,0.650193,0.650193,1,False,Texte correct
+112099,83,House_Sparrow,107,Green_tailed_Towhee,False,0.234367,83,House_Sparrow,True,0.233894,83,House_Sparrow,0.644281,0.644281,1,False,Texte correct
+22557,14,Eastern_Towhee,76,American_Redstart,False,0.526485,14,Eastern_Towhee,True,0.442706,14,Eastern_Towhee,0.644272,0.644272,1,False,Texte correct
+796226,18,Bronzed_Cowbird,67,White_breasted_Nuthatch,False,0.234388,18,Bronzed_Cowbird,True,0.903843,18,Bronzed_Cowbird,0.643478,0.643478,1,False,Texte correct
+797439,107,Green_tailed_Towhee,71,American_Pipit,False,0.410555,107,Green_tailed_Towhee,True,0.639439,107,Green_tailed_Towhee,0.640170,0.640170,1,False,Texte correct
+23802,17,Pelagic_Cormorant,102,Black_Tern,False,0.306945,17,Pelagic_Cormorant,True,0.608251,17,Pelagic_Cormorant,0.639347,0.639347,1,False,Texte correct
+128804,95,White_throated_Sparrow,94,White_crowned_Sparrow,False,0.708554,95,White_throated_Sparrow,True,0.352987,95,White_throated_Sparrow,0.638295,0.638295,1,False,Texte correct
+173970,132,Prothonotary_Warbler,119,Blue_winged_Warbler,False,0.315023,132,Prothonotary_Warbler,True,0.198577,132,Prothonotary_Warbler,0.635404,0.635404,1,True,Texte correct
+93464,70,Brown_Pelican,109,Sage_Thrasher,False,0.227567,70,Brown_Pelican,True,0.612743,70,Brown_Pelican,0.634683,0.634683,1,False,Texte correct
+113288,83,House_Sparrow,95,White_throated_Sparrow,False,0.350551,83,House_Sparrow,True,0.304560,83,House_Sparrow,0.630542,0.630542,1,False,Texte correct
+24271,19,Shiny_Cowbird,102,Black_Tern,False,0.186371,19,Shiny_Cowbird,True,0.465604,19,Shiny_Cowbird,0.627244,0.627244,1,True,Texte correct
+794992,115,Yellow_throated_Vireo,122,Hooded_Warbler,False,0.264863,115,Yellow_throated_Vireo,True,0.366135,115,Yellow_throated_Vireo,0.627241,0.627241,1,True,Texte correct
+110769,82,Clay_colored_Sparrow,108,Brown_Thrasher,False,0.154728,82,Clay_colored_Sparrow,True,0.399004,82,Clay_colored_Sparrow,0.625783,0.625783,1,False,Texte correct
+147643,103,Caspian_Tern,105,Elegant_Tern,False,0.547306,103,Caspian_Tern,True,0.327300,103,Caspian_Tern,0.625698,0.625698,1,True,Texte correct
+154898,107,Green_tailed_Towhee,88,Lincolns_Sparrow,False,0.263260,107,Green_tailed_Towhee,True,0.676494,107,Green_tailed_Towhee,0.616949,0.616949,1,True,Texte correct
+77798,62,Western_Meadowlark,75,White_necked_Raven,False,0.361033,62,Western_Meadowlark,True,0.628815,62,Western_Meadowlark,0.615137,0.615137,1,True,Texte correct
+58465,48,Rufous_Hummingbird,47,Ruby_throated_Hummingbird,False,0.434102,48,Rufous_Hummingbird,True,0.484891,48,Rufous_Hummingbird,0.615095,0.615095,1,False,Texte correct
+184878,143,Bewicks_Wren,148,Winter_Wren,False,0.149753,143,Bewicks_Wren,True,0.610989,143,Bewicks_Wren,0.611799,0.611799,1,False,Texte correct
+133052,98,Cliff_Swallow,81,Chipping_Sparrow,False,0.242734,98,Cliff_Swallow,True,0.520587,98,Cliff_Swallow,0.608731,0.608731,1,False,Texte correct
+26350,22,Mangrove_Cuckoo,112,Philadelphia_Vireo,False,0.393811,22,Mangrove_Cuckoo,True,0.310888,22,Mangrove_Cuckoo,0.608696,0.608696,1,True,Texte correct
+795333,65,Nighthawk,50,Long_tailed_Jaeger,False,0.213381,65,Nighthawk,True,0.580527,65,Nighthawk,0.603416,0.603416,1,True,Texte correct
+161523,118,Black_throated_Blue_Warbler,14,Eastern_Towhee,False,0.351931,118,Black_throated_Blue_Warbler,True,0.440591,118,Black_throated_Blue_Warbler,0.600434,0.600434,1,False,Texte correct
+41917,25,Scissor_tailed_Flycatcher,38,Pigeon_Guillemot,False,0.143711,25,Scissor_tailed_Flycatcher,True,0.581975,25,Scissor_tailed_Flycatcher,0.600068,0.600068,1,False,Texte correct
+185366,143,Bewicks_Wren,145,Carolina_Wren,False,0.366176,143,Bewicks_Wren,True,0.271583,143,Bewicks_Wren,0.599750,0.599750,1,False,Texte correct
+72795,59,Ringed_Kingfisher,14,Eastern_Towhee,False,0.312709,59,Ringed_Kingfisher,True,0.540247,59,Ringed_Kingfisher,0.597809,0.597809,1,False,Texte correct
+72296,58,Pied_Kingfisher,57,Green_Kingfisher,False,0.361238,58,Pied_Kingfisher,True,0.861362,58,Pied_Kingfisher,0.596568,0.596568,1,False,Texte correct
+37205,34,Blue_Grosbeak,148,Winter_Wren,False,0.152402,34,Blue_Grosbeak,True,0.729428,34,Blue_Grosbeak,0.587809,0.587809,1,False,Texte correct
+139802,100,Summer_Tanager,148,Winter_Wren,False,0.424113,100,Summer_Tanager,True,0.837159,100,Summer_Tanager,0.585164,0.585164,1,False,Texte correct
+133176,98,Cliff_Swallow,105,Elegant_Tern,False,0.336994,98,Cliff_Swallow,True,0.275425,98,Cliff_Swallow,0.584178,0.584178,1,True,Texte correct
+100876,73,Horned_Puffin,98,Cliff_Swallow,False,0.235739,73,Horned_Puffin,True,0.563701,73,Horned_Puffin,0.583813,0.583813,1,False,Texte correct
+42564,26,Vermilion_Flycatcher,10,Cardinal,False,0.580992,26,Vermilion_Flycatcher,True,0.514257,26,Vermilion_Flycatcher,0.582415,0.582415,1,False,Texte correct
+118491,90,Savannah_Sparrow,117,Black_and_white_Warbler,False,0.143109,90,Savannah_Sparrow,True,0.558046,90,Savannah_Sparrow,0.582027,0.582027,1,False,Texte correct
+5636,4,Red_winged_Blackbird,18,Bronzed_Cowbird,False,0.641217,4,Red_winged_Blackbird,True,0.671330,4,Red_winged_Blackbird,0.579067,0.579067,1,False,Texte correct
+101448,74,Common_Raven,75,White_necked_Raven,False,0.811112,74,Common_Raven,True,0.503159,74,Common_Raven,0.577900,0.577900,1,False,Texte correct
+14617,8,Lazuli_Bunting,36,Pine_Grosbeak,False,0.558759,8,Lazuli_Bunting,True,0.242464,8,Lazuli_Bunting,0.576888,0.576888,1,False,Texte correct
+69333,55,Tropical_Kingbird,24,Olive_sided_Flycatcher,False,0.424889,55,Tropical_Kingbird,True,0.431135,55,Tropical_Kingbird,0.572320,0.572320,1,False,Texte correct
+181420,139,Red_bellied_Woodpecker,141,Red_headed_Woodpecker,False,0.633374,139,Red_bellied_Woodpecker,True,0.863104,139,Red_bellied_Woodpecker,0.571877,0.571877,1,False,Texte correct
+21987,13,Yellow_breasted_Chat,6,Yellow_headed_Blackbird,False,0.301014,13,Yellow_breasted_Chat,True,0.317797,13,Yellow_breasted_Chat,0.571798,0.571798,1,False,Texte correct
+138669,99,Scarlet_Tanager,48,Rufous_Hummingbird,False,0.236717,99,Scarlet_Tanager,True,0.424778,99,Scarlet_Tanager,0.570136,0.570136,1,False,Texte correct
+73041,59,Ringed_Kingfisher,58,Pied_Kingfisher,False,0.196375,59,Ringed_Kingfisher,True,0.480647,59,Ringed_Kingfisher,0.569687,0.569687,1,True,Texte correct
+177519,137,Louisiana_Waterthrush,69,Ovenbird,False,0.514572,137,Louisiana_Waterthrush,True,0.497076,137,Louisiana_Waterthrush,0.565631,0.565631,1,False,Texte correct
+35703,33,Pied_billed_Grebe,16,Red_faced_Cormorant,False,0.156170,33,Pied_billed_Grebe,True,0.412326,33,Pied_billed_Grebe,0.562322,0.562322,1,False,Texte correct
+104004,118,Black_throated_Blue_Warbler,121,Cerulean_Warbler,False,0.142202,118,Black_throated_Blue_Warbler,True,0.574151,118,Black_throated_Blue_Warbler,0.561888,0.561888,1,False,Texte correct
+20546,12,Gray_Catbird,140,Red_cockaded_Woodpecker,False,0.417886,12,Gray_Catbird,True,0.740922,12,Gray_Catbird,0.561210,0.561210,1,True,Texte correct
+40232,38,Pigeon_Guillemot,28,Northern_Fulmar,False,0.396799,38,Pigeon_Guillemot,True,0.310659,38,Pigeon_Guillemot,0.560910,0.560910,1,False,Texte correct
+150519,105,Elegant_Tern,42,Herring_Gull,False,0.457427,105,Elegant_Tern,True,0.751034,105,Elegant_Tern,0.559088,0.559088,1,False,Texte correct
+33307,31,European_Goldfinch,29,Gadwall,False,0.159306,31,European_Goldfinch,True,0.592012,31,European_Goldfinch,0.558429,0.558429,1,True,Texte correct
+127927,94,White_crowned_Sparrow,79,Bairds_Sparrow,False,0.194058,94,White_crowned_Sparrow,True,0.719316,94,White_crowned_Sparrow,0.558385,0.558385,1,False,Texte correct
+51266,44,Ring_billed_Gull,1,Sooty_Albatross,False,0.176902,44,Ring_billed_Gull,True,0.479189,44,Ring_billed_Gull,0.556756,0.556756,1,False,Texte correct
+40126,38,Pigeon_Guillemot,133,Swainsons_Warbler,False,0.098487,38,Pigeon_Guillemot,True,0.488821,38,Pigeon_Guillemot,0.555895,0.555895,1,True,Texte correct
+76926,61,Mallard,141,Red_headed_Woodpecker,False,0.213138,61,Mallard,True,0.767325,61,Mallard,0.553064,0.553064,1,True,Texte correct
+57431,47,Ruby_throated_Hummingbird,46,Annas_Hummingbird,False,0.398737,47,Ruby_throated_Hummingbird,True,0.523489,47,Ruby_throated_Hummingbird,0.552675,0.552675,1,True,Texte correct
+797115,116,Bay_breasted_Warbler,135,Worm_eating_Warbler,False,0.100262,116,Bay_breasted_Warbler,True,0.278864,116,Bay_breasted_Warbler,0.550787,0.550787,1,False,Texte correct
+64694,52,Florida_Jay,97,Barn_Swallow,False,0.137540,52,Florida_Jay,True,0.841654,52,Florida_Jay,0.541838,0.541838,1,False,Texte correct
+43705,28,Northern_Fulmar,29,Gadwall,False,0.595502,28,Northern_Fulmar,True,0.504355,28,Northern_Fulmar,0.538345,0.538345,1,True,Texte correct
+21820,13,Yellow_breasted_Chat,130,Pine_Warbler,False,0.504548,13,Yellow_breasted_Chat,True,0.483943,13,Yellow_breasted_Chat,0.538143,0.538143,1,False,Texte correct
+57858,47,Ruby_throated_Hummingbird,46,Annas_Hummingbird,False,0.785900,47,Ruby_throated_Hummingbird,True,0.336238,47,Ruby_throated_Hummingbird,0.536431,0.536431,1,False,Texte correct
+25864,21,Fish_Crow,56,Gray_Kingbird,False,0.263276,21,Fish_Crow,True,0.299958,21,Fish_Crow,0.535807,0.535807,1,False,Texte correct
+76165,61,Mallard,77,Geococcyx,False,0.305947,61,Mallard,True,0.743242,61,Mallard,0.534252,0.534252,1,False,Texte correct
+9496,7,Bobolink,56,Gray_Kingbird,False,0.234189,7,Bobolink,True,0.170236,7,Bobolink,0.533693,0.533693,1,False,Texte correct
+565,0,Laysan_Albatross,73,Horned_Puffin,False,0.355575,0,Laysan_Albatross,True,0.282239,0,Laysan_Albatross,0.532092,0.532092,1,False,Texte correct
+156781,113,Red_eyed_Vireo,135,Worm_eating_Warbler,False,0.170828,113,Red_eyed_Vireo,True,0.341805,113,Red_eyed_Vireo,0.528308,0.528308,1,False,Texte correct
+42305,26,Vermilion_Flycatcher,48,Rufous_Hummingbird,False,0.336996,26,Vermilion_Flycatcher,True,0.855537,26,Vermilion_Flycatcher,0.527012,0.527012,1,False,Texte correct
+150946,105,Elegant_Tern,104,Common_Tern,False,0.373040,105,Elegant_Tern,True,0.431420,105,Elegant_Tern,0.526452,0.526452,1,False,Texte correct
+71028,57,Green_Kingfisher,110,Black_capped_Vireo,False,0.375211,57,Green_Kingfisher,True,0.529620,57,Green_Kingfisher,0.526425,0.526425,1,True,Texte correct
+165313,123,Kentucky_Warbler,149,Common_Yellowthroat,False,0.612440,123,Kentucky_Warbler,True,0.362914,123,Kentucky_Warbler,0.526322,0.526322,1,False,Texte correct
+114662,84,Fox_Sparrow,88,Lincolns_Sparrow,False,0.184055,84,Fox_Sparrow,True,0.525695,84,Fox_Sparrow,0.525781,0.525781,1,True,Texte correct
+49532,43,Ivory_Gull,102,Black_Tern,False,0.894552,43,Ivory_Gull,True,0.802912,43,Ivory_Gull,0.525765,0.525765,1,False,Texte correct
+797494,110,Black_capped_Vireo,111,Blue_headed_Vireo,False,0.142425,110,Black_capped_Vireo,True,0.577249,110,Black_capped_Vireo,0.524332,0.524332,1,True,Texte correct
+170281,129,Palm_Warbler,81,Chipping_Sparrow,False,0.140693,129,Palm_Warbler,True,0.084468,129,Palm_Warbler,0.523853,0.523853,1,False,Texte correct
+78820,62,Western_Meadowlark,55,Tropical_Kingbird,False,0.114071,62,Western_Meadowlark,True,0.443760,62,Western_Meadowlark,0.522672,0.522672,1,True,Texte correct
+796864,19,Shiny_Cowbird,96,Cape_Glossy_Starling,False,0.442837,19,Shiny_Cowbird,True,0.360250,19,Shiny_Cowbird,0.521412,0.521412,1,False,Texte correct
+186722,145,Carolina_Wren,146,House_Wren,False,0.267940,145,Carolina_Wren,True,0.198623,145,Carolina_Wren,0.519756,0.519756,1,False,Texte correct
+22747,15,Chuck_wills_Widow,148,Winter_Wren,False,0.363526,15,Chuck_wills_Widow,True,0.449130,15,Chuck_wills_Widow,0.519686,0.519686,1,False,Texte correct
+73095,59,Ringed_Kingfisher,49,Green_Violetear,False,0.177462,59,Ringed_Kingfisher,True,0.703272,59,Ringed_Kingfisher,0.518207,0.518207,1,True,Texte correct
+21714,13,Yellow_breasted_Chat,78,Loggerhead_Shrike,False,0.281921,13,Yellow_breasted_Chat,True,0.566696,13,Yellow_breasted_Chat,0.516731,0.516731,1,False,Texte correct
+22273,14,Eastern_Towhee,57,Green_Kingfisher,False,0.060248,14,Eastern_Towhee,True,0.484905,14,Eastern_Towhee,0.514994,0.514994,1,False,Texte correct
+174138,132,Prothonotary_Warbler,130,Pine_Warbler,False,0.286786,132,Prothonotary_Warbler,True,0.354621,132,Prothonotary_Warbler,0.512761,0.512761,1,False,Texte correct
+190501,149,Common_Yellowthroat,23,Least_Flycatcher,False,0.372425,149,Common_Yellowthroat,True,0.906011,149,Common_Yellowthroat,0.511072,0.511072,1,False,Texte correct
+70256,56,Gray_Kingbird,114,Warbling_Vireo,False,0.319634,56,Gray_Kingbird,True,0.516577,56,Gray_Kingbird,0.509059,0.509059,1,True,Texte correct
+174221,132,Prothonotary_Warbler,115,Yellow_throated_Vireo,False,0.460783,132,Prothonotary_Warbler,True,0.476832,132,Prothonotary_Warbler,0.500514,0.500514,1,False,Texte correct
+38609,36,Pine_Grosbeak,46,Annas_Hummingbird,False,0.267572,36,Pine_Grosbeak,True,0.538726,36,Pine_Grosbeak,0.495969,0.495969,1,True,Texte correct
+164872,122,Hooded_Warbler,120,Canada_Warbler,False,0.150794,122,Hooded_Warbler,True,0.246734,122,Hooded_Warbler,0.495185,0.495185,1,True,Texte correct
+78421,62,Western_Meadowlark,108,Brown_Thrasher,False,0.245566,62,Western_Meadowlark,True,0.105493,62,Western_Meadowlark,0.492441,0.492441,1,False,Texte correct
+20950,12,Gray_Catbird,47,Ruby_throated_Hummingbird,False,0.134748,12,Gray_Catbird,True,0.608197,12,Gray_Catbird,0.490172,0.490172,1,False,Texte correct
+59456,48,Rufous_Hummingbird,62,Western_Meadowlark,False,0.130064,48,Rufous_Hummingbird,True,0.434060,48,Rufous_Hummingbird,0.488323,0.488323,1,True,Texte correct
+118817,90,Savannah_Sparrow,93,Vesper_Sparrow,False,0.667141,90,Savannah_Sparrow,True,0.207602,90,Savannah_Sparrow,0.487144,0.487144,1,False,Texte correct
+189686,148,Winter_Wren,146,House_Wren,False,0.575598,148,Winter_Wren,True,0.349537,148,Winter_Wren,0.485242,0.485242,1,False,Texte correct
+8257,6,Yellow_headed_Blackbird,51,Blue_Jay,False,0.108762,6,Yellow_headed_Blackbird,True,0.847062,6,Yellow_headed_Blackbird,0.485132,0.485132,1,False,Texte correct
+30189,23,Least_Flycatcher,12,Gray_Catbird,False,0.142368,23,Least_Flycatcher,True,0.539819,23,Least_Flycatcher,0.484928,0.484928,1,False,Texte correct
+49810,43,Ivory_Gull,104,Common_Tern,False,0.096052,43,Ivory_Gull,True,0.436734,43,Ivory_Gull,0.481862,0.481862,1,False,Texte correct
+59500,48,Rufous_Hummingbird,47,Ruby_throated_Hummingbird,False,0.447325,48,Rufous_Hummingbird,True,0.404770,48,Rufous_Hummingbird,0.480642,0.480642,1,False,Texte correct
+190609,149,Common_Yellowthroat,120,Canada_Warbler,False,0.361853,149,Common_Yellowthroat,True,0.267863,149,Common_Yellowthroat,0.480379,0.480379,1,True,Texte correct
+22097,122,Hooded_Warbler,76,American_Redstart,False,0.158136,122,Hooded_Warbler,True,0.195434,122,Hooded_Warbler,0.479665,0.479665,1,True,Texte correct
+169954,129,Palm_Warbler,23,Least_Flycatcher,False,0.068656,129,Palm_Warbler,True,0.322986,129,Palm_Warbler,0.479094,0.479094,1,False,Texte correct
+6699,5,Rusty_Blackbird,74,Common_Raven,False,0.582232,5,Rusty_Blackbird,True,0.299795,5,Rusty_Blackbird,0.478920,0.478920,1,False,Texte correct
+128967,95,White_throated_Sparrow,92,Song_Sparrow,False,0.127178,95,White_throated_Sparrow,True,0.250995,95,White_throated_Sparrow,0.478613,0.478613,1,False,Texte correct
+164824,122,Hooded_Warbler,30,American_Goldfinch,False,0.274696,122,Hooded_Warbler,True,0.661320,122,Hooded_Warbler,0.478016,0.478016,1,False,Texte correct
+48935,42,Herring_Gull,98,Cliff_Swallow,False,0.306366,42,Herring_Gull,True,0.154115,42,Herring_Gull,0.477252,0.477252,1,False,Texte correct
+166538,125,Mourning_Warbler,76,American_Redstart,False,0.371084,125,Mourning_Warbler,True,0.241468,125,Mourning_Warbler,0.476542,0.476542,1,True,Texte correct
+154967,107,Green_tailed_Towhee,96,Cape_Glossy_Starling,False,0.204814,107,Green_tailed_Towhee,True,0.655057,107,Green_tailed_Towhee,0.474719,0.474719,1,False,Texte correct
+785255,2,Crested_Auklet,38,Pigeon_Guillemot,False,0.776176,2,Crested_Auklet,True,0.257896,2,Crested_Auklet,0.473450,0.473450,1,True,Texte correct
+38956,36,Pine_Grosbeak,100,Summer_Tanager,False,0.338012,36,Pine_Grosbeak,True,0.628699,36,Pine_Grosbeak,0.469978,0.469978,1,False,Texte correct
+795986,3,Parakeet_Auklet,2,Crested_Auklet,False,0.576458,3,Parakeet_Auklet,True,0.408782,3,Parakeet_Auklet,0.469724,0.469724,1,False,Texte correct
+187133,146,House_Wren,147,Rock_Wren,False,0.780762,146,House_Wren,True,0.218459,146,House_Wren,0.466541,0.466541,1,False,Texte correct
+144597,102,Black_Tern,54,Dark_eyed_Junco,False,0.355534,102,Black_Tern,True,0.665694,102,Black_Tern,0.465346,0.465346,1,False,Texte correct
+176292,136,Yellow_Warbler,124,Magnolia_Warbler,False,0.203260,136,Yellow_Warbler,True,0.245152,136,Yellow_Warbler,0.461991,0.461991,1,False,Texte correct
+155048,108,Brown_Thrasher,68,Orchard_Oriole,False,0.191921,108,Brown_Thrasher,True,0.766694,108,Brown_Thrasher,0.461198,0.461198,1,False,Texte correct
+129274,96,Cape_Glossy_Starling,19,Shiny_Cowbird,False,0.697857,96,Cape_Glossy_Starling,True,0.684008,96,Cape_Glossy_Starling,0.459916,0.459916,1,False,Texte correct
+93995,70,Brown_Pelican,29,Gadwall,False,0.421812,70,Brown_Pelican,True,0.476636,70,Brown_Pelican,0.458088,0.458088,1,False,Texte correct
+25934,21,Fish_Crow,74,Common_Raven,False,0.491657,21,Fish_Crow,True,0.337291,21,Fish_Crow,0.456548,0.456548,1,True,Texte correct
+145650,103,Caspian_Tern,105,Elegant_Tern,False,0.227947,103,Caspian_Tern,True,0.444857,103,Caspian_Tern,0.452970,0.452970,1,False,Texte correct
+132043,97,Barn_Swallow,24,Olive_sided_Flycatcher,False,0.546062,97,Barn_Swallow,True,0.416235,97,Barn_Swallow,0.449054,0.449054,1,True,Texte correct
+150067,104,Common_Tern,105,Elegant_Tern,False,0.140305,104,Common_Tern,True,0.431279,104,Common_Tern,0.447158,0.447158,1,False,Texte correct
+14915,8,Lazuli_Bunting,49,Green_Violetear,False,0.171675,8,Lazuli_Bunting,True,0.456219,8,Lazuli_Bunting,0.445903,0.445903,1,True,Texte correct
+161438,118,Black_throated_Blue_Warbler,143,Bewicks_Wren,False,0.310239,118,Black_throated_Blue_Warbler,True,0.487714,118,Black_throated_Blue_Warbler,0.441694,0.441694,1,False,Texte correct
+8574,6,Yellow_headed_Blackbird,7,Bobolink,False,0.547311,6,Yellow_headed_Blackbird,True,0.599054,6,Yellow_headed_Blackbird,0.441040,0.441040,1,False,Texte correct
+160896,117,Black_and_white_Warbler,142,Downy_Woodpecker,False,0.373706,117,Black_and_white_Warbler,True,0.327651,117,Black_and_white_Warbler,0.432672,0.432672,1,False,Texte correct
+797405,107,Green_tailed_Towhee,61,Mallard,False,0.165063,107,Green_tailed_Towhee,True,0.739007,107,Green_tailed_Towhee,0.431188,0.431188,1,False,Texte correct
+42467,26,Vermilion_Flycatcher,10,Cardinal,False,0.344510,26,Vermilion_Flycatcher,True,0.496798,26,Vermilion_Flycatcher,0.422728,0.422728,1,False,Texte correct
+117634,88,Lincolns_Sparrow,92,Song_Sparrow,False,0.233218,88,Lincolns_Sparrow,True,0.231692,88,Lincolns_Sparrow,0.421978,0.421978,1,False,Texte correct
+174796,134,Tennessee_Warbler,137,Louisiana_Waterthrush,False,0.174661,134,Tennessee_Warbler,True,0.372111,134,Tennessee_Warbler,0.421224,0.421224,1,False,Texte correct
+44881,40,Glaucous_winged_Gull,39,California_Gull,False,0.332319,40,Glaucous_winged_Gull,True,0.400865,40,Glaucous_winged_Gull,0.420465,0.420465,1,False,Texte correct
+86488,67,White_breasted_Nuthatch,102,Black_Tern,False,0.219771,67,White_breasted_Nuthatch,True,0.183783,67,White_breasted_Nuthatch,0.417906,0.417906,1,True,Texte correct
+154945,107,Green_tailed_Towhee,129,Palm_Warbler,False,0.104407,107,Green_tailed_Towhee,True,0.611343,107,Green_tailed_Towhee,0.412917,0.412917,1,False,Texte correct
+167045,127,Nashville_Warbler,125,Mourning_Warbler,False,0.725040,127,Nashville_Warbler,True,0.218350,127,Nashville_Warbler,0.409425,0.409425,1,False,Texte correct
+186683,145,Carolina_Wren,100,Summer_Tanager,False,0.278174,145,Carolina_Wren,True,0.140837,145,Carolina_Wren,0.404880,0.404880,1,False,Texte correct
+173447,132,Prothonotary_Warbler,30,American_Goldfinch,False,0.629685,132,Prothonotary_Warbler,True,0.410951,132,Prothonotary_Warbler,0.400826,0.400826,1,True,Texte correct
+25964,21,Fish_Crow,19,Shiny_Cowbird,False,0.291272,21,Fish_Crow,True,0.384038,21,Fish_Crow,0.398995,0.398995,1,False,Texte correct
+43955,28,Northern_Fulmar,50,Long_tailed_Jaeger,False,0.221273,28,Northern_Fulmar,True,0.172698,28,Northern_Fulmar,0.397854,0.397854,1,True,Texte correct
+40973,39,California_Gull,1,Sooty_Albatross,False,0.310478,39,California_Gull,True,0.331669,39,California_Gull,0.397133,0.397133,1,False,Texte correct
+869,0,Laysan_Albatross,50,Long_tailed_Jaeger,False,0.309793,0,Laysan_Albatross,True,0.518442,0,Laysan_Albatross,0.397112,0.397112,1,False,Texte correct
+140042,100,Summer_Tanager,26,Vermilion_Flycatcher,False,0.524012,100,Summer_Tanager,True,0.338147,100,Summer_Tanager,0.396452,0.396452,1,True,Texte correct
+22649,14,Eastern_Towhee,116,Bay_breasted_Warbler,False,0.075047,14,Eastern_Towhee,True,0.589636,14,Eastern_Towhee,0.395528,0.395528,1,False,Texte correct
+77774,62,Western_Meadowlark,93,Vesper_Sparrow,False,0.415768,62,Western_Meadowlark,True,0.183139,62,Western_Meadowlark,0.395301,0.395301,1,True,Texte correct
+37378,35,Evening_Grosbeak,149,Common_Yellowthroat,False,0.132603,35,Evening_Grosbeak,True,0.304470,35,Evening_Grosbeak,0.394732,0.394732,1,False,Texte correct
+159887,116,Bay_breasted_Warbler,127,Nashville_Warbler,False,0.248029,116,Bay_breasted_Warbler,True,0.538356,116,Bay_breasted_Warbler,0.391795,0.391795,1,True,Texte correct
+165349,123,Kentucky_Warbler,149,Common_Yellowthroat,False,0.233659,123,Kentucky_Warbler,True,0.757144,123,Kentucky_Warbler,0.389462,0.389462,1,False,Texte correct
+156954,113,Red_eyed_Vireo,143,Bewicks_Wren,False,0.212984,113,Red_eyed_Vireo,True,0.799897,113,Red_eyed_Vireo,0.388289,0.388289,1,False,Texte correct
+167101,127,Nashville_Warbler,55,Tropical_Kingbird,False,0.347580,127,Nashville_Warbler,True,0.309537,127,Nashville_Warbler,0.388266,0.388266,1,False,Texte correct
+155121,108,Brown_Thrasher,21,Fish_Crow,False,0.244961,108,Brown_Thrasher,True,0.390092,108,Brown_Thrasher,0.385582,0.385582,1,False,Texte correct
+128627,94,White_crowned_Sparrow,19,Shiny_Cowbird,False,0.291764,94,White_crowned_Sparrow,True,0.782017,94,White_crowned_Sparrow,0.384098,0.384098,1,False,Texte correct
+51375,44,Ring_billed_Gull,66,Clarks_Nutcracker,False,0.548109,44,Ring_billed_Gull,True,0.305673,44,Ring_billed_Gull,0.382635,0.382635,1,False,Texte correct
+795004,115,Yellow_throated_Vireo,120,Canada_Warbler,False,0.252696,115,Yellow_throated_Vireo,True,0.279801,115,Yellow_throated_Vireo,0.382592,0.382592,1,False,Texte correct
+166927,126,Myrtle_Warbler,124,Magnolia_Warbler,False,0.240144,126,Myrtle_Warbler,True,0.539600,126,Myrtle_Warbler,0.381795,0.381795,1,False,Texte correct
+189037,147,Rock_Wren,88,Lincolns_Sparrow,False,0.168717,147,Rock_Wren,True,0.203452,147,Rock_Wren,0.381303,0.381303,1,False,Texte correct
+65902,53,Green_Jay,128,Orange_crowned_Warbler,False,0.088856,53,Green_Jay,True,0.425527,53,Green_Jay,0.380049,0.380049,1,True,Texte correct
+797232,121,Cerulean_Warbler,57,Green_Kingfisher,False,0.218469,121,Cerulean_Warbler,True,0.290993,121,Cerulean_Warbler,0.378566,0.378566,1,False,Texte correct
+108348,81,Chipping_Sparrow,82,Clay_colored_Sparrow,False,0.552378,81,Chipping_Sparrow,True,0.652594,81,Chipping_Sparrow,0.375354,0.375354,1,False,Texte correct
+26348,22,Mangrove_Cuckoo,148,Winter_Wren,False,0.189019,22,Mangrove_Cuckoo,True,0.689252,22,Mangrove_Cuckoo,0.374315,0.374315,1,False,Texte correct
+104743,77,Geococcyx,109,Sage_Thrasher,False,0.116230,77,Geococcyx,True,0.408641,77,Geococcyx,0.371612,0.371612,1,True,Texte correct
+24392,19,Shiny_Cowbird,75,White_necked_Raven,False,0.124407,19,Shiny_Cowbird,True,0.560364,19,Shiny_Cowbird,0.371005,0.371005,1,False,Texte correct
+110718,82,Clay_colored_Sparrow,93,Vesper_Sparrow,False,0.258725,82,Clay_colored_Sparrow,True,0.134516,82,Clay_colored_Sparrow,0.369347,0.369347,1,False,Texte correct
+100760,73,Horned_Puffin,115,Yellow_throated_Vireo,False,0.102658,73,Horned_Puffin,True,0.360994,73,Horned_Puffin,0.366024,0.366024,1,False,Texte correct
+59935,48,Rufous_Hummingbird,47,Ruby_throated_Hummingbird,False,0.379093,48,Rufous_Hummingbird,True,0.283468,48,Rufous_Hummingbird,0.363396,0.363396,1,True,Texte correct
+142570,101,Artic_Tern,73,Horned_Puffin,False,0.120239,101,Artic_Tern,True,0.340855,101,Artic_Tern,0.363297,0.363297,1,False,Texte correct
+31943,30,American_Goldfinch,35,Evening_Grosbeak,False,0.483015,30,American_Goldfinch,True,0.307771,30,American_Goldfinch,0.362149,0.362149,1,False,Texte correct
+166917,126,Myrtle_Warbler,55,Tropical_Kingbird,False,0.373285,126,Myrtle_Warbler,True,0.186197,126,Myrtle_Warbler,0.361247,0.361247,1,False,Texte correct
+71164,57,Green_Kingfisher,104,Common_Tern,False,0.100461,57,Green_Kingfisher,True,0.299993,57,Green_Kingfisher,0.358093,0.358093,1,True,Texte correct
+175058,134,Tennessee_Warbler,130,Pine_Warbler,False,0.437504,134,Tennessee_Warbler,True,0.313607,134,Tennessee_Warbler,0.353860,0.353860,1,True,Texte correct
+38403,36,Pine_Grosbeak,26,Vermilion_Flycatcher,False,0.165110,36,Pine_Grosbeak,True,0.337849,36,Pine_Grosbeak,0.349515,0.349515,1,False,Texte correct
+110561,82,Clay_colored_Sparrow,60,Horned_Lark,False,0.174321,82,Clay_colored_Sparrow,True,0.113206,82,Clay_colored_Sparrow,0.347384,0.347384,1,False,Texte correct
+104828,78,Loggerhead_Shrike,80,Brewers_Sparrow,False,0.231477,78,Loggerhead_Shrike,True,0.610823,78,Loggerhead_Shrike,0.346867,0.346867,1,True,Texte correct
+172729,131,Prairie_Warbler,120,Canada_Warbler,False,0.362921,131,Prairie_Warbler,True,0.244405,131,Prairie_Warbler,0.346702,0.346702,1,False,Texte correct
+795868,123,Kentucky_Warbler,149,Common_Yellowthroat,False,0.328313,123,Kentucky_Warbler,True,0.659919,123,Kentucky_Warbler,0.344522,0.344522,1,False,Texte correct
+22032,13,Yellow_breasted_Chat,48,Rufous_Hummingbird,False,0.435278,13,Yellow_breasted_Chat,True,0.419472,13,Yellow_breasted_Chat,0.341169,0.341169,1,False,Texte correct
+797074,50,Long_tailed_Jaeger,75,White_necked_Raven,False,0.158926,50,Long_tailed_Jaeger,True,0.473796,50,Long_tailed_Jaeger,0.339076,0.339076,1,True,Texte correct
+85190,66,Clarks_Nutcracker,16,Red_faced_Cormorant,False,0.297320,66,Clarks_Nutcracker,True,0.298052,66,Clarks_Nutcracker,0.336061,0.336061,1,False,Texte correct
+25999,21,Fish_Crow,74,Common_Raven,False,0.284737,21,Fish_Crow,True,0.352413,21,Fish_Crow,0.336006,0.336006,1,False,Texte correct
+794993,115,Yellow_throated_Vireo,130,Pine_Warbler,False,0.653808,115,Yellow_throated_Vireo,True,0.407434,115,Yellow_throated_Vireo,0.332176,0.332176,1,True,Texte correct
+85905,67,White_breasted_Nuthatch,44,Ring_billed_Gull,False,0.132756,67,White_breasted_Nuthatch,True,0.443751,67,White_breasted_Nuthatch,0.330465,0.330465,1,True,Texte correct
+795633,49,Green_Violetear,16,Red_faced_Cormorant,False,0.336005,49,Green_Violetear,True,0.414473,49,Green_Violetear,0.327715,0.327715,1,True,Texte correct
+158522,114,Warbling_Vireo,69,Ovenbird,False,0.244469,114,Warbling_Vireo,True,0.350888,114,Warbling_Vireo,0.326306,0.326306,1,False,Texte correct
+161404,118,Black_throated_Blue_Warbler,146,House_Wren,False,0.130304,118,Black_throated_Blue_Warbler,True,0.593091,118,Black_throated_Blue_Warbler,0.325118,0.325118,1,False,Texte correct
+156260,111,Blue_headed_Vireo,80,Brewers_Sparrow,False,0.098455,111,Blue_headed_Vireo,True,0.323485,111,Blue_headed_Vireo,0.322905,0.322905,1,False,Texte correct
+139941,100,Summer_Tanager,26,Vermilion_Flycatcher,False,0.324924,100,Summer_Tanager,True,0.385935,100,Summer_Tanager,0.314958,0.314958,1,False,Texte correct
+102676,75,White_necked_Raven,6,Yellow_headed_Blackbird,False,0.211618,75,White_necked_Raven,True,0.355457,75,White_necked_Raven,0.314327,0.314327,1,False,Texte correct
+167274,127,Nashville_Warbler,130,Pine_Warbler,False,0.351487,127,Nashville_Warbler,True,0.398424,127,Nashville_Warbler,0.313628,0.313628,1,False,Texte correct
+117036,87,Le_Contes_Sparrow,89,Nelsons_Sparrow,False,0.522719,87,Le_Contes_Sparrow,True,0.172020,87,Le_Contes_Sparrow,0.312868,0.312868,1,False,Texte correct
+918,0,Laysan_Albatross,50,Long_tailed_Jaeger,False,0.401563,0,Laysan_Albatross,True,0.326303,0,Laysan_Albatross,0.312465,0.312465,1,False,Texte correct
+14690,8,Lazuli_Bunting,87,Le_Contes_Sparrow,False,0.094994,8,Lazuli_Bunting,True,0.373605,8,Lazuli_Bunting,0.308182,0.308182,1,False,Texte correct
+166764,126,Myrtle_Warbler,61,Mallard,False,0.089938,126,Myrtle_Warbler,True,0.216899,126,Myrtle_Warbler,0.302101,0.302101,1,True,Texte correct
+41033,39,California_Gull,44,Ring_billed_Gull,False,0.127300,39,California_Gull,True,0.565055,39,California_Gull,0.300905,0.300905,1,False,Texte correct
+176402,136,Yellow_Warbler,129,Palm_Warbler,False,0.292229,136,Yellow_Warbler,True,0.240415,136,Yellow_Warbler,0.300800,0.300800,1,False,Texte correct
+37831,35,Evening_Grosbeak,29,Gadwall,False,0.153344,35,Evening_Grosbeak,True,0.244467,35,Evening_Grosbeak,0.298539,0.298539,1,False,Texte correct
+796895,24,Olive_sided_Flycatcher,102,Black_Tern,False,0.133721,24,Olive_sided_Flycatcher,True,0.200002,24,Olive_sided_Flycatcher,0.292655,0.292655,1,True,Texte correct
+46455,42,Herring_Gull,105,Elegant_Tern,False,0.707335,42,Herring_Gull,True,0.235297,42,Herring_Gull,0.292344,0.292344,1,False,Texte correct
+170980,130,Pine_Warbler,122,Hooded_Warbler,False,0.426343,130,Pine_Warbler,True,0.235967,130,Pine_Warbler,0.292204,0.292204,1,False,Texte correct
+103042,76,American_Redstart,25,Scissor_tailed_Flycatcher,False,0.193113,76,American_Redstart,True,0.607335,76,American_Redstart,0.291075,0.291075,1,False,Texte correct
+173434,132,Prothonotary_Warbler,120,Canada_Warbler,False,0.292747,132,Prothonotary_Warbler,True,0.407206,132,Prothonotary_Warbler,0.290689,0.290689,1,False,Texte correct
+117271,88,Lincolns_Sparrow,108,Brown_Thrasher,False,0.260231,88,Lincolns_Sparrow,True,0.195680,88,Lincolns_Sparrow,0.287009,0.287009,1,False,Texte correct
+147680,103,Caspian_Tern,105,Elegant_Tern,False,0.458063,103,Caspian_Tern,True,0.303060,103,Caspian_Tern,0.285495,0.285495,1,True,Texte correct
+24331,19,Shiny_Cowbird,25,Scissor_tailed_Flycatcher,False,0.179017,19,Shiny_Cowbird,True,0.182424,19,Shiny_Cowbird,0.284800,0.284800,1,False,Texte correct
+151089,105,Elegant_Tern,25,Scissor_tailed_Flycatcher,False,0.096375,105,Elegant_Tern,True,0.371842,105,Elegant_Tern,0.284421,0.284421,1,False,Texte correct
+42502,26,Vermilion_Flycatcher,10,Cardinal,False,0.520892,26,Vermilion_Flycatcher,True,0.579503,26,Vermilion_Flycatcher,0.282887,0.282887,1,True,Texte correct
+167389,127,Nashville_Warbler,128,Orange_crowned_Warbler,False,0.130095,127,Nashville_Warbler,True,0.404213,127,Nashville_Warbler,0.281960,0.281960,1,False,Texte correct
+126027,94,White_crowned_Sparrow,95,White_throated_Sparrow,False,0.270509,94,White_crowned_Sparrow,True,0.304092,94,White_crowned_Sparrow,0.279053,0.279053,1,False,Texte correct
+158397,114,Warbling_Vireo,123,Kentucky_Warbler,False,0.072415,114,Warbling_Vireo,True,0.118424,114,Warbling_Vireo,0.276760,0.276760,1,False,Texte correct
+78402,62,Western_Meadowlark,77,Geococcyx,False,0.217928,62,Western_Meadowlark,True,0.286650,62,Western_Meadowlark,0.275684,0.275684,1,False,Texte correct
+794881,133,Swainsons_Warbler,23,Least_Flycatcher,False,0.270886,133,Swainsons_Warbler,True,0.330373,133,Swainsons_Warbler,0.273868,0.273868,1,True,Texte correct
+156921,113,Red_eyed_Vireo,23,Least_Flycatcher,False,0.099467,113,Red_eyed_Vireo,True,0.166883,113,Red_eyed_Vireo,0.271706,0.271706,1,True,Texte correct
+42111,25,Scissor_tailed_Flycatcher,79,Bairds_Sparrow,False,0.300773,25,Scissor_tailed_Flycatcher,True,0.276950,25,Scissor_tailed_Flycatcher,0.266647,0.266647,1,False,Texte correct
+797212,121,Cerulean_Warbler,23,Least_Flycatcher,False,0.118926,121,Cerulean_Warbler,True,0.311985,121,Cerulean_Warbler,0.264348,0.264348,1,False,Texte correct
+66649,54,Dark_eyed_Junco,12,Gray_Catbird,False,0.178674,54,Dark_eyed_Junco,True,0.313256,54,Dark_eyed_Junco,0.263098,0.263098,1,False,Texte correct
+125737,93,Vesper_Sparrow,56,Gray_Kingbird,False,0.176919,93,Vesper_Sparrow,True,0.162422,93,Vesper_Sparrow,0.261838,0.261838,1,False,Texte correct
+133203,98,Cliff_Swallow,138,Pileated_Woodpecker,False,0.604512,98,Cliff_Swallow,True,0.187560,98,Cliff_Swallow,0.260548,0.260548,1,False,Texte correct
+24851,20,Brown_Creeper,138,Pileated_Woodpecker,False,0.277066,20,Brown_Creeper,True,0.204505,20,Brown_Creeper,0.260390,0.260390,1,True,Texte correct
+43743,28,Northern_Fulmar,1,Sooty_Albatross,False,0.279100,28,Northern_Fulmar,True,0.146006,28,Northern_Fulmar,0.260147,0.260147,1,False,Texte correct
+70083,56,Gray_Kingbird,113,Red_eyed_Vireo,False,0.243200,56,Gray_Kingbird,True,0.213898,56,Gray_Kingbird,0.255876,0.255876,1,False,Texte correct
+117964,89,Nelsons_Sparrow,80,Brewers_Sparrow,False,0.130949,89,Nelsons_Sparrow,True,0.188112,89,Nelsons_Sparrow,0.255429,0.255429,1,False,Texte correct
+166546,125,Mourning_Warbler,24,Olive_sided_Flycatcher,False,0.179761,125,Mourning_Warbler,True,0.219862,125,Mourning_Warbler,0.253633,0.253633,1,False,Texte correct
+127503,94,White_crowned_Sparrow,111,Blue_headed_Vireo,False,0.148735,94,White_crowned_Sparrow,True,0.385315,94,White_crowned_Sparrow,0.253227,0.253227,1,True,Texte correct
+26094,21,Fish_Crow,18,Bronzed_Cowbird,False,0.139885,21,Fish_Crow,True,0.159170,21,Fish_Crow,0.252606,0.252606,1,False,Texte correct
+44744,40,Glaucous_winged_Gull,44,Ring_billed_Gull,False,0.309773,40,Glaucous_winged_Gull,True,0.245433,40,Glaucous_winged_Gull,0.252305,0.252305,1,False,Texte correct
+146010,103,Caspian_Tern,104,Common_Tern,False,0.220502,103,Caspian_Tern,True,0.308709,103,Caspian_Tern,0.250210,0.250210,1,False,Texte correct
+111400,83,House_Sparrow,93,Vesper_Sparrow,False,0.239485,83,House_Sparrow,True,0.187212,83,House_Sparrow,0.248467,0.248467,1,False,Texte correct
+785253,2,Crested_Auklet,17,Pelagic_Cormorant,False,0.421160,2,Crested_Auklet,True,0.169375,2,Crested_Auklet,0.248186,0.248186,1,False,Texte correct
+100872,73,Horned_Puffin,47,Ruby_throated_Hummingbird,False,0.453146,73,Horned_Puffin,True,0.365835,73,Horned_Puffin,0.247238,0.247238,1,False,Texte correct
+56851,46,Annas_Hummingbird,47,Ruby_throated_Hummingbird,False,0.603914,46,Annas_Hummingbird,True,0.161621,46,Annas_Hummingbird,0.244737,0.244737,1,True,Texte correct
+168166,128,Orange_crowned_Warbler,123,Kentucky_Warbler,False,0.297884,128,Orange_crowned_Warbler,True,0.318153,128,Orange_crowned_Warbler,0.240522,0.240522,1,False,Texte correct
+795250,137,Louisiana_Waterthrush,66,Clarks_Nutcracker,False,0.155204,137,Louisiana_Waterthrush,True,0.479144,137,Louisiana_Waterthrush,0.236202,0.236202,1,False,Texte correct
+85358,66,Clarks_Nutcracker,19,Shiny_Cowbird,False,0.324973,66,Clarks_Nutcracker,True,0.551054,66,Clarks_Nutcracker,0.229086,0.229086,1,False,Texte correct
+158344,114,Warbling_Vireo,56,Gray_Kingbird,False,0.282054,114,Warbling_Vireo,True,0.073842,114,Warbling_Vireo,0.228345,0.228345,1,False,Texte correct
+120891,92,Song_Sparrow,77,Geococcyx,False,0.226863,92,Song_Sparrow,True,0.202965,92,Song_Sparrow,0.227541,0.227541,1,False,Texte correct
+668,0,Laysan_Albatross,28,Northern_Fulmar,False,0.097697,0,Laysan_Albatross,True,0.166694,0,Laysan_Albatross,0.223610,0.223610,1,False,Texte correct
+165016,122,Hooded_Warbler,35,Evening_Grosbeak,False,0.297489,122,Hooded_Warbler,True,0.460579,122,Hooded_Warbler,0.223161,0.223161,1,False,Texte correct
+107435,80,Brewers_Sparrow,79,Bairds_Sparrow,False,0.312680,80,Brewers_Sparrow,True,0.142469,80,Brewers_Sparrow,0.221891,0.221891,1,False,Texte correct
+45679,41,Heermanns_Gull,40,Glaucous_winged_Gull,False,0.248368,41,Heermanns_Gull,True,0.356663,41,Heermanns_Gull,0.220196,0.220196,1,False,Texte correct
+795566,135,Worm_eating_Warbler,11,Spotted_Catbird,False,0.235894,135,Worm_eating_Warbler,True,0.585859,135,Worm_eating_Warbler,0.213525,0.213525,1,True,Texte correct
+155952,111,Blue_headed_Vireo,130,Pine_Warbler,False,0.221941,111,Blue_headed_Vireo,True,0.145494,111,Blue_headed_Vireo,0.209676,0.209676,1,True,Texte correct
+166467,125,Mourning_Warbler,107,Green_tailed_Towhee,False,0.193601,125,Mourning_Warbler,True,0.385066,125,Mourning_Warbler,0.202893,0.202893,1,False,Texte correct
+180961,139,Red_bellied_Woodpecker,21,Fish_Crow,False,0.122504,139,Red_bellied_Woodpecker,True,0.260855,139,Red_bellied_Woodpecker,0.201211,0.201211,1,False,Texte correct
+130707,97,Barn_Swallow,10,Cardinal,False,0.184952,97,Barn_Swallow,True,0.221032,97,Barn_Swallow,0.200061,0.200061,1,False,Texte correct
+796715,80,Brewers_Sparrow,82,Clay_colored_Sparrow,False,0.168688,80,Brewers_Sparrow,True,0.198138,80,Brewers_Sparrow,0.196807,0.196807,1,False,Texte correct
+73145,59,Ringed_Kingfisher,148,Winter_Wren,False,0.120363,59,Ringed_Kingfisher,True,0.200319,59,Ringed_Kingfisher,0.193351,0.193351,1,True,Texte correct
+33176,31,European_Goldfinch,25,Scissor_tailed_Flycatcher,False,0.139871,31,European_Goldfinch,True,0.374414,31,European_Goldfinch,0.189815,0.189815,1,False,Texte correct
+159655,115,Yellow_throated_Vireo,134,Tennessee_Warbler,False,0.210784,115,Yellow_throated_Vireo,True,0.348205,115,Yellow_throated_Vireo,0.189358,0.189358,1,False,Texte correct
+49408,43,Ivory_Gull,50,Long_tailed_Jaeger,False,0.204226,43,Ivory_Gull,True,0.170595,43,Ivory_Gull,0.184084,0.184084,1,False,Texte correct
+156686,113,Red_eyed_Vireo,133,Swainsons_Warbler,False,0.228163,113,Red_eyed_Vireo,True,0.226500,113,Red_eyed_Vireo,0.183784,0.183784,1,False,Texte correct
+22330,14,Eastern_Towhee,25,Scissor_tailed_Flycatcher,False,0.871145,14,Eastern_Towhee,True,0.138181,14,Eastern_Towhee,0.181746,0.181746,1,False,Texte correct
+797077,50,Long_tailed_Jaeger,59,Ringed_Kingfisher,False,0.263532,50,Long_tailed_Jaeger,True,0.198731,50,Long_tailed_Jaeger,0.179356,0.179356,1,False,Texte correct
+784,0,Laysan_Albatross,50,Long_tailed_Jaeger,False,0.191522,0,Laysan_Albatross,True,0.202161,0,Laysan_Albatross,0.177170,0.177170,1,False,Texte correct
+797152,116,Bay_breasted_Warbler,76,American_Redstart,False,0.366733,116,Bay_breasted_Warbler,True,0.096265,116,Bay_breasted_Warbler,0.176520,0.176520,1,False,Texte correct
+500,0,Laysan_Albatross,48,Rufous_Hummingbird,False,0.298777,0,Laysan_Albatross,True,0.196208,0,Laysan_Albatross,0.172229,0.172229,1,False,Texte correct
+91979,68,Orchard_Oriole,89,Nelsons_Sparrow,False,0.137114,68,Orchard_Oriole,True,0.074322,68,Orchard_Oriole,0.172221,0.172221,1,True,Texte correct
+38552,36,Pine_Grosbeak,54,Dark_eyed_Junco,False,0.426154,36,Pine_Grosbeak,True,0.100051,36,Pine_Grosbeak,0.171804,0.171804,1,True,Texte correct
+157102,113,Red_eyed_Vireo,51,Blue_Jay,False,0.173150,113,Red_eyed_Vireo,True,0.171205,113,Red_eyed_Vireo,0.164043,0.164043,1,False,Texte correct
+795180,87,Le_Contes_Sparrow,148,Winter_Wren,False,0.161099,87,Le_Contes_Sparrow,True,0.245692,87,Le_Contes_Sparrow,0.161834,0.161834,1,False,Texte correct
+166679,126,Myrtle_Warbler,93,Vesper_Sparrow,False,0.282699,126,Myrtle_Warbler,True,0.143030,126,Myrtle_Warbler,0.156642,0.156642,1,True,Texte correct
+69583,55,Tropical_Kingbird,56,Gray_Kingbird,False,0.309907,55,Tropical_Kingbird,True,0.079941,55,Tropical_Kingbird,0.149278,0.149278,1,False,Texte correct
+170429,129,Palm_Warbler,69,Ovenbird,False,0.205522,129,Palm_Warbler,True,0.128382,129,Palm_Warbler,0.144804,0.144804,1,True,Texte correct
+37067,34,Blue_Grosbeak,6,Yellow_headed_Blackbird,False,0.288750,34,Blue_Grosbeak,True,0.391803,34,Blue_Grosbeak,0.141464,0.141464,1,False,Texte correct
+79458,64,Red_breasted_Merganser,73,Horned_Puffin,False,0.245049,64,Red_breasted_Merganser,True,0.153841,64,Red_breasted_Merganser,0.140364,0.140364,1,True,Texte correct
+797491,110,Black_capped_Vireo,24,Olive_sided_Flycatcher,False,0.479588,110,Black_capped_Vireo,True,0.086401,110,Black_capped_Vireo,0.138097,0.138097,1,False,Texte correct
+167588,128,Orange_crowned_Warbler,55,Tropical_Kingbird,False,0.427491,128,Orange_crowned_Warbler,True,0.412047,128,Orange_crowned_Warbler,0.135362,0.135362,1,False,Texte correct
+111393,83,House_Sparrow,5,Rusty_Blackbird,False,0.221773,83,House_Sparrow,True,0.096787,83,House_Sparrow,0.118209,0.118209,1,True,Texte correct
+100246,71,American_Pipit,107,Green_tailed_Towhee,False,0.586543,71,American_Pipit,True,0.082196,71,American_Pipit,0.111346,0.111346,1,False,Texte correct
+186562,145,Carolina_Wren,137,Louisiana_Waterthrush,False,0.425832,145,Carolina_Wren,True,0.330411,145,Carolina_Wren,0.108962,0.108962,1,False,Texte correct
+159735,116,Bay_breasted_Warbler,115,Yellow_throated_Vireo,False,0.141457,116,Bay_breasted_Warbler,True,0.298513,116,Bay_breasted_Warbler,0.088151,0.088151,1,True,Texte correct

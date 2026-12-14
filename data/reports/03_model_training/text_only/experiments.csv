@@ -1,0 +1,5 @@
+rank,experiment,display_name,val_f1_macro,val_accuracy,val_f1_weighted,val_top3_accuracy,val_top5_accuracy,n_parameters,training_seconds,best_epoch,best_C,selected
+1,E2,TF-IDF image + MLP,0.694120,0.695783,0.693142,0.866717,0.916416,3897494,260.131526,14.000000,,True
+2,E1,TF-IDF image + LinearSVC,0.668336,0.673946,0.667539,0.834337,0.887048,2261100,16.382926,,1.000000,False
+3,E4,GloVe + TextCNN + attention sur 10 descriptions,0.664281,0.668675,0.663208,0.840361,0.904367,168867,293.051994,24.000000,,False
+4,E3,GloVe moyen image + MLP,0.294478,0.329066,0.294250,0.533886,0.631777,51606,16.522293,29.000000,,False

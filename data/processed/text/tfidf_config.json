@@ -1,0 +1,207 @@
+{
+  "fit_split": "train uniquement",
+  "params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "max_features": 30000,
+    "sublinear_tf": true
+  },
+  "n_train_texts": 61970,
+  "vocabulary_size": 15073,
+  "matrix_shape": [
+    117870,
+    15073
+  ],
+  "n_nonzero": 1593341,
+  "density_pct": 0.0897,
+  "n_empty_rows": 2,
+  "top_terms": [
+    {
+      "term": "black",
+      "mean_tfidf": 0.057924
+    },
+    {
+      "term": "white",
+      "mean_tfidf": 0.053269
+    },
+    {
+      "term": "brown",
+      "mean_tfidf": 0.0428
+    },
+    {
+      "term": "wings",
+      "mean_tfidf": 0.040537
+    },
+    {
+      "term": "belly",
+      "mean_tfidf": 0.040219
+    },
+    {
+      "term": "beak",
+      "mean_tfidf": 0.038557
+    },
+    {
+      "term": "yellow",
+      "mean_tfidf": 0.035021
+    },
+    {
+      "term": "small",
+      "mean_tfidf": 0.032789
+    },
+    {
+      "term": "bird wings",
+      "mean_tfidf": 0.030442
+    },
+    {
+      "term": "long",
+      "mean_tfidf": 0.027984
+    },
+    {
+      "term": "grey",
+      "mean_tfidf": 0.02696
+    },
+    {
+      "term": "crown",
+      "mean_tfidf": 0.025359
+    },
+    {
+      "term": "white belly",
+      "mean_tfidf": 0.025081
+    },
+    {
+      "term": "breast",
+      "mean_tfidf": 0.024528
+    },
+    {
+      "term": "bird white",
+      "mean_tfidf": 0.02379
+    },
+    {
+      "term": "bird black",
+      "mean_tfidf": 0.023427
+    },
+    {
+      "term": "short",
+      "mean_tfidf": 0.022185
+    },
+    {
+      "term": "head",
+      "mean_tfidf": 0.021703
+    },
+    {
+      "term": "orange",
+      "mean_tfidf": 0.01882
+    },
+    {
+      "term": "wings black",
+      "mean_tfidf": 0.018406
+    },
+    {
+      "term": "red",
+      "mean_tfidf": 0.018374
+    },
+    {
+      "term": "gray",
+      "mean_tfidf": 0.018116
+    },
+    {
+      "term": "black white",
+      "mean_tfidf": 0.018104
+    },
+    {
+      "term": "small bird",
+      "mean_tfidf": 0.017209
+    },
+    {
+      "term": "body",
+      "mean_tfidf": 0.01701
+    },
+    {
+      "term": "bird brown",
+      "mean_tfidf": 0.016906
+    },
+    {
+      "term": "pointy",
+      "mean_tfidf": 0.015642
+    },
+    {
+      "term": "brown white",
+      "mean_tfidf": 0.014898
+    },
+    {
+      "term": "bird yellow",
+      "mean_tfidf": 0.014406
+    },
+    {
+      "term": "feathers",
+      "mean_tfidf": 0.014227
+    }
+  ],
+  "image_level": {
+    "method": "moyenne des 10 vecteurs TF-IDF de l'image, puis normalisation L2",
+    "matrix_shape": [
+      11787,
+      15073
+    ],
+    "n_nonzero": 1044033,
+    "density_pct": 0.5876,
+    "n_empty_rows": 0
+  },
+  "splits": {
+    "train": {
+      "n_captions": 61970,
+      "n_images": 6197,
+      "caption_matrix_shape": [
+        61970,
+        15073
+      ],
+      "image_matrix_shape": [
+        6197,
+        15073
+      ]
+    },
+    "val": {
+      "n_captions": 13280,
+      "n_images": 1328,
+      "caption_matrix_shape": [
+        13280,
+        15073
+      ],
+      "image_matrix_shape": [
+        1328,
+        15073
+      ]
+    },
+    "test": {
+      "n_captions": 13290,
+      "n_images": 1329,
+      "caption_matrix_shape": [
+        13290,
+        15073
+      ],
+      "image_matrix_shape": [
+        1329,
+        15073
+      ]
+    },
+    "zero_shot": {
+      "n_captions": 29330,
+      "n_images": 2933,
+      "caption_matrix_shape": [
+        29330,
+        15073
+      ],
+      "image_matrix_shape": [
+        2933,
+        15073
+      ]
+    }
+  },
+  "n_empty_tfidf_texts": 2,
+  "vocabulary_source": "descriptions du split train uniquement",
+  "vectorizer_file": "caption_tfidf_vectorizer.joblib"
+}

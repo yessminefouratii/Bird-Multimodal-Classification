@@ -1,0 +1,275 @@
+{
+  "phase": 3,
+  "model": "image_only",
+  "timestamp": "2026-12-05 22:21:31",
+  "duration_seconds": 1.21,
+  "status": "ok",
+  "n_checks": 19,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "chemins_essentiels",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train_val_tensor": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_train_val_128x128.pth",
+        "images_csv": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\dataset_images.csv",
+        "class_mapping": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\class_mapping.csv",
+        "transforms": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\src\\transforms.py"
+      }
+    },
+    {
+      "name": "table_images",
+      "status": "ok",
+      "critical": true,
+      "detail": "       image_id  image_index_full  ...      split  image_row\n0            18                 0  ...  zero_shot          0\n1            34                 1  ...  zero_shot          1\n2            55                 2  ...  zero_shot          2\n3            59                 3  ...  zero_shot          3\n4            89                 4  ...  zero_shot          4\n...         ...               ...  ...        ...        ...\n11782    797539             11783  ...  zero_shot      11782\n11783    797541             11784  ...  zero_shot      11783\n11784    797543             11785  ...  zero_shot      11784\n11785    797544             11786  ...  zero_shot      11785\n11786    797545             11787  ...  zero_shot      11786\n\n[11787 rows x 15 columns]"
+    },
+    {
+      "name": "colonnes_et_lignes",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "rows": 11787,
+        "columns": [
+          "image_id",
+          "image_index_full",
+          "tensor_file",
+          "tensor_index",
+          "image_ref",
+          "species_id",
+          "species_name",
+          "label",
+          "pool",
+          "n_captions",
+          "n_unique_captions",
+          "duplicate_group",
+          "duplicate_role",
+          "split",
+          "image_row"
+        ]
+      }
+    },
+    {
+      "name": "splits_effectifs",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train": 6197,
+        "val": 1328,
+        "test": 1329,
+        "zero_shot": 2933
+      }
+    },
+    {
+      "name": "labels_supervises",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train": {
+          "min": 0,
+          "max": 149,
+          "n_classes": 150
+        },
+        "val": {
+          "min": 0,
+          "max": 149,
+          "n_classes": 150
+        },
+        "test": {
+          "min": 0,
+          "max": 149,
+          "n_classes": 150
+        }
+      }
+    },
+    {
+      "name": "zero_shot_isole",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "rows": 2933,
+        "labels": [
+          -1
+        ],
+        "tensor_files": [
+          "imgs_test_128x128.pth"
+        ]
+      }
+    },
+    {
+      "name": "splits_disjoints",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train__val": 0,
+        "train__test": 0,
+        "val__test": 0
+      }
+    },
+    {
+      "name": "tenseurs_par_split",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "supervised": [
+          "imgs_train_val_128x128.pth"
+        ]
+      }
+    },
+    {
+      "name": "chargement_donnees",
+      "status": "ok",
+      "critical": true,
+      "detail": "SupervisedData(train=      image_id  image_index_full  ...  split  image_row\n0          482                12  ...  train         12\n1          488                13  ...  train         13\n2          504                16  ...  train         16\n3          506                17  ...  train         17\n4          524                18  ...  train         18\n...        ...               ...  ...    ...        ...\n6192    797480             11743  ...  train      11742\n6193    797483             11745  ...  train      11744\n6194    797487             11747  ...  train      11746\n6195    797488             11748  ...  train      11747\n6196    797489             11749  ...  train      11748\n\n[6197 rows x 15 columns], val=      image_id  image_index_full  ... split  image_row\n0          492                14  ...   val         14\n1          543                19  ...   val         19\n2          570                24  ...   val         24\n3          571                25  ...   val         25\n4          702                42  ...   val         42\n...        ...               ...  ...   ...        ...\n1323    797481             11744  ...   val      11743\n1324    797486             11746  ...   val      11745\n1325    797492             11751  ...   val      11750\n1326    797493             11752  ...   val      11751\n1327    797495             11754  ...   val      11753\n\n[1328 rows x 15 columns], test=      image_id  image_index_full  ... split  image_row\n0          472                11  ...  test         11\n1          500                15  ...  test         15\n2          565                23  ...  test         23\n3          668                36  ...  test         36\n4          671                37  ...  test         37\n...        ...               ...  ...   ...        ...\n1324    797454             11721  ...  test      11720\n1325    797468             11733  ...  test      11732\n1326    797471             11736  ...  test      11735\n1327    797491             11750  ...  test      11749\n1328    797494             11753  ...  test      11752\n\n[1329 rows x 15 columns], class_names=['Laysan_Albatross', 'Sooty_Albatross', 'Crested_Auklet', 'Parakeet_Auklet', 'Red_winged_Blackbird', 'Rusty_Blackbird', 'Yellow_headed_Blackbird', 'Bobolink', 'Lazuli_Bunting', 'Painted_Bunting', 'Cardinal', 'Spotted_Catbird', 'Gray_Catbird', 'Yellow_breasted_Chat', 'Eastern_Towhee', 'Chuck_wills_Widow', 'Red_faced_Cormorant', 'Pelagic_Cormorant', 'Bronzed_Cowbird', 'Shiny_Cowbird', 'Brown_Creeper', 'Fish_Crow', 'Mangrove_Cuckoo', 'Least_Flycatcher', 'Olive_sided_Flycatcher', 'Scissor_tailed_Flycatcher', 'Vermilion_Flycatcher', 'Frigatebird', 'Northern_Fulmar', 'Gadwall', 'American_Goldfinch', 'European_Goldfinch', 'Eared_Grebe', 'Pied_billed_Grebe', 'Blue_Grosbeak', 'Evening_Grosbeak', 'Pine_Grosbeak', 'Rose_breasted_Grosbeak', 'Pigeon_Guillemot', 'California_Gull', 'Glaucous_winged_Gull', 'Heermanns_Gull', 'Herring_Gull', 'Ivory_Gull', 'Ring_billed_Gull', 'Slaty_backed_Gull', 'Annas_Hummingbird', 'Ruby_throated_Hummingbird', 'Rufous_Hummingbird', 'Green_Violetear', 'Long_tailed_Jaeger', 'Blue_Jay', 'Florida_Jay', 'Green_Jay', 'Dark_eyed_Junco', 'Tropical_Kingbird', 'Gray_Kingbird', 'Green_Kingfisher', 'Pied_Kingfisher', 'Ringed_Kingfisher', 'Horned_Lark', 'Mallard', 'Western_Meadowlark', 'Hooded_Merganser', 'Red_breasted_Merganser', 'Nighthawk', 'Clarks_Nutcracker', 'White_breasted_Nuthatch', 'Orchard_Oriole', 'Ovenbird', 'Brown_Pelican', 'American_Pipit', 'Whip_poor_Will', 'Horned_Puffin', 'Common_Raven', 'White_necked_Raven', 'American_Redstart', 'Geococcyx', 'Loggerhead_Shrike', 'Bairds_Sparrow', 'Brewers_Sparrow', 'Chipping_Sparrow', 'Clay_colored_Sparrow', 'House_Sparrow', 'Fox_Sparrow', 'Harriss_Sparrow', 'Henslows_Sparrow', 'Le_Contes_Sparrow', 'Lincolns_Sparrow', 'Nelsons_Sparrow', 'Savannah_Sparrow', 'Seaside_Sparrow', 'Song_Sparrow', 'Vesper_Sparrow', 'White_crowned_Sparrow', 'White_throated_Sparrow', 'Cape_Glossy_Starling', 'Barn_Swallow', 'Cliff_Swallow', 'Scarlet_Tanager', 'Summer_Tanager', 'Artic_Tern', 'Black_Tern', 'Caspian_Tern', 'Common_Tern', 'Elegant_Tern', 'Forsters_Tern', 'Green_tailed_Towhee', 'Brown_Thrasher', 'Sage_Thrasher', 'Black_capped_Vireo', 'Blue_headed_Vireo', 'Philadelphia_Vireo', 'Red_eyed_Vireo', 'Warbling_Vireo', 'Yellow_throated_Vireo', 'Bay_breasted_Warbler', 'Black_and_white_Warbler', 'Black_throated_Blue_Warbler', 'Blue_winged_Warbler', 'Canada_Warbler', 'Cerulean_Warbler', 'Hooded_Warbler', 'Kentucky_Warbler', 'Magnolia_Warbler', 'Mourning_Warbler', 'Myrtle_Warbler', 'Nashville_Warbler', 'Orange_crowned_Warbler', 'Palm_Warbler', 'Pine_Warbler', 'Prairie_Warbler', 'Prothonotary_Warbler', 'Swainsons_Warbler', 'Tennessee_Warbler', 'Worm_eating_Warbler', 'Yellow_Warbler', 'Louisiana_Waterthrush', 'Pileated_Woodpecker', 'Red_bellied_Woodpecker', 'Red_cockaded_Woodpecker', 'Red_headed_Woodpecker', 'Downy_Woodpecker', 'Bewicks_Wren', 'Cactus_Wren', 'Carolina_Wren', 'House_Wren', 'Rock_Wren', 'Winter_Wren', 'Common_Yellowthroat'], images=tensor([[[[157, 158, 161,  ..., 162, 161, 161],\n          [160, 160, 160,  ..., 157, 159, 163],\n          [164, 160, 162,  ..., 162, 160, 160],\n          ...,\n          [160, 151, 145,  ..., 166, 155, 159],\n          [154, 152, 155,  ..., 159, 153, 161],\n          [144, 150, 154,  ..., 156, 164, 168]],\n\n         [[200, 201, 197,  ..., 198, 198, 198],\n          [192, 193, 193,  ..., 194, 193, 193],\n          [194, 197, 198,  ..., 198, 198, 199],\n          ...,\n          [185, 181, 172,  ..., 188, 187, 189],\n          [191, 191, 190,  ..., 188, 190, 190],\n          [181, 179, 187,  ..., 186, 188, 195]],\n\n         [[225, 223, 227,  ..., 226, 227, 226],\n          [223, 224, 222,  ..., 222, 216, 214],\n          [228, 223, 229,  ..., 230, 224, 222],\n          ...,\n          [199, 199, 176,  ..., 210, 206, 209],\n          [204, 211, 208,  ..., 212, 210, 212],\n          [193, 200, 201,  ..., 204, 209, 212]]],\n\n\n        [[[ 94,  93,  92,  ...,  85,  84,  86],\n          [ 93,  93,  94,  ...,  71,  71,  72],\n          [100, 101, 101,  ...,  52,  53,  55],\n          ...,\n          [ 96, 101, 105,  ...,  80,  81,  85],\n          [103, 108, 110,  ...,  68,  72,  76],\n          [109, 109, 110,  ...,  67,  70,  75]],\n\n         [[ 95,  94,  93,  ...,  86,  86,  86],\n          [ 94,  94,  96,  ...,  71,  73,  73],\n          [102, 103, 103,  ...,  54,  55,  56],\n          ...,\n          [ 96, 102, 104,  ...,  83,  85,  86],\n          [103, 107, 110,  ...,  71,  75,  79],\n          [109, 110, 111,  ...,  69,  72,  77]],\n\n         [[ 98,  95,  96,  ...,  88,  86,  86],\n          [ 94,  97,  95,  ...,  73,  73,  72],\n          [102, 104, 105,  ...,  52,  54,  55],\n          ...,\n          [ 96, 100, 104,  ...,  80,  82,  84],\n          [102, 108, 110,  ...,  70,  74,  77],\n          [109, 109, 110,  ...,  68,  72,  77]]],\n\n\n        [[[110, 107,  96,  ...,  41,  70,  71],\n          [ 68,  58,  47,  ...,   5,  15,  16],\n          [ 64,  53,  49,  ...,  30,  26,  19],\n          ...,\n          [ 58,  59,  82,  ...,   2,   3,   1],\n          [ 17,  12,   8,  ...,   2,   0,   0],\n          [ 74,  56,  51,  ...,  31,  18,  13]],\n\n         [[144, 140, 132,  ...,  89, 111, 113],\n          [114, 106,  97,  ...,  58,  63,  64],\n          [113, 101,  95,  ...,  79,  74,  67],\n          ...,\n          [104,  99, 119,  ...,  37,  30,  29],\n          [ 50,  42,  43,  ...,  46,  42,  41],\n          [110,  98,  93,  ...,  74,  68,  63]],\n\n         [[183, 183, 178,  ..., 138, 161, 164],\n          [163, 157, 151,  ..., 103, 110, 106],\n          [163, 152, 146,  ..., 127, 119, 112],\n          ...,\n          [149, 145, 158,  ...,  71,  61,  56],\n          [ 99,  85,  85,  ...,  89,  84,  81],\n          [157, 152, 144,  ..., 127, 120, 116]]],\n\n\n        ...,\n\n\n        [[[120, 142, 157,  ..., 246, 241, 244],\n          [125, 143, 166,  ..., 249, 245, 247],\n          [128, 154, 178,  ..., 243, 243, 249],\n          ...,\n          [  3,   0,   0,  ...,   4,   0,   0],\n          [  1,   5,   3,  ...,   1,   5,   4],\n          [  1,   1,   1,  ...,   1,   1,   1]],\n\n         [[109, 125, 133,  ..., 232, 227, 224],\n          [114, 126, 142,  ..., 235, 229, 225],\n          [119, 138, 156,  ..., 227, 224, 225],\n          ...,\n          [  3,   0,   0,  ...,   4,   0,   0],\n          [  1,   5,   3,  ...,   1,   5,   4],\n          [  1,   1,   1,  ...,   1,   1,   1]],\n\n         [[101, 108, 107,  ..., 196, 191, 186],\n          [102, 106, 112,  ..., 201, 195, 187],\n          [103, 113, 120,  ..., 194, 192, 188],\n          ...,\n          [  3,   0,   0,  ...,   4,   0,   0],\n          [  1,   5,   3,  ...,   1,   5,   4],\n          [  1,   1,   1,  ...,   1,   1,   1]]],\n\n\n        [[[  1,   1,   1,  ...,   1,   1,   2],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          ...,\n          [  1,   0,   0,  ...,   0,   0,   2],\n          [  2,   0,   0,  ...,   0,   0,   2],\n          [  3,   2,   2,  ...,   3,   2,   4]],\n\n         [[  1,   1,   1,  ...,   1,   1,   2],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          ...,\n          [  1,   0,   0,  ...,   0,   0,   2],\n          [  2,   0,   0,  ...,   0,   0,   2],\n          [  3,   2,   2,  ...,   3,   2,   4]],\n\n         [[  1,   1,   1,  ...,   1,   1,   2],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          [  1,   0,   0,  ...,   0,   0,   1],\n          ...,\n          [  1,   0,   0,  ...,   0,   0,   2],\n          [  2,   0,   0,  ...,   0,   0,   2],\n          [  2,   2,   2,  ...,   3,   2,   4]]],\n\n\n        [[[ 82,  84,  84,  ...,  53,  52,  53],\n          [ 84,  83,  83,  ...,  51,  52,  51],\n          [ 83,  83,  83,  ...,  51,  51,  52],\n          ...,\n          [ 86, 102, 121,  ...,  75,  65,  55],\n          [111, 131, 130,  ...,  75,  74,  73],\n          [137, 129, 124,  ...,  75,  74,  76]],\n\n         [[ 79,  80,  81,  ...,  52,  51,  52],\n          [ 80,  80,  80,  ...,  50,  51,  50],\n          [ 81,  79,  79,  ...,  50,  50,  50],\n          ...,\n          [ 70,  81,  98,  ...,  57,  54,  55],\n          [ 88, 105, 105,  ...,  56,  56,  58],\n          [110, 104, 100,  ...,  55,  56,  58]],\n\n         [[ 73,  74,  76,  ...,  48,  47,  48],\n          [ 73,  75,  74,  ...,  46,  47,  49],\n          [ 75,  74,  74,  ...,  47,  47,  46],\n          ...,\n          [ 59,  72,  89,  ...,  42,  33,  21],\n          [ 78,  94,  97,  ...,  42,  42,  40],\n          [ 99,  91,  89,  ...,  41,  42,  44]]]], dtype=torch.uint8))"
+    },
+    {
+      "name": "mapping_classes",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "supervised_classes": 150,
+        "species_id_mismatches": 0,
+        "species_name_mismatches": 0,
+        "first_class": "Laysan_Albatross",
+        "last_class": "Common_Yellowthroat"
+      }
+    },
+    {
+      "name": "tenseur_image",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "shape": [
+          8855,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "tensor_file": "imgs_train_val_128x128.pth",
+        "zero_shot_tensor_never_loaded": true
+      }
+    },
+    {
+      "name": "bornes_index",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train": {
+          "min": 1,
+          "max": 8849
+        },
+        "val": {
+          "min": 3,
+          "max": 8854
+        },
+        "test": {
+          "min": 0,
+          "max": 8853
+        }
+      }
+    },
+    {
+      "name": "transformations",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "train_shape": [
+          3,
+          128,
+          128
+        ],
+        "train_dtype": "torch.float32",
+        "train_mean": 1.1262,
+        "train_std": 0.931,
+        "eval_shape": [
+          3,
+          128,
+          128
+        ],
+        "eval_dtype": "torch.float32",
+        "normalization": "ImageNet mean/std"
+      }
+    },
+    {
+      "name": "architecture_150_sorties",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "output_dimension": 150,
+        "total_parameters": 1299382,
+        "classifier": "Sequential(   (0): Dropout(p=0.2, inplace=False)   (1): Linear(in_features=576, out_features=512, bias=True)   (2): Hardswish()   (3): Dropout(p=0.3, inplace=False)   (4): Linear(in_features=512, out_features=150, bias=True) )"
+      }
+    },
+    {
+      "name": "gel_warmup",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "trainable_parameters": 372374,
+        "backbone_frozen": true
+      }
+    },
+    {
+      "name": "degel_finetuning",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "trainable_parameters": 960566,
+        "unfrozen_blocks": [
+          10,
+          11
+        ],
+        "features_12_frozen": true
+      }
+    },
+    {
+      "name": "resume_modele",
+      "status": "ok",
+      "critical": false,
+      "detail": "Modèle Image-only — MobileNetV3-Small (ImageNet) + tête personnalisée\n========================================================================\n\nEntrée : image RGB 128 × 128 (NCHW, normalisation ImageNet)\nBackbone : MobileNetV3-Small, poids ImageNet IMAGENET1K_V1\nPooling : Global Average Pooling → 576 dimensions\nTête : Dropout(0.2) → Linear(576→512) → Hardswish → Dropout(0.3) → Linear(512→150)\n\nParamètres :\n  total           : 1,299,382\n  entraînables    : 960,566\n  gelés           : 338,816\n\nParamètres par bloc du backbone :\n  features[00] :       464\n  features[01] :       744\n  features[02] :     3,864\n  features[03] :     5,416\n  features[04] :    13,736\n  features[05] :    57,264\n  features[06] :    57,264\n  features[07] :    21,968\n  features[08] :    29,800\n  features[09] :    91,848\n  features[10] :   294,096 [dégelé fine-tuning]\n  features[11] :   294,096 [dégelé fine-tuning]\n  features[12] :    56,448\n  classifier    :   372,374\n\nClasses : 150 (labels 0–149)\n\nBlocs dégelés pendant le fine-tuning : [10, 11] ; features[12] reste gelé.\nAucune entrée textuelle : le modèle ne reçoit que des images.\n"
+    },
+    {
+      "name": "audit_imports_textuels",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "files_scanned": [
+          "__init__.py",
+          "config.py",
+          "data.py",
+          "evaluate_image_only.py",
+          "metrics.py",
+          "model.py",
+          "report_image_only.py",
+          "train_image_only.py",
+          "utils.py"
+        ],
+        "violations": [],
+        "docstrings_ignored": true
+      }
+    },
+    {
+      "name": "audit_modules_runtime",
+      "status": "ok",
+      "critical": true,
+      "detail": {
+        "forbidden_modules_loaded": []
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 6,
+    "cpu_count": 12,
+    "device": "cpu",
+    "torchvision": "0.29.2+cpu",
+    "ram_total_gb": 14.88,
+    "ram_available_gb": 1.54
+  },
+  "disk_free_gb": 42.3
+}

@@ -1,0 +1,9 @@
+condition,n,share,f2_correct,f2_accuracy
+"Image faux, Texte correct",448,0.337096,377,0.841518
+"Image correct, Texte faux",129,0.097065,65,0.503876
+Les deux faux,287,0.215952,49,0.170732
+Les deux corrects,465,0.349887,459,0.987097
+Image faux,735,0.553047,426,0.579592
+Texte faux,416,0.313017,114,0.274038
+Image correct,594,0.446953,524,0.882155
+Texte correct,913,0.686983,836,0.915663

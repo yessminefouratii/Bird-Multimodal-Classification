@@ -1,0 +1,178 @@
+{
+  "generated_at": "2026-12-07 00:25:46",
+  "n_files": 43,
+  "files": {
+    "all_predictions_comparison.csv": {
+      "size_bytes": 227041,
+      "sha256": "c226d3f59eced68fb32f6b94267f02de408669a3fc57bc26a2d2599734fcf004"
+    },
+    "bottom10_species_f1_f2.csv": {
+      "size_bytes": 802,
+      "sha256": "a0ea7df0c55b5a117540488e0c471fcb9c720e2545833a2415750dce899430ac"
+    },
+    "conditional_analysis.csv": {
+      "size_bytes": 394,
+      "sha256": "4f09d14dec5060f4d195c4a9563eecdceeea95ec634f2522a51bec0e0301633e"
+    },
+    "confidence_bins.csv": {
+      "size_bytes": 351,
+      "sha256": "92a3b5df8bb14814bd993e8e601bd5c36875d3ccae180be0b1a49ed90debe10a"
+    },
+    "confidence_summary.csv": {
+      "size_bytes": 356,
+      "sha256": "dc9d6c3dc665f4bbe1f15bb59a9049a81575ae27b8a32825820b1b64c7090833"
+    },
+    "confused_pairs_all.csv": {
+      "size_bytes": 19508,
+      "sha256": "148b2da8332bb8d6e05dcc46d39fc2ae38c6630d51a3bfc0f0aaa421ded202b7"
+    },
+    "error_analysis_report.md": {
+      "size_bytes": 25766,
+      "sha256": "9119d63b6d2c98aad90c65ce027040cb2c0ba73a82db5ee0ddd9f847b31d3d06"
+    },
+    "error_by_species.csv": {
+      "size_bytes": 5071,
+      "sha256": "419ffb388d7b3f6fdec98a21c490b5f7bb9c3b832fd4b76d92ce9893d79c2377"
+    },
+    "figures/confidence_bins_accuracy.png": {
+      "size_bytes": 86310,
+      "sha256": "16017fb38b6ad25e1d4881ef39e024bda939bcd66eda485c49ee3556b6df7017"
+    },
+    "figures/confusion_matrix_f2.png": {
+      "size_bytes": 111935,
+      "sha256": "c69fc2483041f43a7a0f29b99d27ac882de13143ab21a0d598c31125ff9a9177"
+    },
+    "figures/confusion_matrix_f2_top_confusions.png": {
+      "size_bytes": 258096,
+      "sha256": "d2a5299abedfa2ed253168723f12414ba04e3e99ecb947fe2ebc575829530d81"
+    },
+    "figures/correct_incorrect_distribution.png": {
+      "size_bytes": 113305,
+      "sha256": "4931e86feb59a68fb462f2f0be277e2f92bcab86892621863ac60802b7c4b318"
+    },
+    "figures/f1_per_species_f2.png": {
+      "size_bytes": 544955,
+      "sha256": "275caad294c15e084434575a80c2b92cf91e2924c6b2c54a2bd7b1a23b1c49b9"
+    },
+    "figures/f1_top_bottom_species_f2.png": {
+      "size_bytes": 210821,
+      "sha256": "0941c7053479e7a500995e4bb0c36c9e06d8a8663dc9a9dda029c08db2e23953"
+    },
+    "figures/fusion_outcome_patterns.png": {
+      "size_bytes": 136192,
+      "sha256": "93d2a4d60c61c404ad11202e5d3397d11de1e037bf0322e61b29749c67d84015"
+    },
+    "figures/model_comparison_test.png": {
+      "size_bytes": 85340,
+      "sha256": "5e34d925e108b8d468db16b5f241c3fb3affa374a3f11ede5bf0326070381100"
+    },
+    "figures/risk_coverage_f2.png": {
+      "size_bytes": 112267,
+      "sha256": "fc7bc8ccc6606fc29f9a55672a5cbf300b0f2caf6e3b49a641491e7e055cc56f"
+    },
+    "figures/species_delta_f2_vs_text.png": {
+      "size_bytes": 237127,
+      "sha256": "741be43efd793daed78f277c7f582b4e0f77f3d84c53a42311dd4eb45cad345a"
+    },
+    "figures/top_confused_pairs_f2.png": {
+      "size_bytes": 208352,
+      "sha256": "e5a8bb0d62c4f24ba93c8f1089c559bdacbab9a5583987f2899743a8b6d58efa"
+    },
+    "figures/true_class_rank_distribution.png": {
+      "size_bytes": 71349,
+      "sha256": "b2b0cfd34613d2ee5d6986af05b21a906e45c54353d067b13702d6b80746d67f"
+    },
+    "figures/validation_vs_test_f2.png": {
+      "size_bytes": 67310,
+      "sha256": "38945bb3d2bcb1976f925f5fd9567f6a0b89a2aa4ab319d2b1d8119b9d9a6db4"
+    },
+    "fusion_correction_summary.csv": {
+      "size_bytes": 264,
+      "sha256": "4e0aec70954d6c1315dd02c71e79facd9dfea289f4f614792acee10f08873dba"
+    },
+    "fusion_corrections_vs_image.csv": {
+      "size_bytes": 67349,
+      "sha256": "eaaf6e15fab98bed360c30959a95fedb4f6f16345fbc7b7663936960f2c06e64"
+    },
+    "fusion_corrections_vs_text.csv": {
+      "size_bytes": 18740,
+      "sha256": "81568284ec5d4bbe7b8ff5ce246c7bcab71d9858425ba0bfba7bcbbf0d488603"
+    },
+    "fusion_outcome_patterns.csv": {
+      "size_bytes": 593,
+      "sha256": "d6277ffee89b714113027c88ac5a6cbc96d209360597a3f32f0f22f19f94151d"
+    },
+    "fusion_regressions_vs_image.csv": {
+      "size_bytes": 11754,
+      "sha256": "cf830edff2ac4d1edc02e2b6d28a4418e1c48759d1df967e3d8821681de2dc18"
+    },
+    "fusion_regressions_vs_text.csv": {
+      "size_bytes": 12821,
+      "sha256": "a4016c6a85b496cdba68ca53dfec97d8fc3870484d931a6e9118401affda0e3e"
+    },
+    "high_confidence_errors.csv": {
+      "size_bytes": 1001,
+      "sha256": "a3214f916186559dfa43d0a199eb75a097ec3fb15b84d54e11de1636ddf5d2cc"
+    },
+    "input_manifest.json": {
+      "size_bytes": 4869,
+      "sha256": "8a7f4dcb1025dbd91fac8b1f1293785cf5df635ed5b2e3d7f88e295667d4d66f"
+    },
+    "low_confidence_cases.csv": {
+      "size_bytes": 119245,
+      "sha256": "67d3f37ea02542f8b9cfdefab99eb9816929f3c0bc6d01b00f897145db11fd3b"
+    },
+    "misclassified_images.csv": {
+      "size_bytes": 50750,
+      "sha256": "4236bce73e5a326b45adde2ef20cf940c90401ee5a8f18dd62285a334a4f55ba"
+    },
+    "model_comparison_test.csv": {
+      "size_bytes": 426,
+      "sha256": "9feafd42eca5d1e363ebadcbbff6402cedc3b6813008d1da34c4d4039b3114bc"
+    },
+    "pairwise_mcnemar.csv": {
+      "size_bytes": 231,
+      "sha256": "937cb6283c3b80a0d12e5ffbede2194a6f39b9e0abd01846c69858e74a9dde74"
+    },
+    "preserved_artifacts_manifest.json": {
+      "size_bytes": 90434,
+      "sha256": "b817beaf802bc4f9bd7a428b218546548a799655c0554ea7de1458687ba663df"
+    },
+    "risk_coverage.csv": {
+      "size_bytes": 676,
+      "sha256": "2789352f84747d2b5cac4e74090f73b6297d00c80a60c19bfe562dd67d49e2a1"
+    },
+    "species_delta_f2_vs_text.csv": {
+      "size_bytes": 10291,
+      "sha256": "b1d677e63f4e0d4e16af8e873b2ebd82d2e138f5b8e093de53c50b9b64cf71f7"
+    },
+    "species_f1_comparison.csv": {
+      "size_bytes": 18970,
+      "sha256": "ba06405f4328f360957e77b8a43da757d6eadeaf656f7a96391bcb5eb776a3f4"
+    },
+    "species_f1_ranking_f2.csv": {
+      "size_bytes": 10788,
+      "sha256": "96bb6089649e02dd8e17c23035d27541af7dd7a9d7ea25153f95b5bb2f091133"
+    },
+    "top10_species_f1_f2.csv": {
+      "size_bytes": 777,
+      "sha256": "e9476a3c504cd5708a7b440b97af853bcddb40abf152653963503762b79101e0"
+    },
+    "top_confused_pairs_analysis.csv": {
+      "size_bytes": 3140,
+      "sha256": "26934ab8671910917d2bc6a43d3d630f4c142cb268e3cdb56493fe8ddcade2c1"
+    },
+    "topk_cumulative.csv": {
+      "size_bytes": 168,
+      "sha256": "809ea1ceaa9b3ac143aab8295d7469abc84e612233212a5676de53f12c233ff4"
+    },
+    "true_class_rank_distribution.csv": {
+      "size_bytes": 117,
+      "sha256": "7f072e18e4b6da70ec1a9ba93c731dcbd434b2316d1e27399742d303b0730005"
+    },
+    "verification.json": {
+      "size_bytes": 25861,
+      "sha256": "a18ef8b9852ba9ae9bbd6c0039f7ba648f38cbfa804f1cc6e5b7c2082e3c51a9"
+    }
+  }
+}

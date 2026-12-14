@@ -1,0 +1,159 @@
+{
+  "n_images": 1328,
+  "n_strict_images": 369,
+  "strict_details": {
+    "definition": "Images de Validation sans aucune description dont le texte original exact existe dans Train avec le meme label.",
+    "n_images": 369,
+    "n_classes": 136,
+    "expected_images": 369,
+    "expected_classes": 136,
+    "n_val_images_with_same_label_match": 959
+  },
+  "best_classes": [
+    {
+      "class": "Rose_breasted_Grosbeak",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Green_Violetear",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Gray_Kingbird",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "White_breasted_Nuthatch",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Brown_Pelican",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Loggerhead_Shrike",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Green_tailed_Towhee",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Pileated_Woodpecker",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Red_bellied_Woodpecker",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    },
+    {
+      "class": "Red_headed_Woodpecker",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9
+    }
+  ],
+  "worst_classes": [
+    {
+      "class": "Herring_Gull",
+      "precision": 0.2857142857142857,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.25,
+      "support": 9
+    },
+    {
+      "class": "Common_Tern",
+      "precision": 0.2857142857142857,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.25,
+      "support": 9
+    },
+    {
+      "class": "Common_Raven",
+      "precision": 0.3333333333333333,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.26666666666666666,
+      "support": 9
+    },
+    {
+      "class": "California_Gull",
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2857142857142857,
+      "support": 9
+    },
+    {
+      "class": "American_Pipit",
+      "precision": 0.4,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2857142857142857,
+      "support": 9
+    },
+    {
+      "class": "Bairds_Sparrow",
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 8
+    },
+    {
+      "class": "Henslows_Sparrow",
+      "precision": 0.3,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3157894736842105,
+      "support": 9
+    },
+    {
+      "class": "Clay_colored_Sparrow",
+      "precision": 0.2857142857142857,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.34782608695652173,
+      "support": 9
+    },
+    {
+      "class": "Long_tailed_Jaeger",
+      "precision": 0.375,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.35294117647058826,
+      "support": 9
+    },
+    {
+      "class": "Brewers_Sparrow",
+      "precision": 0.3076923076923077,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.36363636363636365,
+      "support": 9
+    }
+  ],
+  "selected_model": "F2",
+  "selected_alpha_image": null,
+  "selected_seed": 44
+}

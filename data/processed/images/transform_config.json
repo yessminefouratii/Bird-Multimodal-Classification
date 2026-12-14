@@ -1,0 +1,65 @@
+{
+  "source_tensor": "imgs_*_128x128.pth (NCHW, uint8)",
+  "image_size": 128,
+  "normalization_default": "imagenet",
+  "imagenet": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "dataset_train": {
+    "split_used": "train",
+    "n_images": 6197,
+    "pixel_scale": "0-1",
+    "mean": [
+      0.48422,
+      0.49268,
+      0.422603
+    ],
+    "std": [
+      0.228394,
+      0.223781,
+      0.25857
+    ]
+  },
+  "transforms": {
+    "image_size": 128,
+    "input_layout": "NCHW",
+    "input_dtype": "uint8",
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "train": [
+      "ToPILImage",
+      "RandomResizedCrop(scale=(0.75, 1.0), ratio=(0.9, 1.1))",
+      "RandomHorizontalFlip(p=0.5)",
+      "ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2, hue=0.02)",
+      "ToTensor",
+      "Normalize"
+    ],
+    "val_test": [
+      "ToPILImage",
+      "Resize((image_size, image_size))",
+      "ToTensor",
+      "Normalize"
+    ],
+    "augmentation_on_val_test": false
+  },
+  "note": "ImageNet est utilisé par défaut pour rester compatible avec les modèles pré-entraînés. Les statistiques du train sont fournies pour un entraînement from scratch."
+}

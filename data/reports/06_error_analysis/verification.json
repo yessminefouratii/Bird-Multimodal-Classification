@@ -1,0 +1,885 @@
+{
+  "generated_at": "2026-12-07 00:25:46",
+  "status": "ok",
+  "n_checks": 136,
+  "checks": [
+    {
+      "name": "entree_presente_f2_predictions",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\predictions_test.csv"
+    },
+    {
+      "name": "entree_presente_f2_probabilities",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\probabilities_test.npy"
+    },
+    {
+      "name": "entree_presente_f2_metrics",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\metrics.json"
+    },
+    {
+      "name": "entree_presente_f2_metrics_summary",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\metrics_summary.csv"
+    },
+    {
+      "name": "entree_presente_f2_per_species",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\per_species_report_test.csv"
+    },
+    {
+      "name": "entree_presente_f2_confusion_matrix",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\confusion_matrix_test.csv"
+    },
+    {
+      "name": "entree_presente_image_predictions",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\predictions_test.csv"
+    },
+    {
+      "name": "entree_presente_image_probabilities",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\test_probabilities.npy"
+    },
+    {
+      "name": "entree_presente_image_test_evaluated",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\test_evaluated.json"
+    },
+    {
+      "name": "entree_presente_text_predictions",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\predictions_test.csv"
+    },
+    {
+      "name": "entree_presente_text_probabilities",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\test_probabilities.npy"
+    },
+    {
+      "name": "entree_presente_text_test_evaluated",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\test_evaluated.json"
+    },
+    {
+      "name": "entree_presente_class_mapping",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\class_mapping.csv"
+    },
+    {
+      "name": "entree_presente_f2_checkpoint",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\seed44.pt"
+    },
+    {
+      "name": "entree_presente_selection",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\selection.json"
+    },
+    {
+      "name": "entree_presente_image_checkpoint",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\best.pt"
+    },
+    {
+      "name": "entree_presente_text_checkpoint",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\text_only\\experiments\\tfidf_mlp\\best.pt"
+    },
+    {
+      "name": "entree_presente_test_images",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\test_images.csv"
+    },
+    {
+      "name": "entree_presente_test_captions",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\test_captions.csv"
+    },
+    {
+      "name": "entree_presente_image_tfidf_test",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\image_tfidf_test.npz"
+    },
+    {
+      "name": "entree_presente_caption_tfidf_test",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_test.npz"
+    },
+    {
+      "name": "entree_presente_caption_vectorizer",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\text\\caption_tfidf_vectorizer.joblib"
+    },
+    {
+      "name": "selection_f2_seed44",
+      "status": "ok",
+      "details": {
+        "selected": "F2",
+        "seed": 44,
+        "test_used_for_selection": false
+      }
+    },
+    {
+      "name": "politique_test_final",
+      "status": "ok",
+      "details": {
+        "test_evaluated_once": true,
+        "test_used_for_selection": false,
+        "retraining": false,
+        "hyperparameter_tuning": false,
+        "threshold_or_calibration_change": false,
+        "tfidf_mode": "transform_only",
+        "zero_shot_opened": false,
+        "model_modified_after_test": false
+      }
+    },
+    {
+      "name": "checkpoint_f2_sha256",
+      "status": "ok",
+      "details": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57"
+    },
+    {
+      "name": "selection_sha256",
+      "status": "ok",
+      "details": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568"
+    },
+    {
+      "name": "zero_shot_non_ouvert",
+      "status": "ok",
+      "details": "aucune entree zero-shot"
+    },
+    {
+      "name": "fichier_present_predictions_test.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\predictions_test.csv"
+    },
+    {
+      "name": "fichier_present_probabilities_test.npy",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\probabilities_test.npy"
+    },
+    {
+      "name": "fichier_present_metrics.json",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\metrics.json"
+    },
+    {
+      "name": "fichier_present_metrics_summary.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\metrics_summary.csv"
+    },
+    {
+      "name": "fichier_present_per_species_report_test.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\per_species_report_test.csv"
+    },
+    {
+      "name": "fichier_present_confusion_matrix_test.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation\\confusion_matrix_test.csv"
+    },
+    {
+      "name": "fichier_present_predictions_test.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\predictions_test.csv"
+    },
+    {
+      "name": "fichier_present_test_probabilities.npy",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\test_probabilities.npy"
+    },
+    {
+      "name": "fichier_present_test_evaluated.json",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\test_evaluated.json"
+    },
+    {
+      "name": "fichier_present_predictions_test.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\predictions_test.csv"
+    },
+    {
+      "name": "fichier_present_test_probabilities.npy",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\test_probabilities.npy"
+    },
+    {
+      "name": "fichier_present_test_evaluated.json",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\test_evaluated.json"
+    },
+    {
+      "name": "fichier_present_class_mapping.csv",
+      "status": "ok",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\class_mapping.csv"
+    },
+    {
+      "name": "classes_150",
+      "status": "ok",
+      "details": {
+        "n": 150
+      }
+    },
+    {
+      "name": "f2_forme",
+      "status": "ok",
+      "details": {
+        "n": 1329,
+        "shape": [
+          1329,
+          150
+        ]
+      }
+    },
+    {
+      "name": "f2_probabilites",
+      "status": "ok",
+      "details": {
+        "finite": true,
+        "row_sum_min": 0.9999997615814209,
+        "row_sum_max": 1.000000238418579
+      }
+    },
+    {
+      "name": "f2_argmax",
+      "status": "ok",
+      "details": {
+        "n": 1329
+      }
+    },
+    {
+      "name": "image_only_forme",
+      "status": "ok",
+      "details": {
+        "n": 1329,
+        "shape": [
+          1329,
+          150
+        ]
+      }
+    },
+    {
+      "name": "image_only_probabilites",
+      "status": "ok",
+      "details": {
+        "finite": true,
+        "row_sum_min": 0.9999996423721313,
+        "row_sum_max": 1.0000003576278687
+      }
+    },
+    {
+      "name": "image_only_argmax",
+      "status": "ok",
+      "details": {
+        "n": 1329
+      }
+    },
+    {
+      "name": "text_only_forme",
+      "status": "ok",
+      "details": {
+        "n": 1329,
+        "shape": [
+          1329,
+          150
+        ]
+      }
+    },
+    {
+      "name": "text_only_probabilites",
+      "status": "ok",
+      "details": {
+        "finite": true,
+        "row_sum_min": 0.9999995827674866,
+        "row_sum_max": 1.0000003576278687
+      }
+    },
+    {
+      "name": "text_only_argmax",
+      "status": "ok",
+      "details": {
+        "n": 1329
+      }
+    },
+    {
+      "name": "image_only_meme_ordre",
+      "status": "ok",
+      "details": {
+        "n": 1329
+      }
+    },
+    {
+      "name": "text_only_meme_ordre",
+      "status": "ok",
+      "details": {
+        "n": 1329
+      }
+    },
+    {
+      "name": "test_1329_150",
+      "status": "ok",
+      "details": {
+        "n": 1329,
+        "classes": 150
+      }
+    },
+    {
+      "name": "Image-only_topk_coherent",
+      "status": "ok",
+      "details": {
+        "top3_metric": 0.6471030850263356,
+        "top3_csv": 0.6471030850263356,
+        "top5_metric": 0.7268623024830699,
+        "top5_csv": 0.7268623024830699
+      }
+    },
+    {
+      "name": "Text-only E2_topk_coherent",
+      "status": "ok",
+      "details": {
+        "top3_metric": 0.8600451467268623,
+        "top3_csv": 0.8600451467268623,
+        "top5_metric": 0.9036869826937547,
+        "top5_csv": 0.9036869826937547
+      }
+    },
+    {
+      "name": "Fusion F2_topk_coherent",
+      "status": "ok",
+      "details": {
+        "top3_metric": 0.8863807373965388,
+        "top3_csv": 0.8863807373965388,
+        "top5_metric": 0.9194883370955605,
+        "top5_csv": 0.9194883370955605
+      }
+    },
+    {
+      "name": "metrics_Image-only_n",
+      "status": "ok",
+      "details": {
+        "observed": 1329.0,
+        "existing": 1329.0
+      }
+    },
+    {
+      "name": "metrics_Image-only_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.4469525959367946,
+        "existing": 0.4469525959367946
+      }
+    },
+    {
+      "name": "metrics_Image-only_precision_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.489439690798824,
+        "existing": 0.489439690798824
+      }
+    },
+    {
+      "name": "metrics_Image-only_recall_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.44800264550264546,
+        "existing": 0.44800264550264546
+      }
+    },
+    {
+      "name": "metrics_Image-only_f1_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.4440453319045088,
+        "existing": 0.4440453319045088
+      }
+    },
+    {
+      "name": "metrics_Image-only_f1_weighted",
+      "status": "ok",
+      "details": {
+        "observed": 0.4433687150089626,
+        "existing": 0.4433687150089626
+      }
+    },
+    {
+      "name": "metrics_Image-only_top3_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.6471030850263356,
+        "existing": 0.6471030850263356
+      }
+    },
+    {
+      "name": "metrics_Image-only_top5_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.7268623024830699,
+        "existing": 0.7268623024830699
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_n",
+      "status": "ok",
+      "details": {
+        "observed": 1329.0,
+        "existing": 1329.0
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.6869826937547028,
+        "existing": 0.6869826937547028
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_precision_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6991697675962382,
+        "existing": 0.6991697675962382
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_recall_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6857142857142856,
+        "existing": 0.6857142857142856
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_f1_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6798411294488155,
+        "existing": 0.6798411294488155
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_f1_weighted",
+      "status": "ok",
+      "details": {
+        "observed": 0.6807442731753977,
+        "existing": 0.6807442731753977
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_top3_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.8600451467268623,
+        "existing": 0.8600451467268623
+      }
+    },
+    {
+      "name": "metrics_Text-only E2_top5_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.9036869826937547,
+        "existing": 0.9036869826937547
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_n",
+      "status": "ok",
+      "details": {
+        "observed": 1329.0,
+        "existing": 1329.0
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.7148231753197893,
+        "existing": 0.7148231753197893
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_precision_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.7287855015355015,
+        "existing": 0.7287855015355015
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_recall_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.7135449735449735,
+        "existing": 0.7135449735449735
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_f1_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.7070974461841335,
+        "existing": 0.7070974461841335
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_f1_weighted",
+      "status": "ok",
+      "details": {
+        "observed": 0.708083213190524,
+        "existing": 0.708083213190524
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_top3_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.8863807373965388,
+        "existing": 0.8863807373965388
+      }
+    },
+    {
+      "name": "metrics_Fusion F2_top5_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.9194883370955605,
+        "existing": 0.9194883370955605
+      }
+    },
+    {
+      "name": "strict_373",
+      "status": "ok",
+      "details": {
+        "n": 373
+      }
+    },
+    {
+      "name": "per_species_f2_coherent",
+      "status": "ok",
+      "details": {
+        "max_abs_diff": 4.7619047616187515e-07
+      }
+    },
+    {
+      "name": "confusion_matrix_coherente",
+      "status": "ok",
+      "details": {
+        "sum": 1329,
+        "shape": [
+          150,
+          150
+        ]
+      }
+    },
+    {
+      "name": "species_delta_counts",
+      "status": "ok",
+      "details": {
+        "improved": 81,
+        "degraded": 49,
+        "equal": 20
+      }
+    },
+    {
+      "name": "strict_f2_n",
+      "status": "ok",
+      "details": {
+        "observed": 373,
+        "saved": 373
+      }
+    },
+    {
+      "name": "strict_f2_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.6621983914209115,
+        "saved": 0.6621983914209115
+      }
+    },
+    {
+      "name": "strict_f2_precision_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6666914682539683,
+        "saved": 0.6666914682539683
+      }
+    },
+    {
+      "name": "strict_f2_recall_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6668154761904762,
+        "saved": 0.6668154761904762
+      }
+    },
+    {
+      "name": "strict_f2_f1_macro",
+      "status": "ok",
+      "details": {
+        "observed": 0.6342811894895228,
+        "saved": 0.6342811894895228
+      }
+    },
+    {
+      "name": "strict_f2_f1_weighted",
+      "status": "ok",
+      "details": {
+        "observed": 0.6585989524327326,
+        "saved": 0.6585989524327326
+      }
+    },
+    {
+      "name": "strict_f2_top3_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.839142091152815,
+        "saved": 0.839142091152815
+      }
+    },
+    {
+      "name": "strict_f2_top5_accuracy",
+      "status": "ok",
+      "details": {
+        "observed": 0.8766756032171582,
+        "saved": 0.8766756032171582
+      }
+    },
+    {
+      "name": "rapport_ecrit",
+      "status": "ok",
+      "details": "error_analysis_report.md"
+    },
+    {
+      "name": "table_model_comparison_test.csv",
+      "status": "ok",
+      "details": "Metriques Test des trois modeles"
+    },
+    {
+      "name": "table_species_f1_comparison.csv",
+      "status": "ok",
+      "details": "F1 par espece pour Image-only, Text-only et F2"
+    },
+    {
+      "name": "table_species_f1_ranking_f2.csv",
+      "status": "ok",
+      "details": "Classement F2 des 150 especes"
+    },
+    {
+      "name": "table_top10_species_f1_f2.csv",
+      "status": "ok",
+      "details": "Dix meilleures especes F2"
+    },
+    {
+      "name": "table_bottom10_species_f1_f2.csv",
+      "status": "ok",
+      "details": "Dix especes F2 au F1 le plus faible"
+    },
+    {
+      "name": "table_top_confused_pairs_analysis.csv",
+      "status": "ok",
+      "details": "Principales paires confondues F2"
+    },
+    {
+      "name": "table_confused_pairs_all.csv",
+      "status": "ok",
+      "details": "Toutes les paires confondues non nulles"
+    },
+    {
+      "name": "table_misclassified_images.csv",
+      "status": "ok",
+      "details": "Images mal classees par F2"
+    },
+    {
+      "name": "table_all_predictions_comparison.csv",
+      "status": "ok",
+      "details": "Predictions Image, Texte et F2 pour chaque image"
+    },
+    {
+      "name": "table_error_by_species.csv",
+      "status": "ok",
+      "details": "Nombre et taux d erreurs par espece"
+    },
+    {
+      "name": "table_confidence_summary.csv",
+      "status": "ok",
+      "details": "Confiance, probabilite vraie, entropie et marge"
+    },
+    {
+      "name": "table_confidence_bins.csv",
+      "status": "ok",
+      "details": "Accuracy et erreurs par tranche de confiance"
+    },
+    {
+      "name": "table_low_confidence_cases.csv",
+      "status": "ok",
+      "details": "Cas de confiance inferieure a 0.4"
+    },
+    {
+      "name": "table_high_confidence_errors.csv",
+      "status": "ok",
+      "details": "Erreurs de confiance superieure ou egale a 0.8"
+    },
+    {
+      "name": "table_true_class_rank_distribution.csv",
+      "status": "ok",
+      "details": "Rang de la vraie classe"
+    },
+    {
+      "name": "table_topk_cumulative.csv",
+      "status": "ok",
+      "details": "Top-k cumule"
+    },
+    {
+      "name": "table_risk_coverage.csv",
+      "status": "ok",
+      "details": "Courbe risque-couverture"
+    },
+    {
+      "name": "table_pairwise_mcnemar.csv",
+      "status": "ok",
+      "details": "Tests de McNemar apparies"
+    },
+    {
+      "name": "table_conditional_analysis.csv",
+      "status": "ok",
+      "details": "Accuracy F2 selon les branches"
+    },
+    {
+      "name": "table_fusion_outcome_patterns.csv",
+      "status": "ok",
+      "details": "Huit motifs de correction Image/Texte/F2"
+    },
+    {
+      "name": "table_fusion_correction_summary.csv",
+      "status": "ok",
+      "details": "Corrections et regressions de la fusion"
+    },
+    {
+      "name": "table_fusion_corrections_vs_text.csv",
+      "status": "ok",
+      "details": "Cas ou F2 corrige Text-only"
+    },
+    {
+      "name": "table_fusion_regressions_vs_text.csv",
+      "status": "ok",
+      "details": "Cas ou F2 introduit une erreur face a Text-only"
+    },
+    {
+      "name": "table_fusion_corrections_vs_image.csv",
+      "status": "ok",
+      "details": "Cas ou F2 corrige Image-only"
+    },
+    {
+      "name": "table_fusion_regressions_vs_image.csv",
+      "status": "ok",
+      "details": "Cas ou F2 introduit une erreur face a Image-only"
+    },
+    {
+      "name": "table_species_delta_f2_vs_text.csv",
+      "status": "ok",
+      "details": "Delta F1 F2 - Text-only par espece"
+    },
+    {
+      "name": "figure_confusion_matrix_f2.png",
+      "status": "ok",
+      "details": "Matrice de confusion F2 normalisee par vraie classe"
+    },
+    {
+      "name": "figure_confusion_matrix_f2_top_confusions.png",
+      "status": "ok",
+      "details": "Zoom sur les classes des principales confusions"
+    },
+    {
+      "name": "figure_model_comparison_test.png",
+      "status": "ok",
+      "details": "Comparaison Image-only / Text-only E2 / Fusion F2"
+    },
+    {
+      "name": "figure_validation_vs_test_f2.png",
+      "status": "ok",
+      "details": "Comparaison Validation / Test pour F2"
+    },
+    {
+      "name": "figure_f1_per_species_f2.png",
+      "status": "ok",
+      "details": "F1 par espece pour les 150 classes"
+    },
+    {
+      "name": "figure_f1_top_bottom_species_f2.png",
+      "status": "ok",
+      "details": "Dix meilleurs et dix plus faibles F1"
+    },
+    {
+      "name": "figure_top_confused_pairs_f2.png",
+      "status": "ok",
+      "details": "Top 15 des paires d especes confondues"
+    },
+    {
+      "name": "figure_correct_incorrect_distribution.png",
+      "status": "ok",
+      "details": "Repartition correct/incorrect et confiance"
+    },
+    {
+      "name": "figure_confidence_bins_accuracy.png",
+      "status": "ok",
+      "details": "Accuracy par tranche de confiance"
+    },
+    {
+      "name": "figure_risk_coverage_f2.png",
+      "status": "ok",
+      "details": "Courbe risque-couverture descriptive"
+    },
+    {
+      "name": "figure_true_class_rank_distribution.png",
+      "status": "ok",
+      "details": "Rang de la vraie classe"
+    },
+    {
+      "name": "figure_fusion_outcome_patterns.png",
+      "status": "ok",
+      "details": "Motifs de reussite et d echec des trois modeles"
+    },
+    {
+      "name": "figure_species_delta_f2_vs_text.png",
+      "status": "ok",
+      "details": "Delta F1 F2 - Text-only par espece"
+    },
+    {
+      "name": "entrees_inchangees",
+      "status": "ok",
+      "details": {
+        "n": 22
+      }
+    },
+    {
+      "name": "artefacts_preserves_inchanges",
+      "status": "ok",
+      "details": {
+        "n": 248
+      }
+    },
+    {
+      "name": "aucun_modele_modifie",
+      "status": "ok",
+      "details": []
+    },
+    {
+      "name": "torch_non_charge",
+      "status": "ok",
+      "details": "torch absent de sys.modules"
+    }
+  ],
+  "no_inference": true,
+  "no_retraining": true,
+  "no_checkpoint_change": true,
+  "no_validation_or_test_result_change": true,
+  "zero_shot_opened": false,
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  }
+}

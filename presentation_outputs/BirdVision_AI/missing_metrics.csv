@@ -1,0 +1,36 @@
+slide,model,scope,metric,value,source
+14,E1,Validation,Precision weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+14,E1,Validation,Recall weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Validation,Loss CE,non calculé / non sauvegardé,models/phase3/text_only/experiments/tfidf_linear_svm/metrics_val.json + experiments.csv
+15,E1,Test interne,Status,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+14,E2,Validation,Precision weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E2,Validation,Recall weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/tfidf_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Precision weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+14,E3,Validation,Recall weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/glove_mean_mlp/metrics_val.json + experiments.csv
+15,E3,Test interne,Status,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+14,E4,Validation,Precision weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+14,E4,Validation,Recall weighted,non calculé / non sauvegardé,models/phase3/text_only/experiments/glove_cnn_attention/metrics_val.json + experiments.csv
+15,E4,Test interne,Status,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+19,F1 tardive,Validation,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/selection.json
+19,F1 tardive,Validation,Precision macro,non calculé / non sauvegardé,data/reports/04_multimodal/seed_metrics.csv
+19,F2 moyenne 3 seeds,Validation,Precision macro,non calculé / non sauvegardé,data/reports/04_multimodal/seed_metrics.csv
+19,F3 moyenne 3 seeds,Validation,Precision macro,non calculé / non sauvegardé,data/reports/04_multimodal/seed_metrics.csv
+24,Text-only E2,Test interne,Precision weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+24,Text-only E2,Test interne,Recall weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Precision weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test strict,Recall weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Precision weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+28,Text-only E2,Test complet,Recall weighted,non calculé / non sauvegardé,data/reports/03_model_training/text_only/metrics.json
+28,Image-only,Test strict,Status,non calculé / non sauvegardé,data/reports/05_final_test_evaluation/metrics.json + data/reports/03_model_training/image_only/metrics.json
+26,Fusion F2,Validation strict,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+26,Fusion F2,Validation strict,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,Image-only,Validation strict,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,Text-only E2,Validation strict,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,F1 tardive,Validation strict,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Precision weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+29,F2 seed 44,Validation strict,Recall weighted,non calculé / non sauvegardé,data/reports/04_multimodal/metrics.json
+34,Fusion F2,Test interne,ECE Test,non calculé / non sauvegardé,data/reports/06_error_analysis/confidence_summary.csv + fig_calibration

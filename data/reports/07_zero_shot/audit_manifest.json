@@ -1,0 +1,1238 @@
+{
+  "phase": "05_zero_shot_audit",
+  "created_at": "2026-12-07T08:46:35",
+  "status": "audit_complete_awaiting_user_validation",
+  "scope": {
+    "audit_only": true,
+    "training_performed": false,
+    "inference_on_project_data": false,
+    "synthetic_clip_benchmark_only": true,
+    "downloads_performed": false,
+    "existing_artifacts_modified": false,
+    "zero_shot_labels_used_for_method_selection": false,
+    "zero_shot_labels_inspected_for_integrity": true,
+    "zero_shot_captions_inspected_for_integrity": true,
+    "zero_shot_data_used_for_training": false,
+    "implementation_started": false
+  },
+  "dataset": {
+    "name": "CUB-200-2011 preprocessed",
+    "total_classes": 200,
+    "total_images_raw": 11788,
+    "seen": {
+      "pool": "train_val",
+      "classes": 150,
+      "images_official": 8855,
+      "images_processed": 8854,
+      "train_images": 6197,
+      "val_images": 1328,
+      "test_images": 1329,
+      "duplicate_removed_image_id": 40339,
+      "duplicate_kept_image_id": 40195,
+      "duplicate_kept_split": "test",
+      "captions_processed": 88540
+    },
+    "unseen": {
+      "pool": "zero_shot",
+      "classes": 50,
+      "images": 2933,
+      "captions": 29330,
+      "captions_per_image": 10,
+      "images_per_class": {
+        "min": 41,
+        "max": 60,
+        "median": 60.0,
+        "mean": 58.66,
+        "classes_below_60": 14
+      },
+      "labels_in_csv": "-1",
+      "species_id_is_true_class": true,
+      "target_mapping_required": "species_id -> 0..49, sorted by species_id, frozen before inference"
+    },
+    "split_overlap": {
+      "image_ids": 0,
+      "species_ids": 0,
+      "class_names": 0,
+      "exact_duplicate_image_hashes": 0,
+      "zero_shot_unique_image_hashes": 2933
+    },
+    "tensors": {
+      "imgs_test_128x128.pth": {
+        "shape": [
+          2933,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "bytes": 144163160,
+        "sha256": "a62a237155a0b4864229cb4002649dc49613a56c781280b2fdce00251a2ddaf6"
+      },
+      "imgs_test_256x256.pth": {
+        "shape": [
+          2933,
+          3,
+          256,
+          256
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "bytes": 576651617,
+        "sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1"
+      }
+    },
+    "tensor_alignment": {
+      "check": "256x256 same-index vs 128x128 (bilinear downsample)",
+      "mean_mae": 2.867,
+      "median_mae": 2.252,
+      "p99_mae": 10.518,
+      "max_mae": 22.238,
+      "n_mae_gt_10": 41,
+      "conclusion": "aligned; differences consistent with resampling"
+    },
+    "image_stats_128": {
+      "pixel_mean": [
+        0.48776787519454956,
+        0.5046874284744263,
+        0.44224414229393005
+      ],
+      "pixel_std": [
+        0.230506032705307,
+        0.2250494360923767,
+        0.26558953523635864
+      ],
+      "min_per_image_std": 0.04838062450289726,
+      "near_blank_std_lt_0_01": 0
+    },
+    "captions": {
+      "rows": 29330,
+      "unique_caption_id": 29330,
+      "unique_clean": 24902,
+      "empty_clean": 0,
+      "unknown_rate": 0.04343675417661098,
+      "n_words_mean": 15.241288782816229,
+      "n_words_max": 66,
+      "exact_overlap_with_seen_train_rows": 5459,
+      "exact_overlap_with_seen_train_rate": 0.1861,
+      "unseen_full_names_in_captions": [
+        "White Pelican",
+        "Black throated Sparrow"
+      ],
+      "used_in_primary_protocol": false
+    }
+  },
+  "unseen_classes": [
+    {
+      "species_id": 0,
+      "species_name": "Black_footed_Albatross",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 3,
+      "species_name": "Groove_billed_Ani",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 5,
+      "species_name": "Least_Auklet",
+      "n_images": 41,
+      "n_captions": 410
+    },
+    {
+      "species_id": 7,
+      "species_name": "Rhinoceros_Auklet",
+      "n_images": 48,
+      "n_captions": 480
+    },
+    {
+      "species_id": 8,
+      "species_name": "Brewers_Blackbird",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 13,
+      "species_name": "Indigo_Bunting",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 22,
+      "species_name": "Brandts_Cormorant",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 28,
+      "species_name": "American_Crow",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 30,
+      "species_name": "Black_billed_Cuckoo",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 32,
+      "species_name": "Yellow_billed_Cuckoo",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 33,
+      "species_name": "Gray_crowned_Rosy_Finch",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 34,
+      "species_name": "Purple_Finch",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 35,
+      "species_name": "Northern_Flicker",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 36,
+      "species_name": "Acadian_Flycatcher",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 37,
+      "species_name": "Great_Crested_Flycatcher",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 42,
+      "species_name": "Yellow_bellied_Flycatcher",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 48,
+      "species_name": "Boat_tailed_Grackle",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 50,
+      "species_name": "Horned_Grebe",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 52,
+      "species_name": "Western_Grebe",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 65,
+      "species_name": "Western_Gull",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 71,
+      "species_name": "Pomarine_Jaeger",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 78,
+      "species_name": "Belted_Kingfisher",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 82,
+      "species_name": "White_breasted_Kingfisher",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 83,
+      "species_name": "Red_legged_Kittiwake",
+      "n_images": 53,
+      "n_captions": 530
+    },
+    {
+      "species_id": 85,
+      "species_name": "Pacific_Loon",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 90,
+      "species_name": "Mockingbird",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 94,
+      "species_name": "Baltimore_Oriole",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 95,
+      "species_name": "Hooded_Oriole",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 97,
+      "species_name": "Scotts_Oriole",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 100,
+      "species_name": "White_Pelican",
+      "n_images": 50,
+      "n_captions": 500
+    },
+    {
+      "species_id": 101,
+      "species_name": "Western_Wood_Pewee",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 102,
+      "species_name": "Sayornis",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 111,
+      "species_name": "Great_Grey_Shrike",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 113,
+      "species_name": "Black_throated_Sparrow",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 118,
+      "species_name": "Field_Sparrow",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 120,
+      "species_name": "Grasshopper_Sparrow",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 129,
+      "species_name": "Tree_Sparrow",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 134,
+      "species_name": "Bank_Swallow",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 137,
+      "species_name": "Tree_Swallow",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 146,
+      "species_name": "Least_Tern",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 155,
+      "species_name": "White_eyed_Vireo",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 162,
+      "species_name": "Cape_May_Warbler",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 164,
+      "species_name": "Chestnut_sided_Warbler",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 165,
+      "species_name": "Golden_winged_Warbler",
+      "n_images": 59,
+      "n_captions": 590
+    },
+    {
+      "species_id": 179,
+      "species_name": "Wilsons_Warbler",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 182,
+      "species_name": "Northern_Waterthrush",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 184,
+      "species_name": "Bohemian_Waxwing",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 185,
+      "species_name": "Cedar_Waxwing",
+      "n_images": 60,
+      "n_captions": 600
+    },
+    {
+      "species_id": 186,
+      "species_name": "American_Three_toed_Woodpecker",
+      "n_images": 50,
+      "n_captions": 500
+    },
+    {
+      "species_id": 196,
+      "species_name": "Marsh_Wren",
+      "n_images": 60,
+      "n_captions": 600
+    }
+  ],
+  "files": {
+    "zero_shot_images_csv": {
+      "path": "data/processed/splits/zero_shot_images.csv",
+      "bytes": 359177,
+      "sha256": "dd591c49f960770565dc98a862967d192e585e37bb11d353994a4b5787c37e5b",
+      "role": "zero-shot image table (evaluation only)",
+      "protected": true
+    },
+    "zero_shot_captions_csv": {
+      "path": "data/processed/splits/zero_shot_captions.csv",
+      "bytes": 8557691,
+      "sha256": "e3df44de2fa9bde49a3166369f5279e4d717b982e6a727b0d13e39e481025761",
+      "role": "zero-shot captions (evaluation only)",
+      "protected": true
+    },
+    "zero_shot_image_ids_npy": {
+      "path": "data/processed/splits/zero_shot_image_ids.npy",
+      "bytes": 23592,
+      "sha256": "718a8ee0e2b511eb3f24e9db0435ef3f33ecf8c77abe136ce3100afd1a8fad57",
+      "role": "image index",
+      "protected": true
+    },
+    "zero_shot_image_rows_npy": {
+      "path": "data/processed/splits/zero_shot_image_rows.npy",
+      "bytes": 23592,
+      "sha256": "2d322ba6fec83b193ff37c981d3a4a0769ca5bf511526328f9cba0dc372a1df5",
+      "role": "image index",
+      "protected": true
+    },
+    "zero_shot_caption_rows_npy": {
+      "path": "data/processed/splits/zero_shot_caption_rows.npy",
+      "bytes": 234768,
+      "sha256": "ba53469f105899339f896f1f1b3fa2b98cb66bd75b911d745b3bc033e6e90084",
+      "role": "caption index",
+      "protected": true
+    },
+    "class_mapping_csv": {
+      "path": "data/processed/metadata/class_mapping.csv",
+      "bytes": 6902,
+      "sha256": "f560321e5b60a6c648c1d0d9eb45d1865885ff6ecb45f2ea30345e5f0c248c68",
+      "role": "class pools (150 Seen / 50 Unseen)",
+      "protected": true
+    },
+    "label_encoder_json": {
+      "path": "data/processed/metadata/label_encoder.json",
+      "bytes": 11822,
+      "sha256": "80e84e68c9216bef6ee502b4977d9f961a173305af0374025479a8f338ec92cd",
+      "role": "label encoder and pools",
+      "protected": true
+    },
+    "metadata_pth": {
+      "path": "../archive (2)/metadata.pth",
+      "bytes": 5530081,
+      "sha256": "916a57ace3db14ac6b89b8238ccd97464d9050dae0c02221a9891a36ae5e1732",
+      "role": "raw metadata, class names, encoded captions",
+      "protected": true
+    },
+    "imgs_test_128_pth": {
+      "path": "../archive (2)/imgs_test_128x128.pth",
+      "bytes": 144163160,
+      "sha256": "a62a237155a0b4864229cb4002649dc49613a56c781280b2fdce00251a2ddaf6",
+      "role": "zero-shot images 128",
+      "protected": true
+    },
+    "imgs_test_256_pth": {
+      "path": "../archive (2)/imgs_test_256x256.pth",
+      "bytes": 576651617,
+      "sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+      "role": "zero-shot images 256 (recommended for CLIP)",
+      "protected": true
+    },
+    "glove_pth": {
+      "path": "../archive (2)/glove_relevant_embeddings.pth",
+      "bytes": 350335,
+      "sha256": "79bc6646ad64e1f203a81a920f704f43ad20b40f92992e8f96f2ab3e9ed60079",
+      "role": "GloVe 1750x50",
+      "protected": true
+    },
+    "tfidf_vectorizer": {
+      "path": "data/processed/text/caption_tfidf_vectorizer.joblib",
+      "bytes": 567899,
+      "sha256": "0b745ebe3ad69e7341b9b696f156f1ccac433323ffac01a86aad01fbf986570c",
+      "role": "TF-IDF fitted on Seen train",
+      "protected": true
+    },
+    "image_only_best": {
+      "path": "models/phase3/image_only/best.pt",
+      "bytes": 13033447,
+      "sha256": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+      "role": "Image-only 150-class checkpoint",
+      "protected": true
+    },
+    "text_only_best": {
+      "path": "models/phase3/text_only/best.pt",
+      "bytes": 46784241,
+      "sha256": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+      "role": "Text-only E2 150-class checkpoint",
+      "protected": true
+    },
+    "f2_seed44": {
+      "path": "models/phase4/fusion/f2/seed44.pt",
+      "bytes": 2857885,
+      "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+      "role": "F2 seed 44 final supervised 150-class checkpoint",
+      "protected": true
+    },
+    "selection_json": {
+      "path": "models/phase4/fusion/selection.json",
+      "bytes": 3276,
+      "sha256": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568",
+      "role": "supervised model selection provenance",
+      "protected": true
+    },
+    "final_test_metrics": {
+      "path": "data/reports/05_final_test_evaluation/metrics.json",
+      "bytes": 17982,
+      "sha256": "c8047ade39d668d2acd9263675f9c78deae48969e3371431ec4f94f2c1e87d1e",
+      "role": "frozen final Test metrics (Seen 150)",
+      "protected": true
+    },
+    "error_analysis_report": {
+      "path": "data/reports/06_error_analysis/error_analysis_report.md",
+      "bytes": 25766,
+      "sha256": "9119d63b6d2c98aad90c65ce027040cb2c0ba73a82db5ee0ddd9f847b31d3d06",
+      "role": "completed Phase A/B error analysis",
+      "protected": true
+    }
+  },
+  "models": [
+    {
+      "name": "F2 seed 44",
+      "path": "models/phase4/fusion/f2/seed44.pt",
+      "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+      "class_space": "150 Seen classes",
+      "output_dim": 150,
+      "input": "image_v512 (512) + text_h256 (256)",
+      "parameters": 236950,
+      "reusable_for_zero_shot": false,
+      "reason": "150-class closed-set head; features are Seen-discriminative, not semantically aligned"
+    },
+    {
+      "name": "Image-only MobileNetV3-Small",
+      "path": "models/phase3/image_only/best.pt",
+      "sha256": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+      "class_space": "150 Seen classes",
+      "output_dim": 150,
+      "input": "image 128x128",
+      "parameters": null,
+      "reusable_for_zero_shot": false,
+      "reason": "150-class head; backbone features have no semantic text alignment"
+    },
+    {
+      "name": "Text-only E2 TF-IDF MLP",
+      "path": "models/phase3/text_only/best.pt",
+      "sha256": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+      "class_space": "150 Seen classes",
+      "output_dim": 150,
+      "input": "caption TF-IDF 15073",
+      "parameters": 3897494,
+      "reusable_for_zero_shot": false,
+      "reason": "150-class head; TF-IDF fitted on Seen; hidden layer is not a semantic encoder"
+    }
+  ],
+  "text_resources": {
+    "tfidf": {
+      "features": 15073,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "sublinear_tf": true,
+      "fit_split": "Seen train only",
+      "fit_captions": 61970,
+      "unseen_class_name_coverage": {
+        "with_underscores_nonzero": 0,
+        "with_spaces_nonzero": 34,
+        "mean_nonzero_features_with_spaces": 1.26,
+        "max_nonzero_features": 5
+      }
+    },
+    "glove": {
+      "shape": [
+        1750,
+        50
+      ],
+      "real_words": 1746,
+      "dimension": 50,
+      "unseen_class_name_oov": {
+        "tokens": 59,
+        "total_tokens": 118,
+        "rate": 0.5,
+        "full_names_in_vocab": 0
+      },
+      "seen_class_name_oov": {
+        "tokens": 155,
+        "total_tokens": 332,
+        "rate": 0.46686746987951805,
+        "full_names_in_vocab": 2
+      }
+    },
+    "class_descriptions": null,
+    "cub_attributes": null,
+    "captions": "available per image; generic and repetitive; not class-level descriptions"
+  },
+  "hardware": {
+    "cpu": "AMD Ryzen 5 5600H",
+    "cores": 6,
+    "logical_processors": 12,
+    "max_clock_mhz": 3301,
+    "gpu": false,
+    "cuda": false,
+    "ram_total_gb": 14.88,
+    "ram_available_gb_at_audit": 2.0,
+    "disk_free_gb": 51.3,
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.0",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "packages_missing": [
+      "transformers",
+      "open_clip",
+      "clip",
+      "timm",
+      "sentence-transformers"
+    ],
+    "clip_benchmark": {
+      "model": "torchvision ViT-B/32 random weights (synthetic benchmark only)",
+      "parameters": 88224232,
+      "input": 224,
+      "batch": 8,
+      "threads": 6,
+      "seconds_per_image": [
+        0.076,
+        0.088
+      ],
+      "estimated_2933_images_minutes": 4,
+      "memory_estimate_gb_lt": 3
+    }
+  },
+  "methods": {
+    "cub_attributes": {
+      "status": "not_feasible_locally",
+      "principle": "312 binary attributes per class; train attribute predictors on Seen images; predict attributes on Unseen images; compare to class attribute vectors",
+      "required_data": [
+        "attributes.txt",
+        "class_attribute_labels_continuous.txt",
+        "image_attribute_labels.txt",
+        "parts annotations (optional)"
+      ],
+      "available_locally": false,
+      "dependencies": "existing backbone + 312 attribute heads; no external model required, but annotations and training are required",
+      "advantages": [
+        "interpretable",
+        "established CUB zero-shot baseline",
+        "class-level metadata"
+      ],
+      "limits": [
+        "annotations absent",
+        "312 noisy/imbalanced attributes",
+        "image-level attribute labels needed for training",
+        "CPU engineering/training cost",
+        "fine details limited by 128x128",
+        "likely below CLIP"
+      ],
+      "hardware_feasible": "partially; training 312 heads is possible but costly on CPU",
+      "leakage_risk": "class-level attributes allowed; image-level attributes of Unseen images are labels and must not be used",
+      "verdict": "not recommended for Phase 5; future interpretable baseline if annotation download is approved"
+    },
+    "text_description_local": {
+      "status": "feasible_but_weak",
+      "principle": "learn image-text compatibility on Seen (image, caption) pairs; embed Unseen class names; rank by similarity",
+      "required_data": [
+        "Seen captions",
+        "Unseen class names"
+      ],
+      "available_locally": true,
+      "dependencies": "existing MobileNetV3 features + linear/MLP projection; GloVe 50d or TF-IDF; no download",
+      "advantages": [
+        "fully local",
+        "reproducible",
+        "low CPU cost",
+        "interpretable ablation"
+      ],
+      "limits": [
+        "GloVe 50d / 50% OOV / 0/50 full names",
+        "TF-IDF 0/50 nonzero with underscores; 34/50 with spaces; 1.26 features",
+        "class names short/ambiguous",
+        "generic repetitive captions",
+        "E2 hidden layer not semantic",
+        "expected low accuracy"
+      ],
+      "hardware_feasible": "yes; seconds/minutes on CPU",
+      "leakage_risk": "fit on Seen train only; do not use Unseen captions/labels; test-caption use would be a separate transductive protocol",
+      "verdict": "low-cost ablation only; not primary"
+    },
+    "clip_like": {
+      "status": "recommended",
+      "principle": "frozen pretrained image-text dual encoder; embed images and class-name prompts; cosine similarity; 50-class ranking",
+      "required_data": [
+        "2933 images (256x256)",
+        "50 class names",
+        "optional captions for ZS-1"
+      ],
+      "available_locally": "images and class names yes; CLIP weights/packages no",
+      "dependencies": [
+        "open_clip_torch or transformers",
+        "OpenAI CLIP ViT-B/32 weights ~350 MB",
+        "CPU inference"
+      ],
+      "advantages": [
+        "standard zero-shot baseline",
+        "handles OOV via BPE",
+        "class-name-only",
+        "strong transfer",
+        "no project training",
+        "CPU feasible",
+        "optional multimodal captions"
+      ],
+      "limits": [
+        "pretraining contamination",
+        "256->224 resize",
+        "fine-grained species confusion",
+        "prompt sensitivity",
+        "CPU runtime"
+      ],
+      "hardware_feasible": "yes; ~0.08 s/image; ~4 min for images; <3 GB RAM",
+      "leakage_risk": "CLIP pretraining may include CUB; cannot fully audit; use general model, no CUB fine-tune; no Unseen labels; prompt/model selection on Seen val only",
+      "verdict": "recommended primary"
+    }
+  },
+  "recommendation": {
+    "primary_architecture": "Frozen OpenAI CLIP ViT-B/32 dual encoder",
+    "primary_protocol": "ZS-0 strict zero-shot (image + class-name prompts; no test captions)",
+    "secondary_optional_protocol": "ZS-1 multimodal zero-shot (image + 10 captions + class names; ZS-I / ZS-T / ZS-F)",
+    "why": [
+      "only family using available data without missing annotations",
+      "standard and strong zero-shot baseline",
+      "no training on Seen or Unseen",
+      "handles OOV class names",
+      "CPU-feasible",
+      "supports optional multimodal comparison"
+    ],
+    "excluded": [
+      "CLIP fine-tuning",
+      "CUB attribute training",
+      "pseudo-labeling/self-training/transductive clustering",
+      "using Unseen labels for selection",
+      "CUB-finetuned weights",
+      "modifying F2/Image-only/E2"
+    ],
+    "download_required": true,
+    "download": {
+      "package_options": [
+        "open_clip_torch",
+        "transformers"
+      ],
+      "model": "openai/clip-vit-base-patch32 or ViT-B-32/openai",
+      "weights_size_mb": 350,
+      "license_note": "verify model/weights license before download",
+      "user_approval_required": true
+    },
+    "runtime_estimate": {
+      "image_encoder_minutes": 4,
+      "total_minutes": "5-15",
+      "variant_vit_b_16_minutes": "10-20",
+      "gpu_required": false
+    }
+  },
+  "protocol": {
+    "pre_registration": [
+      "protocol.json with model ID and weights SHA-256",
+      "exact 7 prompt templates",
+      "class_order.csv and species_id->target mapping",
+      "image preprocessing",
+      "batch size/threads/dtype",
+      "similarity/temperature/softmax",
+      "metrics/bootstrap seed",
+      "output paths and failure policy"
+    ],
+    "development_data": {
+      "seen_train_images": 6197,
+      "seen_val_images": 1328,
+      "seen_test_images": 1329,
+      "seen_test_sealed": true,
+      "zero_shot_used_for_development": false
+    },
+    "evaluation_data": {
+      "unseen_classes": 50,
+      "unseen_images": 2933,
+      "all_images_evaluated": true,
+      "selective_exclusion": false,
+      "labels_sealed": true
+    },
+    "visual_representation": {
+      "source": "../archive (2)/imgs_test_256x256.pth",
+      "resize": [
+        224,
+        224
+      ],
+      "resize_mode": "bicubic",
+      "center_crop": 224,
+      "normalization_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "normalization_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "dtype": "float32",
+      "batch_size": 32,
+      "threads": 6,
+      "augmentation": false,
+      "tta": false
+    },
+    "text_representation": {
+      "class_names": "underscores replaced by spaces",
+      "prompt_templates": [
+        "a photo of a {}.",
+        "a photo of a bird species, {}.",
+        "a close-up photo of a {}.",
+        "a photo of a {} in the wild.",
+        "a photograph of a {}.",
+        "a photo of a bird, a {}.",
+        "a {} in its natural habitat."
+      ],
+      "embedding": "mean of prompt embeddings, L2 normalized",
+      "prompt_selection_on_unseen": false,
+      "optional_captions": "10 per image, CLIP text encoder, mean, L2 normalized (ZS-1 only)"
+    },
+    "similarity": {
+      "metric": "cosine",
+      "logit_scale": 100,
+      "softmax_classes": 50,
+      "topk": [
+        1,
+        3,
+        5
+      ],
+      "save_all_50_scores": true
+    },
+    "ranking": {
+      "classes": 50,
+      "class_order": "sorted by species_id",
+      "mapping": "species_id -> target 0..49",
+      "frozen_before_inference": true
+    },
+    "metrics": [
+      "accuracy",
+      "precision_macro",
+      "recall_macro",
+      "f1_macro",
+      "precision_weighted",
+      "recall_weighted",
+      "f1_weighted",
+      "top3_accuracy",
+      "top5_accuracy",
+      "confusion_matrix_50x50",
+      "per_species_report",
+      "bootstrap_95_ci",
+      "ece_calibration",
+      "risk_coverage"
+    ],
+    "additional_analyses": [
+      "prompt ensemble ablation (pre-registered)",
+      "ViT-B/32 vs ViT-B/16 if approved",
+      "ZS-I vs ZS-T vs ZS-F on the same 50-class set",
+      "top confusion pairs",
+      "per-class accuracy vs support",
+      "calibration and risk-coverage",
+      "optional Seen 150-class zero-shot sanity check (separate protocol)",
+      "optional local text ablation (separate protocol)"
+    ],
+    "leakage_controls": [
+      "seal labels; hash predictions before scoring",
+      "no Unseen tuning of prompt/model/threshold",
+      "development on Seen train/val only; Seen test sealed",
+      "no data-dependent transform fit on Unseen",
+      "no Unseen caption prototypes; ZS-1 captions are inputs only",
+      "no Unseen image attributes",
+      "verify zero duplicates; 2933 unique hashes",
+      "no CUB-finetuned weights; document CLIP contamination",
+      "pre-register failure handling; no selective exclusion",
+      "pre-register primary metric; label secondary analyses",
+      "hash predictions/metrics/manifest; do not overwrite prior artifacts"
+    ],
+    "failure_handling": [
+      "stop if model download fails; do not substitute silently",
+      "pre-register image failure policy; report IDs/count",
+      "report classes with no predictions",
+      "save environment/versions/hashes",
+      "write run_manifest.json"
+    ]
+  },
+  "prior_models": {
+    "image_only": {
+      "class_space": 150,
+      "eval_set": "Seen internal test",
+      "n": 1329,
+      "accuracy": 0.4469525959367946,
+      "precision_macro": 0.489439690798824,
+      "recall_macro": 0.44800264550264546,
+      "f1_macro": 0.4440453319045088,
+      "f1_weighted": 0.4433687150089626,
+      "top3_accuracy": 0.6471030850263356,
+      "top5_accuracy": 0.7268623024830699
+    },
+    "text_only_e2": {
+      "class_space": 150,
+      "eval_set": "Seen internal test",
+      "n": 1329,
+      "accuracy": 0.6869826937547028,
+      "precision_macro": 0.6991697675962382,
+      "recall_macro": 0.6857142857142856,
+      "f1_macro": 0.6798411294488155,
+      "f1_weighted": 0.6807442731753977,
+      "top3_accuracy": 0.8600451467268623,
+      "top5_accuracy": 0.9036869826937547
+    },
+    "f2_seed44": {
+      "class_space": 150,
+      "eval_set": "Seen internal test",
+      "n": 1329,
+      "accuracy": 0.7148231753197893,
+      "precision_macro": 0.7287855015355015,
+      "recall_macro": 0.7135449735449735,
+      "f1_macro": 0.7070974461841335,
+      "precision_weighted": 0.7297413845664411,
+      "recall_weighted": 0.7148231753197893,
+      "f1_weighted": 0.708083213190524,
+      "top3_accuracy": 0.8863807373965388,
+      "top5_accuracy": 0.9194883370955605
+    },
+    "zero_shot_clip": {
+      "status": "not_run",
+      "class_space": 50,
+      "eval_set": "Unseen official",
+      "n": 2933,
+      "metrics": null
+    }
+  },
+  "comparability": {
+    "direct_comparison_allowed": false,
+    "reasons": [
+      "different class spaces (150 vs 50)",
+      "different evaluation images (Seen internal test vs Unseen official)",
+      "different supervision (closed-set supervised vs zero-shot)",
+      "different chance levels (0.67% vs 2.00%)"
+    ],
+    "valid_intra_protocol_comparisons": [
+      [
+        "Image-only",
+        "Text-only E2",
+        "F2"
+      ],
+      [
+        "ZS-I",
+        "ZS-T",
+        "ZS-F"
+      ]
+    ],
+    "forbidden": [
+      "F2 minus ZS-CLIP as a zero-shot gap",
+      "ranking models across class spaces",
+      "applying F2 to Unseen images"
+    ]
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "status": "OK",
+      "name": "zero-shot counts",
+      "detail": "50 classes, 2933 images, 29330 captions; 10 captions/image"
+    },
+    {
+      "id": "C02",
+      "status": "OK",
+      "name": "CSV labels",
+      "detail": "all rows label=-1; species_id is the true class"
+    },
+    {
+      "id": "C03",
+      "status": "OK",
+      "name": "metadata/CSV order",
+      "detail": "metadata.test_img_ids equals CSV IDs in order"
+    },
+    {
+      "id": "C04",
+      "status": "OK",
+      "name": "metadata/CSV classes",
+      "detail": "metadata.test_class_ids equals the 50 CSV species_id"
+    },
+    {
+      "id": "C05",
+      "status": "OK",
+      "name": "image uniqueness",
+      "detail": "2933 unique image_id and 2933 unique image_ref"
+    },
+    {
+      "id": "C06",
+      "status": "OK",
+      "name": "index files",
+      "detail": "zero_shot_image_ids.npy, zero_shot_image_rows.npy and zero_shot_caption_rows.npy match the CSVs"
+    },
+    {
+      "id": "C07",
+      "status": "OK",
+      "name": "captions",
+      "detail": "29330 rows, 10 per image, unique caption_id"
+    },
+    {
+      "id": "C08",
+      "status": "OK",
+      "name": "empty captions",
+      "detail": "0 empty after cleaning; 4.34% contain <UNKNOWN>"
+    },
+    {
+      "id": "C09",
+      "status": "OK",
+      "name": "tensor 128",
+      "detail": "[2933,3,128,128], uint8, min 0, max 255"
+    },
+    {
+      "id": "C10",
+      "status": "OK",
+      "name": "tensor 256",
+      "detail": "[2933,3,256,256], uint8, min 0, max 255"
+    },
+    {
+      "id": "C11",
+      "status": "OK",
+      "name": "256/128 alignment",
+      "detail": "mean MAE 2.867; median 2.252; p99 10.518; max 22.238; 41 images >10"
+    },
+    {
+      "id": "C12",
+      "status": "OK",
+      "name": "image quality",
+      "detail": "no near-blank images; min per-image std 0.048; finite pixel stats"
+    },
+    {
+      "id": "C13",
+      "status": "OK",
+      "name": "zero-shot duplicates",
+      "detail": "2933 distinct MD5 hashes"
+    },
+    {
+      "id": "C14",
+      "status": "OK",
+      "name": "zero-shot vs Seen duplicates",
+      "detail": "0 common hashes"
+    },
+    {
+      "id": "C15",
+      "status": "OK",
+      "name": "class overlap",
+      "detail": "0 species and 0 class names shared"
+    },
+    {
+      "id": "C16",
+      "status": "OK",
+      "name": "Seen reconciliation",
+      "detail": "8855 official, 8854 processed; 40339 removed; 40195 in Seen test; neither in zero-shot"
+    },
+    {
+      "id": "C17",
+      "status": "OK",
+      "name": "Phase 4 non-use",
+      "detail": "features manifest zero_shot_used=false; no zero-shot features cached"
+    },
+    {
+      "id": "C18",
+      "status": "OK",
+      "name": "head compatibility",
+      "detail": "F2/Image-only/E2 output 150 Seen classes; zero Unseen names; incompatible by design"
+    },
+    {
+      "id": "C19",
+      "status": "WARN",
+      "name": "TF-IDF class-name coverage",
+      "detail": "0/50 Unseen names with underscores; 34/50 with spaces; 1.26 features mean"
+    },
+    {
+      "id": "C20",
+      "status": "WARN",
+      "name": "GloVe class-name coverage",
+      "detail": "50% Unseen tokens OOV; 0/50 full names"
+    },
+    {
+      "id": "C21",
+      "status": "WARN",
+      "name": "CUB attributes",
+      "detail": "no local attribute files; attribute method not feasible without extra annotation"
+    },
+    {
+      "id": "C22",
+      "status": "WARN",
+      "name": "CLIP availability",
+      "detail": "no local CLIP weights; transformers/open_clip/clip/timm missing"
+    },
+    {
+      "id": "C23",
+      "status": "WARN",
+      "name": "captions and leakage",
+      "detail": "18.6% exact overlap with Seen train; 2 Unseen full names appear"
+    },
+    {
+      "id": "C24",
+      "status": "INFO",
+      "name": "hardware",
+      "detail": "CPU 6C/12T, 14.88 GB RAM, 51.3 GB free disk, no CUDA; random CLIP benchmark 0.076-0.088 s/image"
+    },
+    {
+      "id": "C25",
+      "status": "OK",
+      "name": "protected artifacts",
+      "detail": "F2, selection, Image-only, Text-only, Test metrics and error report hashes match recorded values"
+    },
+    {
+      "id": "C26",
+      "status": "OK",
+      "name": "audit actions",
+      "detail": "no training, no project-data inference, no downloads, no Phase 1-4 artifact modification"
+    }
+  ],
+  "check_summary": {
+    "total": 26,
+    "ok": 20,
+    "warn": 5,
+    "info": 1,
+    "fail": 0
+  },
+  "warnings": [
+    "TF-IDF cannot represent Unseen class names (0/50 with underscores; 34/50 with spaces; 1.26 features mean).",
+    "GloVe 50-d has 50% Unseen token OOV and 0/50 full names.",
+    "CUB attribute annotations are absent locally; the attribute method is not feasible without an approved download.",
+    "CLIP packages and weights are absent locally; an approved install/download is required.",
+    "18.6% of zero-shot captions exactly overlap Seen train captions; 2 Unseen full names appear in captions."
+  ],
+  "integrity": {
+    "existing_artifacts_modified": false,
+    "protected_artifacts": {
+      "f2_seed44": {
+        "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+        "expected": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+        "match": true
+      },
+      "selection_json": {
+        "sha256": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568",
+        "expected": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568",
+        "match": true
+      },
+      "image_only_best": {
+        "sha256": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+        "expected": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+        "match": true
+      },
+      "text_only_best": {
+        "sha256": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "expected": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "match": true
+      },
+      "final_test_metrics": {
+        "sha256": "c8047ade39d668d2acd9263675f9c78deae48969e3371431ec4f94f2c1e87d1e",
+        "expected": "c8047ade39d668d2acd9263675f9c78deae48969e3371431ec4f94f2c1e87d1e",
+        "match": true
+      },
+      "error_analysis_report": {
+        "sha256": "9119d63b6d2c98aad90c65ce027040cb2c0ba73a82db5ee0ddd9f847b31d3d06",
+        "expected": "9119d63b6d2c98aad90c65ce027040cb2c0ba73a82db5ee0ddd9f847b31d3d06",
+        "match": true
+      }
+    }
+  },
+  "next_steps": [
+    "User validates this audit and the CLIP recommendation.",
+    "User explicitly approves installing open_clip_torch or transformers and downloading ~350 MB CLIP weights.",
+    "Create sealed evaluation package: class_order.csv, labels_sealed.csv, protocol.json, hashes.",
+    "Implement read-only scripts/evaluate_zero_shot_clip.py with guards: refuse overwrite, refuse early label access, verify hashes.",
+    "Smoke test on 20-50 images; verify shapes, scores, mapping, top-k.",
+    "Optional Seen-validation sanity/prompt selection; freeze prompts/model; no Unseen selection.",
+    "Run ZS-0 on 2933 images; write and hash predictions before reading sealed labels.",
+    "Score: metrics, confusion matrix, per-species report, bootstrap CI, calibration, figures.",
+    "Optional ZS-1, prompt ablation, ViT-B/16, local text ablation; separate runs/manifests.",
+    "Write final zero-shot report and manifest; stop; do not modify Phase 1-4 artifacts."
+  ],
+  "artifacts": {
+    "directory": "data/reports/07_zero_shot",
+    "report": {
+      "path": "data/reports/07_zero_shot/zero_shot_audit_report.md",
+      "bytes": 51716,
+      "sha256": "9f728afdecfab4fd553cf452daa37c5a5059791b1a780190ccaf40355bdc2fc4"
+    },
+    "manifest": {
+      "path": "data/reports/07_zero_shot/audit_manifest.json"
+    }
+  },
+  "notes": [
+    "Audit only; no training, no project-data inference, no downloads, no Phase 1-4 modifications.",
+    "Zero-shot labels were inspected only for integrity/counts; they were not used to choose or tune a method.",
+    "The 256x256 tensor is recommended for CLIP because it avoids 128->224 upsampling.",
+    "CLIP pretraining contamination is the main residual risk and cannot be eliminated.",
+    "Implementation is blocked pending explicit user validation.",
+    "Optional Seen-validation 256 tensor available at ../archive (2)/imgs_train_val_256x256.pth (1.74 GB); not required for ZS-0."
+  ]
+}

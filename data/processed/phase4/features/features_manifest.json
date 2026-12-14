@@ -1,0 +1,197 @@
+{
+  "phase": 4,
+  "created_at": "2026-12-06 21:14:35",
+  "duration_s": 24.51,
+  "peak_rss_mb": 975.4,
+  "policy": {
+    "splits_read": [
+      "train",
+      "val"
+    ],
+    "test_sealed": true,
+    "zero_shot_used": false,
+    "augmentation": false
+  },
+  "checkpoints": {
+    "image_only": {
+      "path": "models\\phase3\\image_only\\best.pt",
+      "sha256": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+      "val_f1_macro": 0.4441085742719668
+    },
+    "text_only_e2": {
+      "path": "models\\phase3\\text_only\\best.pt",
+      "sha256": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+      "val_f1_macro": 0.6941200494868148
+    }
+  },
+  "transform": {
+    "image_size": 128,
+    "input_layout": "NCHW",
+    "input_dtype": "uint8",
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "train": [
+      "ToPILImage",
+      "RandomResizedCrop(scale=(0.75, 1.0), ratio=(0.9, 1.1))",
+      "RandomHorizontalFlip(p=0.5)",
+      "ColorJitter(brightness=0.2, contrast=0.2, saturation=0.2, hue=0.02)",
+      "ToTensor",
+      "Normalize"
+    ],
+    "val_test": [
+      "ToPILImage",
+      "Resize((image_size, image_size))",
+      "ToTensor",
+      "Normalize"
+    ],
+    "augmentation_on_val_test": false
+  },
+  "batch_sizes": {
+    "image_eval": 32,
+    "text_eval": 64
+  },
+  "splits": {
+    "train": {
+      "n_images": 6197,
+      "n_classes": 150
+    },
+    "val": {
+      "n_images": 1328,
+      "n_classes": 150
+    }
+  },
+  "features": {
+    "train/image_v512": {
+      "path": "data\\processed\\phase4\\features\\train_image_v512.npy",
+      "shape": [
+        6197,
+        512
+      ],
+      "dtype": "float32",
+      "sha256": "98619aa6f9f93e700fc6b75207b415c219688c46cc93d55b6597eebbad489f5b"
+    },
+    "train/image_v576": {
+      "path": "data\\processed\\phase4\\features\\train_image_v576.npy",
+      "shape": [
+        6197,
+        576
+      ],
+      "dtype": "float32",
+      "sha256": "de842e32a840dd91ca084ac0668bfcefda7530b866ac8465b42663e122bb8d0d"
+    },
+    "train/image_logits": {
+      "path": "data\\processed\\phase4\\features\\train_image_logits.npy",
+      "shape": [
+        6197,
+        150
+      ],
+      "dtype": "float32",
+      "sha256": "986cc5d680862e513c3da595cdf67df45be23c7f6abc8491fc9d841c5546b393"
+    },
+    "train/text_h256": {
+      "path": "data\\processed\\phase4\\features\\train_text_h256.npy",
+      "shape": [
+        6197,
+        256
+      ],
+      "dtype": "float32",
+      "sha256": "f51aa2c6480857fe707b96bf35a6da38f39074c1fa924b41a764b1ec8ea450e3"
+    },
+    "train/text_logits": {
+      "path": "data\\processed\\phase4\\features\\train_text_logits.npy",
+      "shape": [
+        6197,
+        150
+      ],
+      "dtype": "float32",
+      "sha256": "c42d7b602c82c7d7cbee47749acb9238a1107c60ee515c4d3577f36e063307da"
+    },
+    "train/ids": {
+      "path": "data\\processed\\phase4\\features\\train_ids.npy",
+      "shape": [
+        6197
+      ],
+      "dtype": "int64",
+      "sha256": "fa50f228aab267425dbd48b26145b2e404dda8d780090d60801c1277576176e0"
+    },
+    "train/labels": {
+      "path": "data\\processed\\phase4\\features\\train_labels.npy",
+      "shape": [
+        6197
+      ],
+      "dtype": "int64",
+      "sha256": "d3119e53f61641229c6ac2d8870c65e5ad11eb6dd6b0f35a74de522489f9a0ce"
+    },
+    "val/image_v512": {
+      "path": "data\\processed\\phase4\\features\\val_image_v512.npy",
+      "shape": [
+        1328,
+        512
+      ],
+      "dtype": "float32",
+      "sha256": "c6ec87d3334425d53c9aa7f49a6dd0336da0eb7d2f0ea0d41d1ca1378731c162"
+    },
+    "val/image_v576": {
+      "path": "data\\processed\\phase4\\features\\val_image_v576.npy",
+      "shape": [
+        1328,
+        576
+      ],
+      "dtype": "float32",
+      "sha256": "a31845a31daf9e450ab41b110be92d39bcf336e2ea74723b52dd308e830f542d"
+    },
+    "val/image_logits": {
+      "path": "data\\processed\\phase4\\features\\val_image_logits.npy",
+      "shape": [
+        1328,
+        150
+      ],
+      "dtype": "float32",
+      "sha256": "60518f21ebf68f5058f99cdbca5d1b14e44a8921239d4b2f7d6b18715937d2aa"
+    },
+    "val/text_h256": {
+      "path": "data\\processed\\phase4\\features\\val_text_h256.npy",
+      "shape": [
+        1328,
+        256
+      ],
+      "dtype": "float32",
+      "sha256": "e2014bae2f3a1f72a8b54c6688096933ef32b2c906e480c8dc973d38a50b3f17"
+    },
+    "val/text_logits": {
+      "path": "data\\processed\\phase4\\features\\val_text_logits.npy",
+      "shape": [
+        1328,
+        150
+      ],
+      "dtype": "float32",
+      "sha256": "036a9206fc1f1e4d81757a6fcfe92497c83b7505105dcf6b4f1e09607f186ac6"
+    },
+    "val/ids": {
+      "path": "data\\processed\\phase4\\features\\val_ids.npy",
+      "shape": [
+        1328
+      ],
+      "dtype": "int64",
+      "sha256": "9fd3a5707b5ba3bb0fa8532c1c2d5b5b81f7a15355c1b9f38439ca79323393b9"
+    },
+    "val/labels": {
+      "path": "data\\processed\\phase4\\features\\val_labels.npy",
+      "shape": [
+        1328
+      ],
+      "dtype": "int64",
+      "sha256": "658aa53caec9acc93b0d54b5d659551a70c952ea7181c987a1f60c1ab6f47660"
+    }
+  }
+}

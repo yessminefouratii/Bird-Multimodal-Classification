@@ -1,0 +1,371 @@
+{
+  "phase": "phase5_zero_shot",
+  "created_at_utc": "2026-12-08T16:42:06Z",
+  "objective": "Reconnaître les 50 espèces CUB Unseen par CLIP ViT-B/32 zero-shot, sans entraînement sur ces classes.",
+  "dataset": {
+    "name": "CUB-200-2011",
+    "split": "zero_shot",
+    "n_images": 2933,
+    "n_classes": 50,
+    "n_captions": 29330,
+    "captions_used_for_prompts": false,
+    "labels_used_before_freeze": false,
+    "image_source": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_256x256.pth",
+    "image_source_sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+    "low_resolution_tensor": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_128x128.pth",
+    "input_tables": {
+      "zero_shot_images": {
+        "path": "data/processed/splits/zero_shot_images.csv",
+        "size_bytes": 359177,
+        "mtime_utc": "2026-12-05T18:15:15Z",
+        "sha256": "dd591c49f960770565dc98a862967d192e585e37bb11d353994a4b5787c37e5b"
+      },
+      "zero_shot_captions": {
+        "path": "data/processed/splits/zero_shot_captions.csv",
+        "size_bytes": 8557691,
+        "mtime_utc": "2026-12-05T18:15:15Z",
+        "sha256": "e3df44de2fa9bde49a3166369f5279e4d717b982e6a727b0d13e39e481025761"
+      },
+      "dataset_images": {
+        "path": "data/processed/dataset_images.csv",
+        "size_bytes": 1493104,
+        "mtime_utc": "2026-12-05T18:15:10Z",
+        "sha256": "3817efa2236e53666d35eea14e4a42befa2603ceef9239e66b4c1e044c8f12e6"
+      },
+      "dataset_captions": {
+        "path": "data/processed/dataset_captions.csv",
+        "size_bytes": 34011907,
+        "mtime_utc": "2026-12-05T18:15:12Z",
+        "sha256": "8a63443dbc88c02a5cab6137fd675faec39c551bddaa735e0ca67dc8bdeb3ce2"
+      }
+    }
+  },
+  "model": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "architecture": "CLIP ViT-B/32",
+    "vision_hidden_size": 768,
+    "vision_patch_size": 32,
+    "vision_image_size": 224,
+    "text_hidden_size": 512,
+    "projection_dim": 512,
+    "n_parameters": 151277313,
+    "logit_scale": 100.00000762939453,
+    "eval_mode": true,
+    "requires_grad": false,
+    "fine_tuned": false,
+    "provenance": {
+      "model_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "snapshot_path": "C:\\Users\\21624\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "weights": [
+        {
+          "name": "pytorch_model.bin",
+          "size_bytes": 605247071,
+          "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+          "path": "C:\\Users\\21624\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268\\pytorch_model.bin"
+        }
+      ],
+      "source": "Hugging Face Hub (official OpenAI CLIP checkpoint mirror)",
+      "downloaded_at_utc": "2026-12-08T16:19:30Z"
+    }
+  },
+  "preprocessing": {
+    "source": "CLIPProcessor officiel openai/clip-vit-base-patch32",
+    "resize_shortest_edge": 224,
+    "center_crop": [
+      224,
+      224
+    ],
+    "resample": "bicubic (processor officiel)",
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "input_tensor": "imgs_test_256x256.pth (RGB uint8)"
+  },
+  "prompts": {
+    "definition": "50 noms officiels d'espèces ; underscores remplacés par des espaces ; 7 templates figés avant évaluation.",
+    "templates": [
+      "a photo of a {class_name}.",
+      "a photo of the bird species {class_name}.",
+      "a bird called {class_name}.",
+      "a wildlife photograph of a {class_name}.",
+      "a close-up photo of a {class_name}.",
+      "a {class_name} perched on a branch.",
+      "a natural photograph of a {class_name}."
+    ],
+    "zs1": {
+      "definition": "Un seul prompt par espèce.",
+      "template_index": 0,
+      "template": "a photo of a {class_name}."
+    },
+    "zs2": {
+      "definition": "Moyenne des 7 embeddings de templates L2-normalisés, puis normalisation L2.",
+      "templates": [
+        "a photo of a {class_name}.",
+        "a photo of the bird species {class_name}.",
+        "a bird called {class_name}.",
+        "a wildlife photograph of a {class_name}.",
+        "a close-up photo of a {class_name}.",
+        "a {class_name} perched on a branch.",
+        "a natural photograph of a {class_name}."
+      ]
+    },
+    "captions_used": false,
+    "labels_used": false,
+    "selection_rule": "Aucune sélection entre ZS-1 et ZS-2 sur les labels Unseen ; les deux résultats sont rapportés séparément.",
+    "artifacts": {
+      "classes": {
+        "path": "data/phase5_zero_shot/cache/unseen_classes.csv",
+        "size_bytes": 2138,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "62250c5357aad4823b6e2a8b445a8d100e08dc25110bd8737d040fd5395af872"
+      },
+      "prompts": {
+        "path": "data/phase5_zero_shot/cache/unseen_prompts.csv",
+        "size_bytes": 23362,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "5031535d0849d50373bc59cb7a393c83e23f136691f60533f806402ba358e768"
+      },
+      "zs1": {
+        "path": "data/phase5_zero_shot/cache/clip_text_zs1.npy",
+        "size_bytes": 102528,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "ab8bdd35b848dd80ab6559d7d6fcd64a41c7cf95b3d515b394a2dfa27ee8bd1b"
+      },
+      "zs2": {
+        "path": "data/phase5_zero_shot/cache/clip_text_zs2.npy",
+        "size_bytes": 102528,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "47d09b5bb5532331c37ce78763c8ef80603acb47c28a62691cc304ae78628e2e"
+      },
+      "all7": {
+        "path": "data/phase5_zero_shot/cache/clip_text_all7_normalized.npy",
+        "size_bytes": 716928,
+        "mtime_utc": "2026-12-08T16:19:41Z",
+        "sha256": "ecb37b23fb6f5f7390a8f3fb427f705504b019a445d4ca8787912c6c152f0b66"
+      }
+    }
+  },
+  "classification": {
+    "score": "cosine similarity",
+    "score_matrix_shape": [
+      2933,
+      50
+    ],
+    "softmax_applied": false,
+    "softmax_temperature": null,
+    "calibrated_probabilities": false,
+    "topk": [
+      1,
+      3,
+      5
+    ],
+    "prediction_space": "50 classes Unseen uniquement",
+    "label_free_predictions_frozen_before_labels": true,
+    "predictions_freeze_sha256": "cb7b2f0a167b86abe92ad6f83f15c917a92e8609e5fda599230276bf9b88aef5",
+    "labels_sha256": "3ee2a3d91dd6efa5487d65c8bcdfdaa039ae35237e0b7dd1417450d32c991944"
+  },
+  "inference": {
+    "device": "cpu",
+    "batch_size": 32,
+    "chunk_size": 256,
+    "seed": 42,
+    "torch_inference_mode": true,
+    "softmax_temperature": null,
+    "score": "cosine similarity",
+    "calibrated_probabilities": false,
+    "elapsed_seconds": 190.58,
+    "seconds_per_image": 0.065,
+    "peak_memory_mb": 1457.2,
+    "peak_memory_method": "psutil.Process().memory_info().peak_wset (Windows peak working set)",
+    "peak_memory_scope": "Control pass: model load + 4 batches of 32 images with the same preprocessing. Representative of the full extraction because the pipeline processes 32-image batches and releases activations between batches; not the original process peak.",
+    "memory_control": {
+      "path": "data/phase5_zero_shot/cache/memory_measurement.json",
+      "n_images": 128,
+      "embedding_max_abs_diff_vs_cache": 0.0,
+      "embedding_min_cosine_vs_cache": 0.9999997615814209,
+      "top1_agreement_with_frozen_zs2": 1.0,
+      "score_max_abs_diff_vs_frozen_zs2": 2.682209014892578e-07
+    },
+    "embedding_shape": [
+      2933,
+      512
+    ]
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_cuda_available": false,
+    "transformers": "5.27.0",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "reproducibility": {
+    "seed": 42,
+    "model_id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    "code_files": [
+      {
+        "path": "scripts/phase5_zero_shot/audit_unseen.py",
+        "size_bytes": 18835,
+        "mtime_utc": "2026-12-08T16:15:30Z",
+        "sha256": "f65fc78fe2d0c035b107a2f35b13534cb34a54be5b4a3ebc12f72e379d05257f"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/baseline_hashes.py",
+        "size_bytes": 3242,
+        "mtime_utc": "2026-12-08T16:12:01Z",
+        "sha256": "bfaabef98897b1e63d30cb97e600458473619f4aec9023d65bcf8c880e598abe"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/bootstrap_ci.py",
+        "size_bytes": 3430,
+        "mtime_utc": "2026-12-08T16:33:56Z",
+        "sha256": "fabd985c203eadb7eb542fc63dea66abb91ef130f267d98dbeb1af3e851c9aa6"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/classify.py",
+        "size_bytes": 5647,
+        "mtime_utc": "2026-12-08T16:24:27Z",
+        "sha256": "1694ddf5305a7afe60fe22a214babc2829b2664604ecab8c2d47b2984ef83209"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/clip_model.py",
+        "size_bytes": 10269,
+        "mtime_utc": "2026-12-08T16:19:10Z",
+        "sha256": "ac6f3f96bad17428906ba642e4fd36e274ef25bf55fc7d4291f8579708b134d7"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/common.py",
+        "size_bytes": 5627,
+        "mtime_utc": "2026-12-08T16:12:01Z",
+        "sha256": "b758cca8b156c8444e5796e5b2cb243d3de21a776bf9f885e7e3dac3737909cf"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/encode_images.py",
+        "size_bytes": 9034,
+        "mtime_utc": "2026-12-08T16:20:29Z",
+        "sha256": "c8f6b1e3680af7b5fee30375b04c1bef52b4b5085ef9cf899be639ed480423b6"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/evaluate.py",
+        "size_bytes": 13089,
+        "mtime_utc": "2026-12-08T16:26:37Z",
+        "sha256": "c4892ff42ac5dcb46bf2b70dde37728ecf822f92f12ab876e03a7d88c982e2bd"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/figures.py",
+        "size_bytes": 19020,
+        "mtime_utc": "2026-12-08T16:31:59Z",
+        "sha256": "395b5c6ac2f174762866dc379e646a8a9b68ef18d49bc70787d68d4eb8b4a5ec"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_checks.py",
+        "size_bytes": 25116,
+        "mtime_utc": "2026-12-08T16:42:02Z",
+        "sha256": "64e57b1c6f7ab39d268de9e3101d52fec56471973ca812835fb61c82c4b71dcd"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_config.py",
+        "size_bytes": 6626,
+        "mtime_utc": "2026-12-08T16:41:43Z",
+        "sha256": "b7f7446739ee74f065e0798c61bcedd5698d0f018851928c26aef810cbee24ea"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/make_manifest.py",
+        "size_bytes": 6045,
+        "mtime_utc": "2026-12-08T16:41:48Z",
+        "sha256": "9ca6f2efa9efc269b8a9a1ebdd7498c4eafd18f6f6d9feed3557f61e630ee92e"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/measure_memory.py",
+        "size_bytes": 4389,
+        "mtime_utc": "2026-12-08T16:40:59Z",
+        "sha256": "812eee308cf945c791ba718dcd912f801eead017f36aa34d1e38bc383242707f"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/metrics.py",
+        "size_bytes": 5483,
+        "mtime_utc": "2026-12-08T16:25:28Z",
+        "sha256": "a3d5e5ed5410f9a6667da5cc2a0038097401ee15d97b863424fbc65b3cba947a"
+      },
+      {
+        "path": "scripts/phase5_zero_shot/seal_labels.py",
+        "size_bytes": 2674,
+        "mtime_utc": "2026-12-08T16:25:01Z",
+        "sha256": "701a0012d00726d7201f20e1783ad318eae8c6b1df871b17a8b8660ef2486b3f"
+      }
+    ],
+    "config_file": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\07_zero_shot\\zero_shot_config.json",
+    "manifest_file": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\07_zero_shot\\zero_shot_manifest.json",
+    "checks_file": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\07_zero_shot\\zero_shot_checks.json"
+  },
+  "evaluation": {
+    "n_images": 2933,
+    "n_classes": 50,
+    "bootstrap": {
+      "zs1": {
+        "accuracy": {
+          "mean": 0.6889120354585748,
+          "std": 0.008560739166862771,
+          "low_95": 0.6713262870780771,
+          "high_95": 0.7051056938288441
+        },
+        "f1_macro": {
+          "mean": 0.6697057413085518,
+          "std": 0.007036168143233943,
+          "low_95": 0.6558109735852686,
+          "high_95": 0.6832461815211793
+        }
+      },
+      "zs2": {
+        "accuracy": {
+          "mean": 0.6911742243436754,
+          "std": 0.008703750414684713,
+          "low_95": 0.67336345039209,
+          "high_95": 0.7081571769519264
+        },
+        "f1_macro": {
+          "mean": 0.6729784177790338,
+          "std": 0.007191047738849837,
+          "low_95": 0.6592268207602822,
+          "high_95": 0.6877125914613765
+        }
+      },
+      "delta_zs2_minus_zs1": {
+        "accuracy": {
+          "mean": 0.002262188885100578,
+          "std": 0.003688589464599317,
+          "low_95": -0.005114217524718745,
+          "high_95": 0.00920559154449374
+        },
+        "f1_macro": {
+          "mean": 0.0032726764704819394,
+          "std": 0.0039037625640617676,
+          "low_95": -0.004293400550938483,
+          "high_95": 0.010864995095347354
+        }
+      }
+    },
+    "note": "Le bootstrap est descriptif et n'a pas servi à sélectionner une configuration."
+  },
+  "limitations": [
+    "CLIP a été pré-entraîné sur des données web externes : une contamination par pré-entraînement ne peut pas être exclue.",
+    "Les images disponibles sont des tenseurs carrés 256×256 déjà ré-échantillonnés ; le ratio d'aspect original a pu être modifié.",
+    "Le prétraitement CLIP redimensionne puis recadre en 224×224, ce qui peut retirer des bords.",
+    "Les résultats dépendent des templates ; ZS-1 et ZS-2 diffèrent légèrement mais l'écart n'est pas significatif au bootstrap.",
+    "Les scores sont des similarités cosinus brutes, non calibrées ; ils ne sont pas des probabilités.",
+    "Aucun fine-tuning, aucune adaptation de prompt et aucune utilisation des captions Unseen n'ont été réalisés."
+  ]
+}

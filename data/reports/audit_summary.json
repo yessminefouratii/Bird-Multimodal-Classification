@@ -1,0 +1,834 @@
+{
+  "generated_at": "2026-12-05T17:24:34+00:00",
+  "dataset_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)",
+  "files": [
+    {
+      "nom": "metadata.pth",
+      "taille_mb": 5.53,
+      "type": "pth",
+      "role": "Métadonnées : identifiants, classes, splits, vocabulaire, 10 captions/image"
+    },
+    {
+      "nom": "glove_relevant_embeddings.pth",
+      "taille_mb": 0.35,
+      "type": "pth",
+      "role": "Embeddings GloVe 50d alignés sur les 1 750 entrées du vocabulaire"
+    },
+    {
+      "nom": "cub_200_2011_all_caps.txt",
+      "taille_mb": 0.63,
+      "type": "txt",
+      "role": "11 788 lignes tokenisées (20 tokens, 1 caption/image, tronquée)"
+    },
+    {
+      "nom": "imgs_64x64.pth",
+      "taille_mb": 144.85,
+      "type": "pth",
+      "role": "Toutes les images 64x64 (11 788)"
+    },
+    {
+      "nom": "imgs_128x128.pth",
+      "taille_mb": 579.4,
+      "type": "pth",
+      "role": "Toutes les images 128x128 (11 788)"
+    },
+    {
+      "nom": "imgs_train_val_64x64.pth",
+      "taille_mb": 108.81,
+      "type": "pth",
+      "role": "Images train_val 64x64 (8 855)"
+    },
+    {
+      "nom": "imgs_train_val_128x128.pth",
+      "taille_mb": 435.24,
+      "type": "pth",
+      "role": "Images train_val 128x128 (8 855)"
+    },
+    {
+      "nom": "imgs_train_val_256x256.pth",
+      "taille_mb": 1740.96,
+      "type": "pth",
+      "role": "Images train_val 256x256 (8 855)"
+    },
+    {
+      "nom": "imgs_test_64x64.pth",
+      "taille_mb": 36.04,
+      "type": "pth",
+      "role": "Images test 64x64 (2 933)"
+    },
+    {
+      "nom": "imgs_test_128x128.pth",
+      "taille_mb": 144.16,
+      "type": "pth",
+      "role": "Images test 128x128 (2 933)"
+    },
+    {
+      "nom": "imgs_test_256x256.pth",
+      "taille_mb": 576.65,
+      "type": "pth",
+      "role": "Images test 256x256 (2 933)"
+    },
+    {
+      "nom": "cub_200_2011_64x64_for_fid_10k/",
+      "taille_mb": 83.45,
+      "type": "dossier PNG",
+      "role": "10000 images 64x64 non étiquetées (probable référence FID)"
+    }
+  ],
+  "metadata": {
+    "num_imgs": 11788,
+    "num_classes": 200,
+    "num_captions_per_image": 10,
+    "num_words": 1750,
+    "img_ids_count": 11788,
+    "img_ids_unique": 11788,
+    "img_ids_min": 18,
+    "img_ids_max": 797545,
+    "class_names_unique": 200,
+    "class_mapping_covers_images": true,
+    "all_class_ids_known": true,
+    "splits": {
+      "train_val": {
+        "n_images": 8855,
+        "n_classes": 150,
+        "class_ids": [
+          1,
+          2,
+          4,
+          6,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          31,
+          38,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          49,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          66,
+          67,
+          68,
+          69,
+          70,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          79,
+          80,
+          81,
+          84,
+          86,
+          87,
+          88,
+          89,
+          91,
+          92,
+          93,
+          96,
+          98,
+          99,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          112,
+          114,
+          115,
+          116,
+          117,
+          119,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          133,
+          135,
+          136,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          163,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          180,
+          181,
+          183,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          197,
+          198,
+          199
+        ]
+      },
+      "test": {
+        "n_images": 2933,
+        "n_classes": 50,
+        "class_ids": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          13,
+          22,
+          28,
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          42,
+          48,
+          50,
+          52,
+          65,
+          71,
+          78,
+          82,
+          83,
+          85,
+          90,
+          94,
+          95,
+          97,
+          100,
+          101,
+          102,
+          111,
+          113,
+          118,
+          120,
+          129,
+          134,
+          137,
+          146,
+          155,
+          162,
+          164,
+          165,
+          179,
+          182,
+          184,
+          185,
+          186,
+          196
+        ]
+      }
+    },
+    "split_overlap_images": 0,
+    "split_union_equals_all": true,
+    "split_class_overlap": 0,
+    "class_counts": {
+      "train_val": {
+        "min": 44,
+        "max": 60,
+        "mean": 59.03,
+        "median": 60,
+        "ratio_max_min": 1.36
+      },
+      "test": {
+        "min": 41,
+        "max": 60,
+        "mean": 58.66,
+        "median": 60
+      }
+    },
+    "captions_coverage": {
+      "images_with_captions": 11788,
+      "images_without_captions": 0,
+      "images_with_wrong_caption_count": 0,
+      "total_captions": 117880
+    },
+    "examples": [
+      {
+        "img_id": 17057,
+        "class_id": 16,
+        "class_name": "Cardinal",
+        "captions": [
+          "a small red and black bird with a relatively small head and a large beak .",
+          "a bird with black all around the bill and down the throat and along the breast , offset by a red belly and nape ."
+        ]
+      },
+      {
+        "img_id": 31876,
+        "class_id": 46,
+        "class_name": "American_Goldfinch",
+        "captions": [
+          "a small bright yellow bird with a black crown and wings .",
+          "this bright yellow bird has a black hood and wing tips and a black and white tail ."
+        ]
+      },
+      {
+        "img_id": 61463,
+        "class_id": 72,
+        "class_name": "Blue_Jay",
+        "captions": [
+          "the bird is blue with a white belly and black markings on the face .",
+          "the bird has a black eyering and a blue bill that is short ."
+        ]
+      },
+      {
+        "img_id": 137602,
+        "class_id": 138,
+        "class_name": "Scarlet_Tanager",
+        "captions": [
+          "this bird is red breasted and is red in color from head to rump with black wings and a black tail .",
+          "this unique bird has a red head , breast and back , black wings and tail , and a yellow beak ."
+        ]
+      }
+    ]
+  },
+  "captions": {
+    "total_captions": 117880,
+    "total_tokens": 2006693,
+    "length_min": 1,
+    "length_max": 86,
+    "length_mean": 17.02,
+    "length_median": 15.0,
+    "length_p90": 24.0,
+    "length_p95": 28.0,
+    "length_p99": 36.0,
+    "n_captions_over_20": 24208,
+    "pct_captions_over_20": 20.54,
+    "unknown_tokens": 5961,
+    "unknown_rate_pct": 0.3,
+    "pad_tokens_in_metadata": 0,
+    "unique_captions_per_image": {
+      "min": 7,
+      "max": 10,
+      "mean": 9.89,
+      "distribution": {
+        "7": 4,
+        "8": 115,
+        "9": 1064,
+        "10": 10605
+      }
+    },
+    "unique_captions_total": 96713,
+    "captions_shared_by_images": 3258,
+    "captions_shared_by_classes": 2762,
+    "captions_shared_across_splits": 1544,
+    "top_captions": [
+      {
+        "texte": "this bird has wings that are brown and has a white belly",
+        "occurrences": 970,
+        "nb_classes": 108
+      },
+      {
+        "texte": "this bird has wings that are black and has a white belly",
+        "occurrences": 716,
+        "nb_classes": 119
+      },
+      {
+        "texte": "this bird has a speckled belly and breast with a short pointy bill .",
+        "occurrences": 579,
+        "nb_classes": 124
+      },
+      {
+        "texte": "this bird has wings that are grey and has a white belly",
+        "occurrences": 434,
+        "nb_classes": 90
+      },
+      {
+        "texte": "this bird is brown with white and has a very short beak .",
+        "occurrences": 417,
+        "nb_classes": 80
+      },
+      {
+        "texte": "this bird has wings that are black and has a yellow belly",
+        "occurrences": 363,
+        "nb_classes": 63
+      },
+      {
+        "texte": "this bird is black with white and has a long , pointy beak .",
+        "occurrences": 310,
+        "nb_classes": 73
+      },
+      {
+        "texte": "this bird is brown with white and has a long , pointy beak .",
+        "occurrences": 306,
+        "nb_classes": 75
+      },
+      {
+        "texte": "this bird has wings that are grey and has a yellow belly",
+        "occurrences": 218,
+        "nb_classes": 41
+      },
+      {
+        "texte": "this bird has wings that are black and has a thick bill",
+        "occurrences": 200,
+        "nb_classes": 19
+      }
+    ]
+  },
+  "text_file": {
+    "nb_lignes": 11788,
+    "tokens_par_ligne": {
+      "20": 11788
+    },
+    "valeur_token_max": 1749,
+    "exact_match": 9410,
+    "truncated_prefix_match": 2378,
+    "unexplained": 0,
+    "association_rate_pct": 100.0,
+    "truncation_rate_pct": 20.17,
+    "caption_index_distribution": {
+      "0": 1192,
+      "1": 1206,
+      "2": 1177,
+      "3": 1154,
+      "4": 1129,
+      "5": 1220,
+      "6": 1257,
+      "7": 1174,
+      "8": 1080,
+      "9": 1199
+    },
+    "truncation_examples": [
+      {
+        "position": 8,
+        "img_id": 212,
+        "ligne_decodee": "the bird has a long dull beak , the head around near the beak is white and the rest of",
+        "caption_complete": "the bird has a long dull beak , the head around near the beak is white and the rest of the bird is dark grey ."
+      },
+      {
+        "position": 10,
+        "img_id": 426,
+        "ligne_decodee": "the bird has a rustic appearance due to its variegated shades of brown throughout its exterior , it also has",
+        "caption_complete": "the bird has a rustic appearance due to its variegated shades of brown throughout its exterior , it also has a beak that <UNKNOWN> down at the tip"
+      },
+      {
+        "position": 19,
+        "img_id": 543,
+        "ligne_decodee": "this bird 's tarsi and feet have <UNKNOWN> into the <UNKNOWN> of it 's white body , which contrasts to",
+        "caption_complete": "this bird 's tarsi and feet have <UNKNOWN> into the <UNKNOWN> of it 's white body , which contrasts to its long , narrow , angled black wings ."
+      }
+    ],
+    "unexplained_examples": []
+  },
+  "images": {
+    "tensors": {
+      "imgs_64x64.pth": {
+        "shape": [
+          11788,
+          3,
+          64,
+          64
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 120.47,
+        "n_echantillon": 1000
+      },
+      "imgs_train_val_64x64.pth": {
+        "shape": [
+          8855,
+          3,
+          64,
+          64
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 121.1,
+        "n_echantillon": 1000
+      },
+      "imgs_test_64x64.pth": {
+        "shape": [
+          2933,
+          3,
+          64,
+          64
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 123.22,
+        "n_echantillon": 1000
+      },
+      "imgs_128x128.pth": {
+        "shape": [
+          11788,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 120.45,
+        "n_echantillon": 1000
+      },
+      "imgs_train_val_128x128.pth": {
+        "shape": [
+          8855,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 121.08,
+        "n_echantillon": 1000
+      },
+      "imgs_test_128x128.pth": {
+        "shape": [
+          2933,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 123.2,
+        "n_echantillon": 1000
+      },
+      "imgs_train_val_256x256.pth": {
+        "shape": [
+          8855,
+          3,
+          256,
+          256
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 121.07,
+        "n_echantillon": 1000
+      },
+      "imgs_test_256x256.pth": {
+        "shape": [
+          2933,
+          3,
+          256,
+          256
+        ],
+        "dtype": "torch.uint8",
+        "min": 0,
+        "max": 255,
+        "mean_echantillon": 123.19,
+        "n_echantillon": 1000
+      }
+    },
+    "order_checks": {
+      "64_train_val_exhaustif": true,
+      "64_test_exhaustif": true,
+      "128_train_val_exhaustif": true,
+      "128_test_exhaustif": true,
+      "256_train_val_echantillon": true,
+      "256_test_echantillon": true,
+      "256_train_val_MAE_meme_index_moyenne": 2.43,
+      "256_train_val_MAE_index_aleatoire_moyenne": 65.83,
+      "256_test_MAE_meme_index_moyenne": 3.46
+    },
+    "multi_resolution": {
+      "128_down_vs_64_MAE": [
+        2.45,
+        1.43,
+        3.54,
+        2.63,
+        4.38
+      ],
+      "256_down_vs_128_MAE_meme_index": [
+        1.84,
+        1.44,
+        1.47,
+        1.65,
+        2.83,
+        6.33,
+        0.92,
+        5.29,
+        0.99,
+        1.55
+      ],
+      "256_down_vs_128_MAE_index_aleatoire": [
+        91.13,
+        55.07,
+        77.17,
+        53.29,
+        49.3,
+        62.14,
+        57.17,
+        70.79,
+        68.76,
+        73.49
+      ],
+      "256_down_vs_128_MAE_meme_index_test": [
+        1.41,
+        3.59,
+        3.26,
+        6.12,
+        2.03,
+        6.07,
+        3.11,
+        6.76,
+        1.01,
+        1.27
+      ]
+    },
+    "duplicates": {
+      "n_unique_64": 11787,
+      "n_unique_128": 11787,
+      "n_groups": 1,
+      "groups": [
+        {
+          "indices": [
+            2463,
+            2477
+          ],
+          "images": [
+            {
+              "index_full": 2463,
+              "img_id": 40195,
+              "class_id": 57,
+              "class_name": "Pigeon_Guillemot",
+              "split": "train_val"
+            },
+            {
+              "index_full": 2477,
+              "img_id": 40339,
+              "class_id": 57,
+              "class_name": "Pigeon_Guillemot",
+              "split": "train_val"
+            }
+          ],
+          "identique_en_64": true,
+          "identique_en_128": true,
+          "identique_en_256": true
+        }
+      ],
+      "cross_split_groups": 0
+    }
+  },
+  "glove": {
+    "shape": [
+      1750,
+      50
+    ],
+    "dtype": "torch.float32",
+    "n_words_vocab": 1750,
+    "n_real_words": 1746,
+    "zero_rows": 1,
+    "mean_norm": 4.833,
+    "cosine_examples": [
+      {
+        "mot_a": "red",
+        "mot_b": "blue",
+        "cosine": 0.89
+      },
+      {
+        "mot_a": "red",
+        "mot_b": "scarlet",
+        "cosine": 0.518
+      },
+      {
+        "mot_a": "red",
+        "mot_b": "crimson",
+        "cosine": 0.613
+      },
+      {
+        "mot_a": "bird",
+        "mot_b": "sparrow",
+        "cosine": 0.459
+      },
+      {
+        "mot_a": "bird",
+        "mot_b": "warbler",
+        "cosine": 0.437
+      },
+      {
+        "mot_a": "bird",
+        "mot_b": "albatross",
+        "cosine": 0.337
+      },
+      {
+        "mot_a": "beak",
+        "mot_b": "bill",
+        "cosine": 0.054
+      },
+      {
+        "mot_a": "white",
+        "mot_b": "black",
+        "cosine": 0.906
+      },
+      {
+        "mot_a": "yellow",
+        "mot_b": "gold",
+        "cosine": 0.542
+      },
+      {
+        "mot_a": "head",
+        "mot_b": "crown",
+        "cosine": 0.456
+      },
+      {
+        "mot_a": "wing",
+        "mot_b": "wings",
+        "cosine": 0.734
+      },
+      {
+        "mot_a": "grey",
+        "mot_b": "gray",
+        "cosine": 0.837
+      }
+    ],
+    "neighbors": {
+      "red": [
+        "red",
+        "yellow",
+        "blue",
+        "green",
+        "black",
+        "purple",
+        "white",
+        "pink"
+      ],
+      "bird": [
+        "bird",
+        "birds",
+        "avian",
+        "fish",
+        "wild",
+        "species",
+        "insect",
+        "fowl"
+      ],
+      "warbler": [
+        "warbler",
+        "tufted",
+        "woodpecker",
+        "songbird",
+        "speckled",
+        "hummingbird",
+        "featherless",
+        "dusky"
+      ],
+      "beak": [
+        "beak",
+        "elongated",
+        "claws",
+        "tails",
+        "slender",
+        "conical",
+        "appendages",
+        "feathers"
+      ]
+    }
+  },
+  "fid_folder": {
+    "n_files": 10000,
+    "size_mb": 83.45,
+    "first_names": [
+      "0.png",
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "last_names": [
+      "9995.png",
+      "9996.png",
+      "9997.png",
+      "9998.png",
+      "9999.png"
+    ],
+    "sizes_sample": {
+      "64x64": 300
+    },
+    "modes_sample": {
+      "RGB": 300
+    },
+    "exact_duplicates_with_dataset": 0,
+    "has_labels": false,
+    "has_ids": false
+  }
+}

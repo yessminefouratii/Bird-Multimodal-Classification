@@ -1,0 +1,51 @@
+target,species_id,species_name,prompt_name
+0,0,Black_footed_Albatross,Black footed Albatross
+1,3,Groove_billed_Ani,Groove billed Ani
+2,5,Least_Auklet,Least Auklet
+3,7,Rhinoceros_Auklet,Rhinoceros Auklet
+4,8,Brewers_Blackbird,Brewers Blackbird
+5,13,Indigo_Bunting,Indigo Bunting
+6,22,Brandts_Cormorant,Brandts Cormorant
+7,28,American_Crow,American Crow
+8,30,Black_billed_Cuckoo,Black billed Cuckoo
+9,32,Yellow_billed_Cuckoo,Yellow billed Cuckoo
+10,33,Gray_crowned_Rosy_Finch,Gray crowned Rosy Finch
+11,34,Purple_Finch,Purple Finch
+12,35,Northern_Flicker,Northern Flicker
+13,36,Acadian_Flycatcher,Acadian Flycatcher
+14,37,Great_Crested_Flycatcher,Great Crested Flycatcher
+15,42,Yellow_bellied_Flycatcher,Yellow bellied Flycatcher
+16,48,Boat_tailed_Grackle,Boat tailed Grackle
+17,50,Horned_Grebe,Horned Grebe
+18,52,Western_Grebe,Western Grebe
+19,65,Western_Gull,Western Gull
+20,71,Pomarine_Jaeger,Pomarine Jaeger
+21,78,Belted_Kingfisher,Belted Kingfisher
+22,82,White_breasted_Kingfisher,White breasted Kingfisher
+23,83,Red_legged_Kittiwake,Red legged Kittiwake
+24,85,Pacific_Loon,Pacific Loon
+25,90,Mockingbird,Mockingbird
+26,94,Baltimore_Oriole,Baltimore Oriole
+27,95,Hooded_Oriole,Hooded Oriole
+28,97,Scotts_Oriole,Scotts Oriole
+29,100,White_Pelican,White Pelican
+30,101,Western_Wood_Pewee,Western Wood Pewee
+31,102,Sayornis,Sayornis
+32,111,Great_Grey_Shrike,Great Grey Shrike
+33,113,Black_throated_Sparrow,Black throated Sparrow
+34,118,Field_Sparrow,Field Sparrow
+35,120,Grasshopper_Sparrow,Grasshopper Sparrow
+36,129,Tree_Sparrow,Tree Sparrow
+37,134,Bank_Swallow,Bank Swallow
+38,137,Tree_Swallow,Tree Swallow
+39,146,Least_Tern,Least Tern
+40,155,White_eyed_Vireo,White eyed Vireo
+41,162,Cape_May_Warbler,Cape May Warbler
+42,164,Chestnut_sided_Warbler,Chestnut sided Warbler
+43,165,Golden_winged_Warbler,Golden winged Warbler
+44,179,Wilsons_Warbler,Wilsons Warbler
+45,182,Northern_Waterthrush,Northern Waterthrush
+46,184,Bohemian_Waxwing,Bohemian Waxwing
+47,185,Cedar_Waxwing,Cedar Waxwing
+48,186,American_Three_toed_Woodpecker,American Three toed Woodpecker
+49,196,Marsh_Wren,Marsh Wren

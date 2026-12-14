@@ -1,0 +1,62 @@
+{
+  "created_at_utc": "2026-12-08T16:19:41Z",
+  "model_id": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "n_classes": 50,
+  "n_templates": 7,
+  "templates": [
+    "a photo of a {class_name}.",
+    "a photo of the bird species {class_name}.",
+    "a bird called {class_name}.",
+    "a wildlife photograph of a {class_name}.",
+    "a close-up photo of a {class_name}.",
+    "a {class_name} perched on a branch.",
+    "a natural photograph of a {class_name}."
+  ],
+  "zs1_template_index": 0,
+  "zs1_definition": "Template unique 'a photo of a {class_name}.' par espèce.",
+  "zs2_definition": "Moyenne des 7 embeddings de templates L2-normalisés, puis normalisation L2.",
+  "projection_dim": 512,
+  "zs1_norms": {
+    "min": 0.9999998807907104,
+    "max": 1.0000001192092896,
+    "mean": 1.0
+  },
+  "zs2_norms": {
+    "min": 0.9999999403953552,
+    "max": 1.0,
+    "mean": 1.0
+  },
+  "files": {
+    "classes": {
+      "path": "data/phase5_zero_shot/cache/unseen_classes.csv",
+      "size_bytes": 2138,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "62250c5357aad4823b6e2a8b445a8d100e08dc25110bd8737d040fd5395af872"
+    },
+    "prompts": {
+      "path": "data/phase5_zero_shot/cache/unseen_prompts.csv",
+      "size_bytes": 23362,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "5031535d0849d50373bc59cb7a393c83e23f136691f60533f806402ba358e768"
+    },
+    "zs1": {
+      "path": "data/phase5_zero_shot/cache/clip_text_zs1.npy",
+      "size_bytes": 102528,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "ab8bdd35b848dd80ab6559d7d6fcd64a41c7cf95b3d515b394a2dfa27ee8bd1b"
+    },
+    "zs2": {
+      "path": "data/phase5_zero_shot/cache/clip_text_zs2.npy",
+      "size_bytes": 102528,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "47d09b5bb5532331c37ce78763c8ef80603acb47c28a62691cc304ae78628e2e"
+    },
+    "all7": {
+      "path": "data/phase5_zero_shot/cache/clip_text_all7_normalized.npy",
+      "size_bytes": 716928,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "ecb37b23fb6f5f7390a8f3fb427f705504b019a445d4ca8787912c6c152f0b66"
+    }
+  }
+}

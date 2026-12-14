@@ -1,0 +1,348 @@
+{
+  "phase": "phase5_zero_shot",
+  "created_at_utc": "2026-12-08T16:50:58Z",
+  "overall_status": "pass",
+  "n_checks": 12,
+  "n_passed": 12,
+  "checks": {
+    "phase1_4_artifacts_unchanged": {
+      "status": "pass",
+      "description": "Les 415 artefacts Phase 1-4 hachés avant Phase 5 doivent être bit-à-bit identiques.",
+      "passed": true,
+      "n_baseline_files": 415,
+      "n_missing": 0,
+      "n_modified": 0,
+      "missing": [],
+      "modified": [],
+      "baseline_created_at_utc": "2026-12-08T16:12:13Z"
+    },
+    "required_outputs_present": {
+      "status": "pass",
+      "description": "Les livrables obligatoires et au moins 10 figures doivent exister et être non vides.",
+      "passed": true,
+      "missing": [],
+      "empty": [],
+      "n_figures": 11,
+      "figure_names": [
+        "fig01_clip_zero_shot_architecture.png",
+        "fig02_unseen_images_per_species.png",
+        "fig03_zs1_vs_zs2.png",
+        "fig04_confusion_matrix_zs2.png",
+        "fig04b_confusion_matrix_zs1.png",
+        "fig05_f1_per_species.png",
+        "fig06_top10_best_species.png",
+        "fig07_top10_worst_species.png",
+        "fig08_examples_correct_incorrect.png",
+        "fig09_similarity_distributions.png",
+        "fig10_topk_curve.png"
+      ],
+      "figure_prefixes_ok": true,
+      "figures_under_10kb": []
+    },
+    "prediction_freeze_and_label_seal": {
+      "status": "pass",
+      "description": "Le gel des prédictions précède le scellé des labels ; tous les hachages concordent.",
+      "passed": true,
+      "freeze_sha256": "cb7b2f0a167b86abe92ad6f83f15c917a92e8609e5fda599230276bf9b88aef5",
+      "sealed_manifest_freeze_sha256": "cb7b2f0a167b86abe92ad6f83f15c917a92e8609e5fda599230276bf9b88aef5",
+      "labels_sha256": "3ee2a3d91dd6efa5487d65c8bcdfdaa039ae35237e0b7dd1417450d32c991944",
+      "sealed_manifest_labels_sha256": "3ee2a3d91dd6efa5487d65c8bcdfdaa039ae35237e0b7dd1417450d32c991944",
+      "labels_read_in_freeze": false,
+      "ground_truth_used_in_freeze": false,
+      "freeze_created_at_utc": "2026-12-08T16:24:33Z",
+      "labels_sealed_at_utc": "2026-12-08T16:25:06Z",
+      "labels_sealed_after_freeze": true,
+      "variants": {
+        "zs1": {
+          "predictions_hash_match": true,
+          "scores_hash_match": true,
+          "n_images": 2933,
+          "n_classes": 50
+        },
+        "zs2": {
+          "predictions_hash_match": true,
+          "scores_hash_match": true,
+          "n_images": 2933,
+          "n_classes": 50
+        }
+      }
+    },
+    "class_space_disjoint": {
+      "status": "pass",
+      "description": "150 classes Seen et 50 classes Unseen, sans aucun chevauchement d'identifiant ou de nom.",
+      "passed": true,
+      "n_seen_classes": 150,
+      "n_unseen_classes": 50,
+      "n_total_classes": 200,
+      "species_id_overlap": [],
+      "species_name_overlap": [],
+      "unseen_target_order_matches_sorted_species_id": true
+    },
+    "prompts_from_official_names": {
+      "status": "pass",
+      "description": "Les 350 prompts sont reconstruits exactement depuis les 50 noms officiels et 7 templates fixes.",
+      "passed": true,
+      "n_prompts": 350,
+      "n_expected": 350,
+      "n_templates": 7,
+      "zs1_template_index": 0,
+      "exact_template_reconstruction": true,
+      "zs1_uses_single_template": true,
+      "prompts_built_only_from_official_names": true
+    },
+    "predictions_reproduced_from_frozen_scores": {
+      "status": "pass",
+      "description": "L'argmax des scores gelés reproduit exactement les prédictions livrées.",
+      "passed": true,
+      "label_order_matches_image_table": true,
+      "n_labels": 2933,
+      "variants": {
+        "zs1": {
+          "scores_shape": [
+            2933,
+            50
+          ],
+          "scores_finite": true,
+          "argmax_matches_frozen_csv": true,
+          "frozen_matches_delivered_csv": true,
+          "top1_matches_top_column": true
+        },
+        "zs2": {
+          "scores_shape": [
+            2933,
+            50
+          ],
+          "scores_finite": true,
+          "argmax_matches_frozen_csv": true,
+          "frozen_matches_delivered_csv": true,
+          "top1_matches_top_column": true
+        }
+      }
+    },
+    "metrics_recomputed": {
+      "status": "pass",
+      "description": "Accuracy, Top-3/5, précision/rappel/F1 macro et F1 pondéré sont recalculés depuis les prédictions.",
+      "passed": true,
+      "variants": {
+        "zs1": {
+          "recomputed": {
+            "accuracy": 0.689055574,
+            "precision_macro": 0.706566903,
+            "recall_macro": 0.691202688,
+            "f1_macro": 0.671042572,
+            "f1_weighted": 0.669487932,
+            "top3_accuracy": 0.898397545,
+            "top5_accuracy": 0.950903512
+          },
+          "matches_metrics_csv": {
+            "accuracy": true,
+            "precision_macro": true,
+            "recall_macro": true,
+            "f1_macro": true,
+            "f1_weighted": true,
+            "top3_accuracy": true,
+            "top5_accuracy": true
+          },
+          "per_species_table_matches": true
+        },
+        "zs2": {
+          "recomputed": {
+            "accuracy": 0.691101262,
+            "precision_macro": 0.712688809,
+            "recall_macro": 0.692958337,
+            "f1_macro": 0.674126392,
+            "f1_weighted": 0.672655818,
+            "top3_accuracy": 0.90555745,
+            "top5_accuracy": 0.953290147
+          },
+          "matches_metrics_csv": {
+            "accuracy": true,
+            "precision_macro": true,
+            "recall_macro": true,
+            "f1_macro": true,
+            "f1_weighted": true,
+            "top3_accuracy": true,
+            "top5_accuracy": true
+          },
+          "per_species_table_matches": true
+        }
+      }
+    },
+    "confusion_matrices_consistent": {
+      "status": "pass",
+      "description": "Les matrices 50×50 et le format long sont reconstruits exactement depuis les prédictions.",
+      "passed": true,
+      "canonical_primary_matrix_is_zs2": true,
+      "variants": {
+        "zs1": {
+          "matrix_shape": [
+            50,
+            50
+          ],
+          "matrix_matches_reconstruction": true,
+          "long_format_total": 2933,
+          "long_format_total_matches_n": true,
+          "long_format_diagonal": 2021,
+          "diagonal_matches_correct": true
+        },
+        "zs2": {
+          "matrix_shape": [
+            50,
+            50
+          ],
+          "matrix_matches_reconstruction": true,
+          "long_format_total": 2933,
+          "long_format_total_matches_n": true,
+          "long_format_diagonal": 2027,
+          "diagonal_matches_correct": true
+        }
+      }
+    },
+    "model_frozen_provenance": {
+      "status": "pass",
+      "description": "CLIP ViT-B/32 est gelé (eval, requires_grad=False), sans fine-tuning ; le poids officiel est haché.",
+      "passed": true,
+      "model_id": "openai/clip-vit-base-patch32",
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "n_parameters": 151277313,
+      "projection_dim": 512,
+      "eval_mode": true,
+      "requires_grad": false,
+      "fine_tuned": false,
+      "torch_inference_mode": true,
+      "softmax_applied": false,
+      "softmax_temperature": null,
+      "calibrated_probabilities": false,
+      "weights": [
+        {
+          "name": "pytorch_model.bin",
+          "exists": true,
+          "sha256_match": true,
+          "size_bytes": 605247071
+        }
+      ]
+    },
+    "inference_record": {
+      "status": "pass",
+      "description": "Les embeddings image (2933×512) sont unitaires et le tenseur source est inchangé.",
+      "passed": true,
+      "n_images": 2933,
+      "embedding_dim": 512,
+      "device": "cpu",
+      "batch_size": 32,
+      "chunk_size": 256,
+      "elapsed_seconds": 190.58,
+      "seconds_per_image": 0.065,
+      "peak_memory_mb": 1457.2,
+      "tensor_sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+      "tensor_hash_match": true,
+      "n_norm_rows": 2933,
+      "normalized_norms_unit": true,
+      "peak_memory_method": "psutil.Process().memory_info().peak_wset (Windows peak working set)",
+      "memory_control": {
+        "path": "data/phase5_zero_shot/cache/memory_measurement.json",
+        "n_images": 128,
+        "embedding_max_abs_diff_vs_cache": 0.0,
+        "embedding_min_cosine_vs_cache": 0.9999997615814209,
+        "top1_agreement_with_frozen_zs2": 1.0,
+        "score_max_abs_diff_vs_frozen_zs2": 2.682209014892578e-07
+      },
+      "memory_reproducibility_ok": true
+    },
+    "bootstrap_descriptive": {
+      "status": "pass",
+      "description": "Le bootstrap apparié (1000 tirages) est enregistré et n'a pas servi à sélectionner une variante.",
+      "passed": true,
+      "n_bootstrap": 1000,
+      "seed": 20261208,
+      "accuracy_delta_ci95": [
+        -0.005114217524718745,
+        0.00920559154449374
+      ],
+      "f1_macro_delta_ci95": [
+        -0.004293400550938483,
+        0.010864995095347354
+      ],
+      "delta_ci_includes_zero": true,
+      "note": "Descriptive only; no variant selected from Unseen labels."
+    },
+    "config_declares_protocol": {
+      "status": "pass",
+      "description": "La configuration déclare l'absence de captions, de labels avant gel, de softmax et les limites.",
+      "passed": true,
+      "n_images": 2933,
+      "n_classes": 50,
+      "captions_used_for_prompts": false,
+      "labels_used_before_freeze": false,
+      "softmax_applied": false,
+      "prediction_space": "50 classes Unseen uniquement",
+      "n_limitations": 6
+    }
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_cuda_available": false,
+    "transformers": "5.27.0",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "device": "cpu"
+  },
+  "files": {
+    "config": {
+      "path": "data/reports/07_zero_shot/zero_shot_config.json",
+      "size_bytes": 14400,
+      "mtime_utc": "2026-12-08T16:42:07Z",
+      "sha256": "375b72b1be52390c25fbd6b0fb43e8494ee74d7283c624c4b6cd25a23a6ce8dc"
+    },
+    "metrics": {
+      "path": "data/reports/07_zero_shot/zero_shot_metrics.csv",
+      "size_bytes": 501,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "ac79453fd9459ae80dc7d63824ef87c5a458069f15724eee27bf9f72190bd16e"
+    },
+    "per_species": {
+      "path": "data/reports/07_zero_shot/zero_shot_per_species.csv",
+      "size_bytes": 9700,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "440f31c6e9b9fdb40b7631fc5eda53aa501b0d0850bca306388debfb7d3ee888"
+    },
+    "predictions": {
+      "path": "data/reports/07_zero_shot/zero_shot_predictions.csv",
+      "size_bytes": 1579284,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "f201256ab4805a964a57c9a8cae03d491f1ed8902a0145f91501d76c0e05d4f9"
+    },
+    "confusion_primary": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "5c1cc63206ed3dcfc682613394fb9a5002e39ec8b1073d8e37bc8a1fac5279b3"
+    },
+    "confusion_long": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_long.csv",
+      "size_bytes": 29033,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "6cba9729eaaa8750934c573abd0c504baa4219448dabf415c569d208cc25cfab"
+    },
+    "matrix_zs1": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_zs1.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:09Z",
+      "sha256": "98aa154bbe5be5e5ce387ff06cebe13db1e4927fdd7eac30ea90bf2f98fd6075"
+    },
+    "matrix_zs2": {
+      "path": "data/reports/07_zero_shot/zero_shot_confusion_matrix_zs2.csv",
+      "size_bytes": 7145,
+      "mtime_utc": "2026-12-08T16:50:10Z",
+      "sha256": "5c1cc63206ed3dcfc682613394fb9a5002e39ec8b1073d8e37bc8a1fac5279b3"
+    }
+  },
+  "limitations": [
+    "Une contamination du pré-entraînement CLIP par des images web de CUB ne peut pas être exclue.",
+    "Le tenseur source est déjà ré-échantillonné en 256×256 ; le ratio d'aspect original est inconnu.",
+    "Les scores sont des similarités cosinus brutes, non calibrées.",
+    "Le bootstrap est descriptif ; l'écart ZS-2 − ZS-1 n'est pas significatif."
+  ]
+}

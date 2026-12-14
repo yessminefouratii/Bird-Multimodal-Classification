@@ -1,0 +1,655 @@
+{
+  "phase": "phase5_zero_shot",
+  "step": "unseen_audit",
+  "generated_at_utc": "2026-12-08T16:15:40Z",
+  "finished_at_utc": "2026-12-08T16:15:52Z",
+  "status": "PASS",
+  "n_checks": 52,
+  "n_ok": 50,
+  "n_warn": 0,
+  "n_fail": 0,
+  "n_info": 2,
+  "inputs": {
+    "zero_shot_images_csv": "data/processed/splits/zero_shot_images.csv",
+    "zero_shot_captions_csv": "data/processed/splits/zero_shot_captions.csv",
+    "tensor_128": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_128x128.pth",
+    "tensor_256": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_256x256.pth",
+    "tensor_256_sha256": "40d2d7b53ef5291470f34f1d49f1f4d76f506b696a54e29da5e35aac77264cc1",
+    "images_csv_sha256": "dd591c49f960770565dc98a862967d192e585e37bb11d353994a4b5787c37e5b"
+  },
+  "counts": {
+    "n_images": 2933,
+    "n_species": 50,
+    "n_captions": 29330,
+    "images_per_species_min": 41,
+    "images_per_species_max": 60,
+    "images_per_species_median": 60.0
+  },
+  "per_species": [
+    {
+      "species_id": 0,
+      "species_name": "Black_footed_Albatross",
+      "n_images": 60
+    },
+    {
+      "species_id": 3,
+      "species_name": "Groove_billed_Ani",
+      "n_images": 60
+    },
+    {
+      "species_id": 5,
+      "species_name": "Least_Auklet",
+      "n_images": 41
+    },
+    {
+      "species_id": 7,
+      "species_name": "Rhinoceros_Auklet",
+      "n_images": 48
+    },
+    {
+      "species_id": 8,
+      "species_name": "Brewers_Blackbird",
+      "n_images": 59
+    },
+    {
+      "species_id": 13,
+      "species_name": "Indigo_Bunting",
+      "n_images": 60
+    },
+    {
+      "species_id": 22,
+      "species_name": "Brandts_Cormorant",
+      "n_images": 59
+    },
+    {
+      "species_id": 28,
+      "species_name": "American_Crow",
+      "n_images": 60
+    },
+    {
+      "species_id": 30,
+      "species_name": "Black_billed_Cuckoo",
+      "n_images": 60
+    },
+    {
+      "species_id": 32,
+      "species_name": "Yellow_billed_Cuckoo",
+      "n_images": 59
+    },
+    {
+      "species_id": 33,
+      "species_name": "Gray_crowned_Rosy_Finch",
+      "n_images": 59
+    },
+    {
+      "species_id": 34,
+      "species_name": "Purple_Finch",
+      "n_images": 60
+    },
+    {
+      "species_id": 35,
+      "species_name": "Northern_Flicker",
+      "n_images": 60
+    },
+    {
+      "species_id": 36,
+      "species_name": "Acadian_Flycatcher",
+      "n_images": 59
+    },
+    {
+      "species_id": 37,
+      "species_name": "Great_Crested_Flycatcher",
+      "n_images": 60
+    },
+    {
+      "species_id": 42,
+      "species_name": "Yellow_bellied_Flycatcher",
+      "n_images": 59
+    },
+    {
+      "species_id": 48,
+      "species_name": "Boat_tailed_Grackle",
+      "n_images": 60
+    },
+    {
+      "species_id": 50,
+      "species_name": "Horned_Grebe",
+      "n_images": 60
+    },
+    {
+      "species_id": 52,
+      "species_name": "Western_Grebe",
+      "n_images": 60
+    },
+    {
+      "species_id": 65,
+      "species_name": "Western_Gull",
+      "n_images": 60
+    },
+    {
+      "species_id": 71,
+      "species_name": "Pomarine_Jaeger",
+      "n_images": 60
+    },
+    {
+      "species_id": 78,
+      "species_name": "Belted_Kingfisher",
+      "n_images": 60
+    },
+    {
+      "species_id": 82,
+      "species_name": "White_breasted_Kingfisher",
+      "n_images": 60
+    },
+    {
+      "species_id": 83,
+      "species_name": "Red_legged_Kittiwake",
+      "n_images": 53
+    },
+    {
+      "species_id": 85,
+      "species_name": "Pacific_Loon",
+      "n_images": 60
+    },
+    {
+      "species_id": 90,
+      "species_name": "Mockingbird",
+      "n_images": 60
+    },
+    {
+      "species_id": 94,
+      "species_name": "Baltimore_Oriole",
+      "n_images": 60
+    },
+    {
+      "species_id": 95,
+      "species_name": "Hooded_Oriole",
+      "n_images": 60
+    },
+    {
+      "species_id": 97,
+      "species_name": "Scotts_Oriole",
+      "n_images": 60
+    },
+    {
+      "species_id": 100,
+      "species_name": "White_Pelican",
+      "n_images": 50
+    },
+    {
+      "species_id": 101,
+      "species_name": "Western_Wood_Pewee",
+      "n_images": 60
+    },
+    {
+      "species_id": 102,
+      "species_name": "Sayornis",
+      "n_images": 60
+    },
+    {
+      "species_id": 111,
+      "species_name": "Great_Grey_Shrike",
+      "n_images": 60
+    },
+    {
+      "species_id": 113,
+      "species_name": "Black_throated_Sparrow",
+      "n_images": 60
+    },
+    {
+      "species_id": 118,
+      "species_name": "Field_Sparrow",
+      "n_images": 59
+    },
+    {
+      "species_id": 120,
+      "species_name": "Grasshopper_Sparrow",
+      "n_images": 60
+    },
+    {
+      "species_id": 129,
+      "species_name": "Tree_Sparrow",
+      "n_images": 60
+    },
+    {
+      "species_id": 134,
+      "species_name": "Bank_Swallow",
+      "n_images": 59
+    },
+    {
+      "species_id": 137,
+      "species_name": "Tree_Swallow",
+      "n_images": 60
+    },
+    {
+      "species_id": 146,
+      "species_name": "Least_Tern",
+      "n_images": 60
+    },
+    {
+      "species_id": 155,
+      "species_name": "White_eyed_Vireo",
+      "n_images": 60
+    },
+    {
+      "species_id": 162,
+      "species_name": "Cape_May_Warbler",
+      "n_images": 60
+    },
+    {
+      "species_id": 164,
+      "species_name": "Chestnut_sided_Warbler",
+      "n_images": 60
+    },
+    {
+      "species_id": 165,
+      "species_name": "Golden_winged_Warbler",
+      "n_images": 59
+    },
+    {
+      "species_id": 179,
+      "species_name": "Wilsons_Warbler",
+      "n_images": 60
+    },
+    {
+      "species_id": 182,
+      "species_name": "Northern_Waterthrush",
+      "n_images": 60
+    },
+    {
+      "species_id": 184,
+      "species_name": "Bohemian_Waxwing",
+      "n_images": 60
+    },
+    {
+      "species_id": 185,
+      "species_name": "Cedar_Waxwing",
+      "n_images": 60
+    },
+    {
+      "species_id": 186,
+      "species_name": "American_Three_toed_Woodpecker",
+      "n_images": 50
+    },
+    {
+      "species_id": 196,
+      "species_name": "Marsh_Wren",
+      "n_images": 60
+    }
+  ],
+  "tensor_alignment": {
+    "mae": 3.14644360822742,
+    "median": 2.630528211593628,
+    "p99": 10.070718688964831,
+    "max": 20.411191940307617,
+    "n_images_over_10": 32,
+    "per_image_mae_mean": 3.14644360822742,
+    "per_image_mae_p99": 10.070718688964831
+  },
+  "checks": [
+    {
+      "id": "file_zero_shot_images.csv",
+      "name": "Présence du fichier zero_shot_images.csv",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\zero_shot_images.csv",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_zero_shot_captions.csv",
+      "name": "Présence du fichier zero_shot_captions.csv",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\zero_shot_captions.csv",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_zero_shot_image_ids.npy",
+      "name": "Présence du fichier zero_shot_image_ids.npy",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\splits\\zero_shot_image_ids.npy",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_class_mapping.csv",
+      "name": "Présence du fichier class_mapping.csv",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\class_mapping.csv",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_label_encoder.json",
+      "name": "Présence du fichier label_encoder.json",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\metadata\\label_encoder.json",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_imgs_test_128x128.pth",
+      "name": "Présence du fichier imgs_test_128x128.pth",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_128x128.pth",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_imgs_test_256x256.pth",
+      "name": "Présence du fichier imgs_test_256x256.pth",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\imgs_test_256x256.pth",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "file_metadata.pth",
+      "name": "Présence du fichier metadata.pth",
+      "status": "OK",
+      "details": "C:\\Users\\21624\\Downloads\\projetmultimodal\\archive (2)\\metadata.pth",
+      "checked_at_utc": "2026-12-08T16:15:40Z"
+    },
+    {
+      "id": "images_rows",
+      "name": "2 933 images Unseen attendues",
+      "status": "OK",
+      "details": "2933 lignes",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "images_unique",
+      "name": "Unicité des image_id Unseen",
+      "status": "OK",
+      "details": "2933 identifiants uniques",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "images_species_n",
+      "name": "50 espèces Unseen attendues",
+      "status": "OK",
+      "details": "50 espèces",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "images_labels",
+      "name": "label = -1 pour toutes les images Unseen",
+      "status": "OK",
+      "details": "Aucun label supervisé",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "images_pool",
+      "name": "pool = zero_shot uniquement",
+      "status": "OK",
+      "details": "['zero_shot']",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "images_split",
+      "name": "split = zero_shot uniquement",
+      "status": "OK",
+      "details": "['zero_shot']",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "per_species_min",
+      "name": "Chaque espèce Unseen a au moins une image",
+      "status": "OK",
+      "details": "min=41, max=60, median=60.0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "mapping_n",
+      "name": "50 classes zero_shot dans class_mapping.csv",
+      "status": "OK",
+      "details": "50 lignes",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "mapping_sets",
+      "name": "Correspondance exacte des espèces CSV <-> mapping",
+      "status": "OK",
+      "details": "intersection=50",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "mapping_names",
+      "name": "Correspondance exacte des noms d'espèces",
+      "status": "OK",
+      "details": "Noms cohérents",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "encoder_ids",
+      "name": "zero_shot_class_ids cohérents avec le CSV",
+      "status": "OK",
+      "details": "50 ids",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "encoder_order",
+      "name": "Ordre species_id identique (CSV, mapping, label_encoder)",
+      "status": "OK",
+      "details": "Ordre trié par species_id",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "encoder_names",
+      "name": "zero_shot_species_names cohérents",
+      "status": "OK",
+      "details": "Ordre et noms identiques",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "class_id_overlap",
+      "name": "Aucun species_id commun Seen / Unseen",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "class_name_overlap",
+      "name": "Aucun nom d'espèce commun Seen / Unseen",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "dataset_train_n",
+      "name": "Nombre d'images Seen train conforme",
+      "status": "OK",
+      "details": "6197 images",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "image_overlap_train",
+      "name": "Aucun image_id commun Unseen / train",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "dataset_val_n",
+      "name": "Nombre d'images Seen val conforme",
+      "status": "OK",
+      "details": "1328 images",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "image_overlap_val",
+      "name": "Aucun image_id commun Unseen / val",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "dataset_test_n",
+      "name": "Nombre d'images Seen test conforme",
+      "status": "OK",
+      "details": "1329 images",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "image_overlap_test",
+      "name": "Aucun image_id commun Unseen / test",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "image_overlap_all_seen",
+      "name": "Aucune image Unseen dans Train+Val+Test Seen",
+      "status": "OK",
+      "details": "Intersection = 0",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_rows",
+      "name": "29 330 descriptions Unseen attendues",
+      "status": "OK",
+      "details": "29330 lignes",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_ids_unique",
+      "name": "caption_id unique",
+      "status": "OK",
+      "details": "29330 identifiants",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_image_set",
+      "name": "Toutes les captions référencent les 2 933 images",
+      "status": "OK",
+      "details": "2933 images",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_10_per_image",
+      "name": "Exactement 10 descriptions par image",
+      "status": "OK",
+      "details": "min=10, max=10",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_nonempty",
+      "name": "Aucune description vide après nettoyage",
+      "status": "OK",
+      "details": "Toutes non vides",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "captions_not_used",
+      "name": "Captions non utilisées pour les prototypes ZS-1/ZS-2",
+      "status": "OK",
+      "details": "Les prompts utilisent uniquement les noms officiels d'espèces",
+      "checked_at_utc": "2026-12-08T16:15:41Z"
+    },
+    {
+      "id": "tensor128_shape",
+      "name": "Tenseur 128 : forme attendue",
+      "status": "OK",
+      "details": "(2933, 3, 128, 128)",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor256_shape",
+      "name": "Tenseur 256 : forme attendue",
+      "status": "OK",
+      "details": "(2933, 3, 256, 256)",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor128_dtype",
+      "name": "Tenseur 128 : dtype uint8",
+      "status": "OK",
+      "details": "torch.uint8",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor256_dtype",
+      "name": "Tenseur 256 : dtype uint8",
+      "status": "OK",
+      "details": "torch.uint8",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor128_range",
+      "name": "Tenseur 128 : valeurs 0-255",
+      "status": "OK",
+      "details": "[0, 255]",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor256_range",
+      "name": "Tenseur 256 : valeurs 0-255",
+      "status": "OK",
+      "details": "[0, 255]",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor_index_order",
+      "name": "tensor_index = 0..2932 dans l'ordre",
+      "status": "OK",
+      "details": "Ordre séquentiel exact",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "metadata_order",
+      "name": "Ordre CSV = metadata.pth::test_img_ids",
+      "status": "OK",
+      "details": "2933 identifiants",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "npy_order",
+      "name": "Ordre CSV = zero_shot_image_ids.npy",
+      "status": "OK",
+      "details": "2933 identifiants",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "metadata_species",
+      "name": "species_id cohérent avec metadata.pth",
+      "status": "OK",
+      "details": "Correspondance image -> classe exacte",
+      "checked_at_utc": "2026-12-08T16:15:42Z"
+    },
+    {
+      "id": "tensor_alignment",
+      "name": "Alignement 256/128 (écart de ré-échantillonnage par image)",
+      "status": "OK",
+      "details": "MAE/image moyenne=3.15, médiane=2.63, p99=10.07, max=20.41, images>10=32/2933",
+      "checked_at_utc": "2026-12-08T16:15:49Z"
+    },
+    {
+      "id": "images_not_constant",
+      "name": "Aucune image quasi constante",
+      "status": "OK",
+      "details": "std min=12.3371, max=103.4029",
+      "checked_at_utc": "2026-12-08T16:15:50Z"
+    },
+    {
+      "id": "images_no_duplicates",
+      "name": "Aucun doublon exact interne Unseen",
+      "status": "OK",
+      "details": "0 doublons",
+      "checked_at_utc": "2026-12-08T16:15:50Z"
+    },
+    {
+      "id": "images_no_cross_pool_duplicates",
+      "name": "Aucun doublon exact Unseen / Seen (128×128)",
+      "status": "OK",
+      "details": "0 doublons",
+      "checked_at_utc": "2026-12-08T16:15:52Z"
+    },
+    {
+      "id": "resolution_note",
+      "name": "Résolution disponible",
+      "status": "INFO",
+      "details": "Tenseurs 128×128 et 256×256 déjà ré-échantillonnés en carré ; les images originales CUB ne sont pas utilisées. CLIP recevra le tenseur 256×256, redimensionné/croppé à 224×224 par le processor officiel.",
+      "checked_at_utc": "2026-12-08T16:15:52Z"
+    },
+    {
+      "id": "aspect_ratio_note",
+      "name": "Géométrie des tenseurs",
+      "status": "INFO",
+      "details": "Le ré-échantillonnage carré des tenseurs a pu modifier le ratio d'aspect des images originales ; cette limite est documentée et identique pour ZS-1 et ZS-2.",
+      "checked_at_utc": "2026-12-08T16:15:52Z"
+    }
+  ]
+}

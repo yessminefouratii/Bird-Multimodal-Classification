@@ -1,0 +1,7 @@
+fusion,seed,best_epoch,parameters,val_f1_macro,val_accuracy,val_top3,val_top5,strict_f1_macro_present,strict_f1_macro_all_150,checkpoint,gate_mean,gate_std,gate_min,gate_max,gate_fraction_image_gt_half
+F2,42,2,236950,0.751449,0.752259,0.902861,0.935994,0.632805,0.603274,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f2\seed42.pt,,,,,
+F2,43,4,236950,0.740743,0.745482,0.890060,0.920181,0.660194,0.620582,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f2\seed43.pt,,,,,
+F2,44,2,236950,0.754775,0.755271,0.897590,0.933735,0.684012,0.647532,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f2\seed44.pt,,,,,
+F3,42,12,237719,0.670788,0.678464,0.828313,0.878012,0.622231,0.584897,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f3\seed42.pt,0.013773,0.057994,0.000004,0.647357,0.006024
+F3,43,4,237719,0.678674,0.683735,0.852410,0.890060,0.606767,0.578451,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f3\seed43.pt,0.000375,0.000852,0.000001,0.012775,0.000000
+F3,44,2,237719,0.668163,0.673193,0.847892,0.905120,0.591048,0.555585,C:\Users\21624\Downloads\projetmultimodal\bird_multimodal_project\models\phase4\fusion\f3\seed44.pt,0.000131,0.000258,0.000001,0.003820,0.000000

@@ -1,0 +1,77 @@
+{
+  "phase": "final_test_evaluation",
+  "created_at": "2026-12-06 23:14:49",
+  "started_at": "2026-12-06 23:14:18",
+  "finished_at": "2026-12-06 23:14:49",
+  "duration_seconds": 30.56,
+  "command": [
+    "scripts/evaluate_phase4_test_once.py",
+    "--confirm-test",
+    "--num-threads",
+    "6"
+  ],
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 6,
+    "cpu_count": 12,
+    "device": "cpu",
+    "cuda_available": false,
+    "rss_mb": 637.9,
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "ram_total_gb": 14.88,
+    "ram_available_gb": 1.51
+  },
+  "checkpoint": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\seed44.pt",
+    "sha256": "0fba0586ae23f0324f58a2983bd30f63995df536d4b76ba23b3fd524c7db9a57",
+    "epoch": 2,
+    "parameters": 236950,
+    "validation_f1": 0.7547750878850832,
+    "fusion": "F2",
+    "seed": 44,
+    "test_used_for_selection": false
+  },
+  "selection": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\selection.json",
+    "sha256": "b76b77882aa7362de1665871ca829389bcdcf687b4047d27a01a78389c1b7568",
+    "selected": "F2",
+    "seed": 44,
+    "metric": "f1_macro_validation",
+    "reason": "F2 est le seul challenger admissible et depasse F1 de 1.21 points en moyenne."
+  },
+  "protocol": {
+    "one_shot": true,
+    "retraining": false,
+    "hyperparameter_tuning": false,
+    "test_used_for_selection": false,
+    "tfidf_mode": "transform_only",
+    "zero_shot_opened": false
+  },
+  "execution_history": [
+    {
+      "attempt": 1,
+      "status": "aborted_before_artifacts",
+      "error": "KeyError: selection_reason (rapport)",
+      "test_forward_completed": true,
+      "artifacts_written": false,
+      "results_observed": false
+    },
+    {
+      "attempt": 2,
+      "status": "completed",
+      "test_forward_completed": true,
+      "artifacts_written": true,
+      "results_observed": true
+    }
+  ],
+  "input_manifest": "input_manifest.json",
+  "preserved_artifacts": {
+    "manifest": "preserved_artifacts_manifest.json",
+    "n_files": 137,
+    "unchanged": true
+  },
+  "output_dir": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\05_final_test_evaluation"
+}

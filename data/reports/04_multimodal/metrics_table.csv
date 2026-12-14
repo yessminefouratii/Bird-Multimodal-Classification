@@ -1,0 +1,7 @@
+model,family,trainable_parameters,val_f1_macro,val_f1_std,val_accuracy,val_top3,val_top5,strict_f1_macro_present,notes
+Image-only MobileNetV3-Small,frozen baseline,1299382,0.444109,0.000000,0.449548,0.678464,0.756024,0.370667,branche gelee Phase 3
+Text-only E2 TF-IDF MLP,frozen baseline,3897494,0.694120,0.000000,0.695783,0.866717,0.916416,0.619791,branche gelee Phase 3
+F1 late fusion,late,1,0.736927,0.000000,0.737952,0.893072,0.929217,0.666836,alpha_image=0.25
+F2 early fusion,early,236950,0.748989,0.007332,0.751004,0.896837,0.929970,0.659004,n=3 seeds ; best seed 44
+F3 gated fusion,gated,237719,0.672541,0.005471,0.678464,0.842871,0.891064,0.606682,n=3 seeds ; best seed 43
+Selected: F2,selection,236950,0.754775,0.000000,0.755271,0.897590,0.933735,0.684012,F2 est le seul challenger admissible et depasse F1 de 1.21 points en moyenne.

@@ -1,0 +1,39 @@
+{
+  "n_images": 11787,
+  "tensor_files": {
+    "imgs_train_val_128x128.pth": {
+      "shape": [
+        8855,
+        3,
+        128,
+        128
+      ],
+      "dtype": "torch.uint8"
+    },
+    "imgs_test_128x128.pth": {
+      "shape": [
+        2933,
+        3,
+        128,
+        128
+      ],
+      "dtype": "torch.uint8"
+    }
+  },
+  "invalid_references": 0,
+  "bad_shape": 0,
+  "bad_dtype": 0,
+  "bad_range": 0,
+  "near_constant_images": 0,
+  "all_black_images": 0,
+  "all_white_images": 0,
+  "brightness_mean": 0.4703,
+  "brightness_std": 0.125,
+  "brightness_min": 0.0608,
+  "brightness_max": 0.9507,
+  "contrast_mean": 0.1981,
+  "contrast_min": 0.0388,
+  "n_exact_duplicate_groups": 0,
+  "n_cross_split_duplicate_groups": 0,
+  "duplicate_groups": []
+}

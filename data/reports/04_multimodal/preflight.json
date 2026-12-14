@@ -1,0 +1,249 @@
+{
+  "phase": 4,
+  "model": "multimodal_fusion",
+  "timestamp": "2026-12-06 21:53:05",
+  "status": "ok",
+  "checks": [
+    {
+      "name": "fichiers_requis",
+      "status": "ok",
+      "details": {
+        "n_required": 12,
+        "missing": []
+      }
+    },
+    {
+      "name": "hashes_phase3",
+      "status": "ok",
+      "details": {
+        "image_only": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+        "text_only": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "text_e2": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "image_only_expected": "c50876827d7f6ce59cd86268eff3491d1a44ae1fa28dddb8f6834ac4045a4c68",
+        "text_only_expected": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "text_e2_expected": "966675e6c54271db1a4e5e3864a1788ccedccbcafa8397c8e86564697845149f",
+        "text_best_equals_e2": true
+      }
+    },
+    {
+      "name": "ordre_classes",
+      "status": "ok",
+      "details": {
+        "mapping_classes": 150,
+        "image_checkpoint_classes": 150,
+        "text_checkpoint_classes": 150,
+        "e2_checkpoint_classes": 150,
+        "image_epoch": 14,
+        "image_global_epoch": 19,
+        "image_stage": "finetune",
+        "text_epoch": 14,
+        "text_val_f1": 0.6941200494868148,
+        "image_val_f1": 0.4441085742719668
+      }
+    },
+    {
+      "name": "split_train",
+      "status": "ok",
+      "details": {
+        "n_images": 6197,
+        "n_captions": 61970,
+        "images_expected": 6197,
+        "captions_expected": 61970,
+        "image_ids_unique": true,
+        "labels_0_149": true,
+        "ten_captions_per_image": true,
+        "caption_order": true,
+        "caption_image_match": true,
+        "caption_label_match": true,
+        "tensor_index_unique": true,
+        "tensor_index_range_ok": true,
+        "tfidf_shape": [
+          6197,
+          15073
+        ],
+        "tfidf_expected_shape": [
+          6197,
+          15073
+        ],
+        "tfidf_norm_min": 0.9999997615814209,
+        "tfidf_norm_max": 1.000000238418579,
+        "tfidf_zero_rows": 0,
+        "tfidf_finite": true
+      }
+    },
+    {
+      "name": "split_val",
+      "status": "ok",
+      "details": {
+        "n_images": 1328,
+        "n_captions": 13280,
+        "images_expected": 1328,
+        "captions_expected": 13280,
+        "image_ids_unique": true,
+        "labels_0_149": true,
+        "ten_captions_per_image": true,
+        "caption_order": true,
+        "caption_image_match": true,
+        "caption_label_match": true,
+        "tensor_index_unique": true,
+        "tensor_index_range_ok": true,
+        "tfidf_shape": [
+          1328,
+          15073
+        ],
+        "tfidf_expected_shape": [
+          1328,
+          15073
+        ],
+        "tfidf_norm_min": 0.9999998211860657,
+        "tfidf_norm_max": 1.0000001192092896,
+        "tfidf_zero_rows": 0,
+        "tfidf_finite": true
+      }
+    },
+    {
+      "name": "validation_stricte",
+      "status": "ok",
+      "details": {
+        "definition": "Images de Validation sans aucune description dont le texte original exact existe dans Train avec le meme label.",
+        "n_images": 369,
+        "n_classes": 136,
+        "expected_images": 369,
+        "expected_classes": 136,
+        "n_val_rows_with_same_label_match": 1566,
+        "n_val_images_with_same_label_match": 959
+      }
+    },
+    {
+      "name": "disjointure_train_val",
+      "status": "ok",
+      "details": {
+        "overlap": 0,
+        "train": 6197,
+        "val": 1328
+      }
+    },
+    {
+      "name": "tenseur_image_train_val",
+      "status": "ok",
+      "details": {
+        "shape": [
+          8855,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8",
+        "expected_shape": [
+          8855,
+          3,
+          128,
+          128
+        ]
+      }
+    },
+    {
+      "name": "test_scelle",
+      "status": "ok",
+      "details": {
+        "markers": [
+          {
+            "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\test_evaluated.json",
+            "exists": true,
+            "n": 1329,
+            "evaluated_at": "2026-12-05 22:46:25"
+          },
+          {
+            "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\text_only\\test_evaluated.json",
+            "exists": true,
+            "n": 1329,
+            "evaluated_at": "2026-12-06 13:17:02"
+          }
+        ],
+        "phase4_test_artifacts": []
+      }
+    },
+    {
+      "name": "garde_fou_code_test",
+      "status": "ok",
+      "details": {
+        "scanned": [
+          "build_notebook.py",
+          "config.py",
+          "data.py",
+          "features.py",
+          "fusion.py",
+          "report_multimodal.py",
+          "smoke_test.py",
+          "train_multimodal.py",
+          "utils.py"
+        ],
+        "violations": []
+      }
+    },
+    {
+      "name": "emplacements_sorties_phase4",
+      "status": "ok",
+      "details": {
+        "existing_files": [
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\features_manifest.json",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_ids.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_image_logits.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_image_v512.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_image_v576.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_labels.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_text_h256.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\train_text_logits.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_ids.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_image_logits.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_image_v512.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_image_v576.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_labels.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_text_h256.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\val_text_logits.npy",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\processed\\phase4\\features\\verification.json",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\selection.json",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\history_seed42.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\history_seed43.csv",
+          "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase4\\fusion\\f2\\history_seed44.csv"
+        ],
+        "n_existing": 33,
+        "expect_clean": false,
+        "measured_extraction_peak_mb": 975.0
+      }
+    },
+    {
+      "name": "ressources",
+      "status": "ok",
+      "details": {
+        "available_ram_gb": 2.02,
+        "ram_min_gb": 1.0,
+        "ram_warn_gb": 1.2,
+        "measured_extraction_peak_mb": 975.0,
+        "free_disk_gb": 52.68,
+        "disk_min_gb": 2.0,
+        "warning": null
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 6,
+    "cpu_count": 12,
+    "device": "cpu",
+    "cuda_available": false,
+    "rss_mb": 270.9,
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "ram_total_gb": 14.88,
+    "ram_available_gb": 2.02
+  },
+  "policy": {
+    "test_sealed": true,
+    "zero_shot_used": false,
+    "train_only_learning": true,
+    "validation_only_selection": true
+  }
+}

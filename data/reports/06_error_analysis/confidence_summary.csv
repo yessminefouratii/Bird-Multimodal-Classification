@@ -1,0 +1,4 @@
+group,n,confidence_mean,confidence_median,confidence_std,true_probability_mean,true_probability_median,entropy_mean,margin_mean
+correct,950,0.605265,0.634945,0.238620,0.605265,0.634945,0.389706,0.523421
+incorrect,379,0.287268,0.250463,0.162059,0.098122,0.077011,0.618199,0.151468
+all,1329,0.514579,0.503480,0.262286,0.460639,0.463425,0.454867,0.417349

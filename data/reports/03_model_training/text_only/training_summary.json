@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-06 12:58:47",
+  "experiments": [
+    {
+      "experiment": "E4",
+      "best_val_f1_macro": 0.6642812235576717,
+      "best_epoch": 24,
+      "parameters": {
+        "total": 168867,
+        "trainable": 81367,
+        "frozen": 87500
+      },
+      "training_seconds": 293.05199429998174
+    }
+  ],
+  "test_used_for_selection": false
+}

@@ -1,0 +1,1036 @@
+{
+  "phase": 2,
+  "generated_at": "2026-12-05T18:16:16+00:00",
+  "duration_seconds": 70.11,
+  "config": {
+    "seed": 42,
+    "image_size": 128,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "n_train_val_classes": 150,
+    "n_zero_shot_classes": 50,
+    "max_len_glove": 32,
+    "python": "3.11.0",
+    "torch": "2.15.0+cpu",
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1"
+  },
+  "dataset": {
+    "n_images": 11787,
+    "n_captions": 117870,
+    "n_species": 200,
+    "n_supervised_images": 8854,
+    "n_supervised_captions": 88540,
+    "n_zero_shot_images": 2933,
+    "n_zero_shot_captions": 29330,
+    "n_dropped_duplicates": 1,
+    "n_images_with_duplicate_captions": 1182,
+    "min_unique_captions_per_image": 7
+  },
+  "splits": {
+    "n_train_images": 6197,
+    "n_val_images": 1328,
+    "n_test_images": 1329,
+    "n_zero_shot_images": 2933,
+    "n_train_captions": 61970,
+    "n_val_captions": 13280,
+    "n_test_captions": 13290,
+    "n_zero_shot_captions": 29330,
+    "per_class": {
+      "train": {
+        "min": 31,
+        "max": 42,
+        "mean": 41.31,
+        "median": 42.0,
+        "sum": 6197
+      },
+      "val": {
+        "min": 7,
+        "max": 9,
+        "mean": 8.85,
+        "median": 9.0,
+        "sum": 1328
+      },
+      "test": {
+        "min": 6,
+        "max": 9,
+        "mean": 8.86,
+        "median": 9.0,
+        "sum": 1329
+      },
+      "total": {
+        "min": 44,
+        "max": 60,
+        "mean": 59.03,
+        "median": 60.0
+      },
+      "pct_train": {
+        "min": 69.49,
+        "max": 71.43,
+        "mean": 70.0
+      },
+      "pct_val": {
+        "min": 13.56,
+        "max": 16.07,
+        "mean": 15.0
+      },
+      "pct_test": {
+        "min": 13.33,
+        "max": 16.07,
+        "mean": 15.0
+      }
+    },
+    "image_id_intersections": {
+      "train__val": 0,
+      "train__test": 0,
+      "train__zero_shot": 0,
+      "val__test": 0,
+      "val__zero_shot": 0,
+      "test__zero_shot": 0
+    },
+    "all_image_ids_disjoint": true,
+    "caption_split_matches_image": true,
+    "all_images_have_10_captions": true,
+    "classes_missing_in_train": [],
+    "classes_missing_in_val": [],
+    "classes_missing_in_test": []
+  },
+  "duplicate": {
+    "dropped_image_id": 40339,
+    "kept_image_id": 40195,
+    "species_name": "Pigeon_Guillemot",
+    "kept_split": "test",
+    "reason": "Doublon exact de l'image 40195 aux résolutions 64, 128 et 256 ; retiré pour éviter une fuite entre sous-ensembles."
+  },
+  "leakage": {
+    "image_id_intersections": {
+      "train__val": 0,
+      "train__test": 0,
+      "train__zero_shot": 0,
+      "val__test": 0,
+      "val__zero_shot": 0,
+      "test__zero_shot": 0
+    },
+    "all_image_ids_disjoint": true,
+    "class_intersection": 0,
+    "duplicate_removed": true,
+    "text": {
+      "n_unique_texts": 96706,
+      "n_texts_in_multiple_splits": 2413,
+      "pct_texts_in_multiple_splits": 2.5,
+      "n_images_with_multiple_splits": 0,
+      "explanation": "Des descriptions génériques identiques apparaissent dans plusieurs splits ; elles ne sont pas rattachées à la même image et ne constituent donc pas une fuite image ↔ label."
+    }
+  },
+  "images": {
+    "n_images": 11787,
+    "tensor_files": {
+      "imgs_train_val_128x128.pth": {
+        "shape": [
+          8855,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imgs_test_128x128.pth": {
+        "shape": [
+          2933,
+          3,
+          128,
+          128
+        ],
+        "dtype": "torch.uint8"
+      }
+    },
+    "invalid_references": 0,
+    "bad_shape": 0,
+    "bad_dtype": 0,
+    "bad_range": 0,
+    "near_constant_images": 0,
+    "all_black_images": 0,
+    "all_white_images": 0,
+    "brightness_mean": 0.4703,
+    "brightness_std": 0.125,
+    "brightness_min": 0.0608,
+    "brightness_max": 0.9507,
+    "contrast_mean": 0.1981,
+    "contrast_min": 0.0388,
+    "n_exact_duplicate_groups": 0,
+    "n_cross_split_duplicate_groups": 0,
+    "duplicate_groups": []
+  },
+  "normalization": {
+    "dataset_train": {
+      "split_used": "train",
+      "n_images": 6197,
+      "pixel_scale": "0-1",
+      "mean": [
+        0.48422,
+        0.49268,
+        0.422603
+      ],
+      "std": [
+        0.228394,
+        0.223781,
+        0.25857
+      ]
+    }
+  },
+  "text": {
+    "n_captions": 117870,
+    "n_captions_with_unknown": 5133,
+    "n_empty_after_clean": 0,
+    "n_empty_after_tfidf": 2,
+    "words_mean": 15.25,
+    "words_median": 14,
+    "words_min": 1,
+    "words_max": 66,
+    "chars_mean": 79.33,
+    "chars_median": 72,
+    "top_words": {
+      "raw_top": [
+        {
+          "word": "a",
+          "count": 133803
+        },
+        {
+          "word": "and",
+          "count": 123158
+        },
+        {
+          "word": "bird",
+          "count": 87079
+        },
+        {
+          "word": "with",
+          "count": 60462
+        },
+        {
+          "word": "has",
+          "count": 59926
+        },
+        {
+          "word": "black",
+          "count": 58381
+        },
+        {
+          "word": "this",
+          "count": 55716
+        },
+        {
+          "word": "white",
+          "count": 49401
+        },
+        {
+          "word": "brown",
+          "count": 32068
+        },
+        {
+          "word": "is",
+          "count": 30820
+        },
+        {
+          "word": "beak",
+          "count": 27578
+        },
+        {
+          "word": "belly",
+          "count": 25822
+        },
+        {
+          "word": "small",
+          "count": 25279
+        },
+        {
+          "word": "wings",
+          "count": 23565
+        },
+        {
+          "word": "yellow",
+          "count": 22956
+        },
+        {
+          "word": "the",
+          "count": 22624
+        },
+        {
+          "word": "bill",
+          "count": 21818
+        },
+        {
+          "word": "long",
+          "count": 16036
+        },
+        {
+          "word": "breast",
+          "count": 15391
+        },
+        {
+          "word": "grey",
+          "count": 15150
+        },
+        {
+          "word": "that",
+          "count": 14854
+        },
+        {
+          "word": "crown",
+          "count": 14780
+        },
+        {
+          "word": "head",
+          "count": 14441
+        },
+        {
+          "word": "its",
+          "count": 11888
+        },
+        {
+          "word": "are",
+          "count": 10996
+        },
+        {
+          "word": "orange",
+          "count": 10878
+        },
+        {
+          "word": "red",
+          "count": 10636
+        },
+        {
+          "word": "short",
+          "count": 10532
+        },
+        {
+          "word": "on",
+          "count": 10420
+        },
+        {
+          "word": "body",
+          "count": 10145
+        }
+      ],
+      "content_top": [
+        {
+          "word": "bird",
+          "count": 87079
+        },
+        {
+          "word": "black",
+          "count": 58381
+        },
+        {
+          "word": "white",
+          "count": 49401
+        },
+        {
+          "word": "brown",
+          "count": 32068
+        },
+        {
+          "word": "beak",
+          "count": 27578
+        },
+        {
+          "word": "belly",
+          "count": 25822
+        },
+        {
+          "word": "small",
+          "count": 25279
+        },
+        {
+          "word": "wings",
+          "count": 23565
+        },
+        {
+          "word": "yellow",
+          "count": 22956
+        },
+        {
+          "word": "long",
+          "count": 16036
+        },
+        {
+          "word": "breast",
+          "count": 15391
+        },
+        {
+          "word": "grey",
+          "count": 15150
+        },
+        {
+          "word": "crown",
+          "count": 14780
+        },
+        {
+          "word": "head",
+          "count": 14441
+        },
+        {
+          "word": "orange",
+          "count": 10878
+        },
+        {
+          "word": "red",
+          "count": 10636
+        },
+        {
+          "word": "short",
+          "count": 10532
+        },
+        {
+          "word": "body",
+          "count": 10145
+        },
+        {
+          "word": "gray",
+          "count": 9865
+        },
+        {
+          "word": "feathers",
+          "count": 8008
+        },
+        {
+          "word": "throat",
+          "count": 7177
+        },
+        {
+          "word": "blue",
+          "count": 7113
+        },
+        {
+          "word": "large",
+          "count": 6524
+        },
+        {
+          "word": "pointed",
+          "count": 6364
+        },
+        {
+          "word": "tail",
+          "count": 6303
+        },
+        {
+          "word": "green",
+          "count": 5818
+        },
+        {
+          "word": "color",
+          "count": 5656
+        },
+        {
+          "word": "pointy",
+          "count": 5530
+        },
+        {
+          "word": "feet",
+          "count": 5443
+        },
+        {
+          "word": "dark",
+          "count": 5103
+        }
+      ]
+    }
+  },
+  "tfidf": {
+    "fit_split": "train uniquement",
+    "params": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "max_features": 30000,
+      "sublinear_tf": true
+    },
+    "n_train_texts": 61970,
+    "vocabulary_size": 15073,
+    "matrix_shape": [
+      117870,
+      15073
+    ],
+    "n_nonzero": 1593341,
+    "density_pct": 0.0897,
+    "n_empty_rows": 2,
+    "top_terms": [
+      {
+        "term": "black",
+        "mean_tfidf": 0.057924
+      },
+      {
+        "term": "white",
+        "mean_tfidf": 0.053269
+      },
+      {
+        "term": "brown",
+        "mean_tfidf": 0.0428
+      },
+      {
+        "term": "wings",
+        "mean_tfidf": 0.040537
+      },
+      {
+        "term": "belly",
+        "mean_tfidf": 0.040219
+      },
+      {
+        "term": "beak",
+        "mean_tfidf": 0.038557
+      },
+      {
+        "term": "yellow",
+        "mean_tfidf": 0.035021
+      },
+      {
+        "term": "small",
+        "mean_tfidf": 0.032789
+      },
+      {
+        "term": "bird wings",
+        "mean_tfidf": 0.030442
+      },
+      {
+        "term": "long",
+        "mean_tfidf": 0.027984
+      },
+      {
+        "term": "grey",
+        "mean_tfidf": 0.02696
+      },
+      {
+        "term": "crown",
+        "mean_tfidf": 0.025359
+      },
+      {
+        "term": "white belly",
+        "mean_tfidf": 0.025081
+      },
+      {
+        "term": "breast",
+        "mean_tfidf": 0.024528
+      },
+      {
+        "term": "bird white",
+        "mean_tfidf": 0.02379
+      },
+      {
+        "term": "bird black",
+        "mean_tfidf": 0.023427
+      },
+      {
+        "term": "short",
+        "mean_tfidf": 0.022185
+      },
+      {
+        "term": "head",
+        "mean_tfidf": 0.021703
+      },
+      {
+        "term": "orange",
+        "mean_tfidf": 0.01882
+      },
+      {
+        "term": "wings black",
+        "mean_tfidf": 0.018406
+      },
+      {
+        "term": "red",
+        "mean_tfidf": 0.018374
+      },
+      {
+        "term": "gray",
+        "mean_tfidf": 0.018116
+      },
+      {
+        "term": "black white",
+        "mean_tfidf": 0.018104
+      },
+      {
+        "term": "small bird",
+        "mean_tfidf": 0.017209
+      },
+      {
+        "term": "body",
+        "mean_tfidf": 0.01701
+      },
+      {
+        "term": "bird brown",
+        "mean_tfidf": 0.016906
+      },
+      {
+        "term": "pointy",
+        "mean_tfidf": 0.015642
+      },
+      {
+        "term": "brown white",
+        "mean_tfidf": 0.014898
+      },
+      {
+        "term": "bird yellow",
+        "mean_tfidf": 0.014406
+      },
+      {
+        "term": "feathers",
+        "mean_tfidf": 0.014227
+      }
+    ],
+    "image_level": {
+      "method": "moyenne des 10 vecteurs TF-IDF de l'image, puis normalisation L2",
+      "matrix_shape": [
+        11787,
+        15073
+      ],
+      "n_nonzero": 1044033,
+      "density_pct": 0.5876,
+      "n_empty_rows": 0
+    },
+    "splits": {
+      "train": {
+        "n_captions": 61970,
+        "n_images": 6197,
+        "caption_matrix_shape": [
+          61970,
+          15073
+        ],
+        "image_matrix_shape": [
+          6197,
+          15073
+        ]
+      },
+      "val": {
+        "n_captions": 13280,
+        "n_images": 1328,
+        "caption_matrix_shape": [
+          13280,
+          15073
+        ],
+        "image_matrix_shape": [
+          1328,
+          15073
+        ]
+      },
+      "test": {
+        "n_captions": 13290,
+        "n_images": 1329,
+        "caption_matrix_shape": [
+          13290,
+          15073
+        ],
+        "image_matrix_shape": [
+          1329,
+          15073
+        ]
+      },
+      "zero_shot": {
+        "n_captions": 29330,
+        "n_images": 2933,
+        "caption_matrix_shape": [
+          29330,
+          15073
+        ],
+        "image_matrix_shape": [
+          2933,
+          15073
+        ]
+      }
+    },
+    "n_empty_tfidf_texts": 2,
+    "vocabulary_source": "descriptions du split train uniquement",
+    "vectorizer_file": "caption_tfidf_vectorizer.joblib"
+  },
+  "glove": {
+    "max_len": 32,
+    "source": "metadata.pth → img_id_to_encoded_caps",
+    "special_tokens_removed": [
+      0,
+      1747,
+      1748,
+      1749
+    ],
+    "padding_id": 0,
+    "length_mean": 16.973,
+    "length_median": 15,
+    "length_p95": 28.0,
+    "length_max_original": 84,
+    "length_max_after_padding": 32,
+    "coverage_at_max_len_pct": 98.07,
+    "truncation_rate_pct": 1.93,
+    "n_captions_truncated": 2273,
+    "n_unknown_tokens_removed": 5961,
+    "n_zero_length_captions": 0,
+    "files": {
+      "caption_token_ids": "caption_token_ids.npy (N_captions × max_len, int32)",
+      "caption_lengths": "caption_lengths.npy (N_captions, longueurs après troncature)",
+      "caption_lengths_original": "caption_lengths_original.npy (N_captions, avant troncature)",
+      "caption_glove_mean": "caption_glove_mean.npy (N_captions × 50)",
+      "image_glove_mean": "image_glove_mean.npy (N_images × 50)",
+      "glove_embeddings": "glove_embeddings.npy (1750 × 50)",
+      "vocabulary": "glove_vocabulary.json"
+    },
+    "shape": [
+      1750,
+      50
+    ]
+  },
+  "repetition": {
+    "scope": "toutes les descriptions (150 classes supervisées + 50 classes zero-shot)",
+    "n_unique_descriptions": 96706,
+    "n_repeated_across_species": 2762,
+    "n_repeated_across_splits": 2413,
+    "max_species_for_one_description": 124,
+    "max_occurrences_for_one_description": 1149,
+    "top_by_species": {
+      "description": "this bird has a speckled belly and breast with a short pointy bill .",
+      "n_species": 124,
+      "n_occurrences": 579,
+      "n_images": 579
+    },
+    "top_by_occurrences": {
+      "description": "this bird has wings that are brown and has a white belly",
+      "n_species": 108,
+      "n_occurrences": 1149,
+      "n_images": 970
+    },
+    "train_val_only": {
+      "n_unique_descriptions": 73308,
+      "n_repeated_across_species": 1965,
+      "max_species_for_one_description": 93,
+      "max_occurrences_for_one_description": 862,
+      "top_by_species": {
+        "description": "this bird has a speckled belly and breast with a short pointy bill .",
+        "n_species": 93,
+        "n_occurrences": 454,
+        "n_images": 454
+      },
+      "top_by_occurrences": {
+        "description": "this bird has wings that are brown and has a white belly",
+        "n_species": 76,
+        "n_occurrences": 862,
+        "n_images": 732
+      }
+    },
+    "top": [
+      {
+        "description": "this bird has a speckled belly and breast with a short pointy bill .",
+        "n_occurrences": 579,
+        "n_images": 579,
+        "n_species": 124,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | American_Redstart | American_Three_toed_Woodpecker | Bairds_Sparrow | Bank_Swallow | Barn_Swallow | Bay_breasted_Warbler",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird has wings that are black and has a white belly",
+        "n_occurrences": 848,
+        "n_images": 716,
+        "n_species": 119,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | American_Redstart | American_Three_toed_Woodpecker | Annas_Hummingbird | Bairds_Sparrow | Bank_Swallow | Barn_Swallow",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird has wings that are brown and has a white belly",
+        "n_occurrences": 1149,
+        "n_images": 970,
+        "n_species": 108,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | American_Redstart | Annas_Hummingbird | Bairds_Sparrow | Bank_Swallow | Barn_Swallow | Belted_Kingfisher",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird has wings that are grey and has a white belly",
+        "n_occurrences": 506,
+        "n_images": 434,
+        "n_species": 90,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | American_Three_toed_Woodpecker | Annas_Hummingbird | Artic_Tern | Bank_Swallow | Bay_breasted_Warbler | Belted_Kingfisher",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird is brown with white and has a very short beak .",
+        "n_occurrences": 471,
+        "n_images": 417,
+        "n_species": 80,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | Artic_Tern | Bairds_Sparrow | Bank_Swallow | Bay_breasted_Warbler | Bewicks_Wren | Black_billed_Cuckoo",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird is brown with white and has a long , pointy beak .",
+        "n_occurrences": 336,
+        "n_images": 306,
+        "n_species": 75,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | Bewicks_Wren | Black_and_white_Warbler | Black_billed_Cuckoo | Black_footed_Albatross | Black_throated_Sparrow | Bohemian_Waxwing",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird is black with white and has a long , pointy beak .",
+        "n_occurrences": 333,
+        "n_images": 309,
+        "n_species": 73,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Pipit | American_Three_toed_Woodpecker | Annas_Hummingbird | Bay_breasted_Warbler | Belted_Kingfisher | Bewicks_Wren | Black_Tern",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird is white with black and has a long , pointy beak .",
+        "n_occurrences": 213,
+        "n_images": 199,
+        "n_species": 65,
+        "n_splits": 4,
+        "species_examples": "American_Three_toed_Woodpecker | Artic_Tern | Bank_Swallow | Belted_Kingfisher | Black_Tern | Black_billed_Cuckoo | Black_capped_Vireo | Black_footed_Albatross",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this particular bird has a belly that is white and gray",
+        "n_occurrences": 110,
+        "n_images": 108,
+        "n_species": 65,
+        "n_splits": 4,
+        "species_examples": "American_Pipit | Artic_Tern | Bairds_Sparrow | Bank_Swallow | Belted_Kingfisher | Black_Tern | Black_billed_Cuckoo | Black_footed_Albatross",
+        "split_examples": "test | train | val | zero_shot"
+      },
+      {
+        "description": "this bird has wings that are black and has a yellow belly",
+        "n_occurrences": 417,
+        "n_images": 363,
+        "n_species": 63,
+        "n_splits": 4,
+        "species_examples": "Acadian_Flycatcher | American_Goldfinch | American_Redstart | Baltimore_Oriole | Barn_Swallow | Bay_breasted_Warbler | Black_and_white_Warbler | Black_capped_Vireo",
+        "split_examples": "test | train | val | zero_shot"
+      }
+    ]
+  },
+  "figures": {
+    "split_distribution": "data/reports/figures/eda_split_distribution.png",
+    "images_per_species": "data/reports/figures/eda_images_per_species.png",
+    "class_distribution": "data/reports/figures/eda_class_distribution.png",
+    "caption_lengths": "data/reports/figures/eda_caption_lengths.png",
+    "examples_10_captions": "data/reports/figures/eda_examples_10_captions.png",
+    "top_words": "data/reports/figures/eda_top_words.png",
+    "repeated_captions": "data/reports/figures/eda_repeated_captions.png",
+    "augmentation_preview": "data/reports/figures/eda_augmentation_preview.png",
+    "image_statistics": "data/reports/figures/eda_image_statistics.png"
+  },
+  "examples": {
+    "train": {
+      "image_id": 17057,
+      "image_ref": "imgs_train_val_128x128.pth#445",
+      "species_name": "Cardinal",
+      "label": 10,
+      "split": "train"
+    },
+    "val": {
+      "image_id": 61521,
+      "image_ref": "imgs_train_val_128x128.pth#2480",
+      "species_name": "Blue_Jay",
+      "label": 51,
+      "split": "val"
+    },
+    "test": {
+      "image_id": 137699,
+      "image_ref": "imgs_train_val_128x128.pth#4974",
+      "species_name": "Scarlet_Tanager",
+      "label": 99,
+      "split": "test"
+    }
+  },
+  "caption_examples": [
+    {
+      "caption_id": "17057_0",
+      "image_id": 17057,
+      "species_name": "Cardinal",
+      "split": "train",
+      "description_original": "a small red and black bird with a relatively small head and a large beak ."
+    },
+    {
+      "caption_id": "61521_0",
+      "image_id": 61521,
+      "species_name": "Blue_Jay",
+      "split": "val",
+      "description_original": "a blue bird with a white neck , blue wings , and a short pointed bluish black bill ."
+    },
+    {
+      "caption_id": "137699_0",
+      "image_id": 137699,
+      "species_name": "Scarlet_Tanager",
+      "split": "test",
+      "description_original": "this bird has black wings while the rest of its body is bright red ."
+    }
+  ],
+  "files_table": [
+    [
+      "Table images (CSV)",
+      "`data/processed/dataset_images.csv`"
+    ],
+    [
+      "Table images (Parquet)",
+      "`data/processed/dataset_images.parquet`"
+    ],
+    [
+      "Table descriptions",
+      "`data/processed/dataset_captions.csv`"
+    ],
+    [
+      "Table descriptions (Parquet)",
+      "`data/processed/dataset_captions.parquet`"
+    ],
+    [
+      "Compteurs par classe",
+      "`data/processed/splits/split_counts_by_class.csv`"
+    ],
+    [
+      "Doublon retiré",
+      "`data/processed/splits/dropped_duplicates.csv`"
+    ],
+    [
+      "Mapping des labels",
+      "`data/processed/metadata/class_mapping.csv`"
+    ],
+    [
+      "Encodeur de labels",
+      "`data/processed/metadata/label_encoder.json`"
+    ],
+    [
+      "Configuration Phase 2",
+      "`data/processed/metadata/preprocessing_config.json`"
+    ],
+    [
+      "Configuration images",
+      "`data/processed/images/transform_config.json`"
+    ],
+    [
+      "Statistiques de normalisation",
+      "`data/processed/images/normalization_stats.json`"
+    ],
+    [
+      "Validation images",
+      "`data/processed/images/image_validation.json`"
+    ],
+    [
+      "Séquences GloVe",
+      "`data/processed/text/caption_token_ids.npy`"
+    ],
+    [
+      "Longueurs GloVe (après troncature)",
+      "`data/processed/text/caption_lengths.npy`"
+    ],
+    [
+      "Longueurs GloVe (originales)",
+      "`data/processed/text/caption_lengths_original.npy`"
+    ],
+    [
+      "Embeddings GloVe",
+      "`data/processed/text/glove_embeddings.npy`"
+    ],
+    [
+      "Moyennes GloVe par description",
+      "`data/processed/text/caption_glove_mean.npy`"
+    ],
+    [
+      "Moyennes GloVe par image",
+      "`data/processed/text/image_glove_mean.npy`"
+    ],
+    [
+      "Vocabulaire GloVe",
+      "`data/processed/text/glove_vocabulary.json`"
+    ],
+    [
+      "Configuration GloVe",
+      "`data/processed/text/glove_config.json`"
+    ],
+    [
+      "Vectoriseur TF-IDF",
+      "`data/processed/text/caption_tfidf_vectorizer.joblib`"
+    ],
+    [
+      "Matrice TF-IDF descriptions",
+      "`data/processed/text/caption_tfidf_matrix.npz`"
+    ],
+    [
+      "Matrice TF-IDF images",
+      "`data/processed/text/image_tfidf_matrix.npz`"
+    ],
+    [
+      "Configuration TF-IDF",
+      "`data/processed/text/tfidf_config.json`"
+    ],
+    [
+      "Descriptions répétées",
+      "`data/reports/repeated_captions.csv`"
+    ],
+    [
+      "Résumé JSON",
+      "`data/reports/preprocessing_summary.json`"
+    ],
+    [
+      "Rapport Phase 2",
+      "`data/reports/02_preprocessing_eda_report.md`"
+    ],
+    [
+      "Splits images (4)",
+      "`data/processed/splits/{train,val,test,zero_shot}_images.csv`"
+    ],
+    [
+      "Splits descriptions (4)",
+      "`data/processed/splits/{train,val,test,zero_shot}_captions.csv`"
+    ],
+    [
+      "Index NumPy des splits",
+      "`data/processed/splits/{train,val,test,zero_shot}_{image_ids,image_rows,caption_rows}.npy`"
+    ],
+    [
+      "Matrices TF-IDF par split",
+      "`data/processed/text/{caption,image}_tfidf_{train,val,test,zero_shot}.npz`"
+    ],
+    [
+      "Statistiques photométriques",
+      "`data/processed/images/image_{brightness,contrast}.npy`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_split_distribution.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_images_per_species.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_class_distribution.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_caption_lengths.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_examples_10_captions.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_top_words.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_repeated_captions.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_augmentation_preview.png`"
+    ],
+    [
+      "Figure EDA",
+      "`data/reports/figures/eda_image_statistics.png`"
+    ]
+  ]
+}

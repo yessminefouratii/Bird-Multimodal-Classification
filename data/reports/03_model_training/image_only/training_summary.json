@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "timestamp": "2026-12-05 22:45:27",
+  "stage": "all",
+  "global_best_val_macro_f1": 0.4441085742719668,
+  "best_checkpoint_stage": "finetune",
+  "best_checkpoint_epoch": 14,
+  "warmup_epochs_completed": 5,
+  "finetune_epochs_completed": 15,
+  "checkpoints": {
+    "best": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\best.pt",
+    "last": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\last.pt",
+    "warmup_best": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\warmup_best.pt",
+    "finetune_best": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\finetune_best.pt"
+  },
+  "histories": {
+    "warmup": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\history_warmup.csv",
+    "finetune": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\history_finetune.csv"
+  },
+  "test_evaluated": false,
+  "note": "Le Test interne n'est pas évalué par ce script. Utilisez evaluate_image_only.py --confirm-test."
+}

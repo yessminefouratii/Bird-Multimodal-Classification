@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files - keep structure but exclude large files
+data/raw/*
+data/processed/*.pth
+data/processed/*.npz
+data/processed/*.npy
+data/processed/*.joblib
+data/processed/splits/*.npy
+data/processed/text/*.npy
+data/processed/text/*.npz
+data/processed/text/*.joblib
+data/processed/phase4/features/*.npy
+data/phase5_zero_shot/cache/*.npy
+data/phase5_zero_shot/cache/*.pt
+
+# Keep important metadata and config files
+!data/processed/*.json
+!data/processed/*.csv
+!data/processed/metadata/
+!data/processed/splits/*.csv
+!data/reports/
+
+# Models - exclude trained weights but keep architecture
+models/*
+!models/.gitkeep
+!models/*/config.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Archive folder (not part of the project)
+../ archive*
+
+# Large CSV files and compressed archives
+data/reports/figures.zip

@@ -1,0 +1,337 @@
+{
+  "step": "zero_shot_classification",
+  "created_at_utc": "2026-12-08T16:24:33Z",
+  "protocol": "Predictions frozen before reading any Unseen label.",
+  "labels_read": false,
+  "ground_truth_used": false,
+  "score": "cosine similarity (dot product of L2-normalized embeddings)",
+  "softmax_applied": false,
+  "classes_order": [
+    {
+      "target": 0,
+      "species_id": 0,
+      "species_name": "Black_footed_Albatross"
+    },
+    {
+      "target": 1,
+      "species_id": 3,
+      "species_name": "Groove_billed_Ani"
+    },
+    {
+      "target": 2,
+      "species_id": 5,
+      "species_name": "Least_Auklet"
+    },
+    {
+      "target": 3,
+      "species_id": 7,
+      "species_name": "Rhinoceros_Auklet"
+    },
+    {
+      "target": 4,
+      "species_id": 8,
+      "species_name": "Brewers_Blackbird"
+    },
+    {
+      "target": 5,
+      "species_id": 13,
+      "species_name": "Indigo_Bunting"
+    },
+    {
+      "target": 6,
+      "species_id": 22,
+      "species_name": "Brandts_Cormorant"
+    },
+    {
+      "target": 7,
+      "species_id": 28,
+      "species_name": "American_Crow"
+    },
+    {
+      "target": 8,
+      "species_id": 30,
+      "species_name": "Black_billed_Cuckoo"
+    },
+    {
+      "target": 9,
+      "species_id": 32,
+      "species_name": "Yellow_billed_Cuckoo"
+    },
+    {
+      "target": 10,
+      "species_id": 33,
+      "species_name": "Gray_crowned_Rosy_Finch"
+    },
+    {
+      "target": 11,
+      "species_id": 34,
+      "species_name": "Purple_Finch"
+    },
+    {
+      "target": 12,
+      "species_id": 35,
+      "species_name": "Northern_Flicker"
+    },
+    {
+      "target": 13,
+      "species_id": 36,
+      "species_name": "Acadian_Flycatcher"
+    },
+    {
+      "target": 14,
+      "species_id": 37,
+      "species_name": "Great_Crested_Flycatcher"
+    },
+    {
+      "target": 15,
+      "species_id": 42,
+      "species_name": "Yellow_bellied_Flycatcher"
+    },
+    {
+      "target": 16,
+      "species_id": 48,
+      "species_name": "Boat_tailed_Grackle"
+    },
+    {
+      "target": 17,
+      "species_id": 50,
+      "species_name": "Horned_Grebe"
+    },
+    {
+      "target": 18,
+      "species_id": 52,
+      "species_name": "Western_Grebe"
+    },
+    {
+      "target": 19,
+      "species_id": 65,
+      "species_name": "Western_Gull"
+    },
+    {
+      "target": 20,
+      "species_id": 71,
+      "species_name": "Pomarine_Jaeger"
+    },
+    {
+      "target": 21,
+      "species_id": 78,
+      "species_name": "Belted_Kingfisher"
+    },
+    {
+      "target": 22,
+      "species_id": 82,
+      "species_name": "White_breasted_Kingfisher"
+    },
+    {
+      "target": 23,
+      "species_id": 83,
+      "species_name": "Red_legged_Kittiwake"
+    },
+    {
+      "target": 24,
+      "species_id": 85,
+      "species_name": "Pacific_Loon"
+    },
+    {
+      "target": 25,
+      "species_id": 90,
+      "species_name": "Mockingbird"
+    },
+    {
+      "target": 26,
+      "species_id": 94,
+      "species_name": "Baltimore_Oriole"
+    },
+    {
+      "target": 27,
+      "species_id": 95,
+      "species_name": "Hooded_Oriole"
+    },
+    {
+      "target": 28,
+      "species_id": 97,
+      "species_name": "Scotts_Oriole"
+    },
+    {
+      "target": 29,
+      "species_id": 100,
+      "species_name": "White_Pelican"
+    },
+    {
+      "target": 30,
+      "species_id": 101,
+      "species_name": "Western_Wood_Pewee"
+    },
+    {
+      "target": 31,
+      "species_id": 102,
+      "species_name": "Sayornis"
+    },
+    {
+      "target": 32,
+      "species_id": 111,
+      "species_name": "Great_Grey_Shrike"
+    },
+    {
+      "target": 33,
+      "species_id": 113,
+      "species_name": "Black_throated_Sparrow"
+    },
+    {
+      "target": 34,
+      "species_id": 118,
+      "species_name": "Field_Sparrow"
+    },
+    {
+      "target": 35,
+      "species_id": 120,
+      "species_name": "Grasshopper_Sparrow"
+    },
+    {
+      "target": 36,
+      "species_id": 129,
+      "species_name": "Tree_Sparrow"
+    },
+    {
+      "target": 37,
+      "species_id": 134,
+      "species_name": "Bank_Swallow"
+    },
+    {
+      "target": 38,
+      "species_id": 137,
+      "species_name": "Tree_Swallow"
+    },
+    {
+      "target": 39,
+      "species_id": 146,
+      "species_name": "Least_Tern"
+    },
+    {
+      "target": 40,
+      "species_id": 155,
+      "species_name": "White_eyed_Vireo"
+    },
+    {
+      "target": 41,
+      "species_id": 162,
+      "species_name": "Cape_May_Warbler"
+    },
+    {
+      "target": 42,
+      "species_id": 164,
+      "species_name": "Chestnut_sided_Warbler"
+    },
+    {
+      "target": 43,
+      "species_id": 165,
+      "species_name": "Golden_winged_Warbler"
+    },
+    {
+      "target": 44,
+      "species_id": 179,
+      "species_name": "Wilsons_Warbler"
+    },
+    {
+      "target": 45,
+      "species_id": 182,
+      "species_name": "Northern_Waterthrush"
+    },
+    {
+      "target": 46,
+      "species_id": 184,
+      "species_name": "Bohemian_Waxwing"
+    },
+    {
+      "target": 47,
+      "species_id": 185,
+      "species_name": "Cedar_Waxwing"
+    },
+    {
+      "target": 48,
+      "species_id": 186,
+      "species_name": "American_Three_toed_Woodpecker"
+    },
+    {
+      "target": 49,
+      "species_id": 196,
+      "species_name": "Marsh_Wren"
+    }
+  ],
+  "inputs": {
+    "image_embeddings": {
+      "path": "data/phase5_zero_shot/cache/clip_image_embeddings_256.npy",
+      "size_bytes": 6006912,
+      "mtime_utc": "2026-12-08T16:24:03Z",
+      "sha256": "6661a063dafaf9027812a0552a27880cda81803dbc2e8d874a69598575dc4519"
+    },
+    "zs1_prototypes": {
+      "path": "data/phase5_zero_shot/cache/clip_text_zs1.npy",
+      "size_bytes": 102528,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "ab8bdd35b848dd80ab6559d7d6fcd64a41c7cf95b3d515b394a2dfa27ee8bd1b"
+    },
+    "zs2_prototypes": {
+      "path": "data/phase5_zero_shot/cache/clip_text_zs2.npy",
+      "size_bytes": 102528,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "47d09b5bb5532331c37ce78763c8ef80603acb47c28a62691cc304ae78628e2e"
+    },
+    "classes": {
+      "path": "data/phase5_zero_shot/cache/unseen_classes.csv",
+      "size_bytes": 2138,
+      "mtime_utc": "2026-12-08T16:19:41Z",
+      "sha256": "62250c5357aad4823b6e2a8b445a8d100e08dc25110bd8737d040fd5395af872"
+    }
+  },
+  "variants": {
+    "zs1": {
+      "variant": "zs1",
+      "n_images": 2933,
+      "n_classes": 50,
+      "scores": {
+        "path": "data/phase5_zero_shot/predictions/scores_zs1.npy",
+        "size_bytes": 586728,
+        "mtime_utc": "2026-12-08T16:24:33Z",
+        "sha256": "b335adcfbcc924e16f548d7237984292ed56da78d38e44225c212587f86e7552"
+      },
+      "predictions": {
+        "path": "data/phase5_zero_shot/predictions/predictions_zs1_label_free.csv",
+        "size_bytes": 478627,
+        "mtime_utc": "2026-12-08T16:24:33Z",
+        "sha256": "c2498707b137f3d41a9f4e4bae49d75acada823aacd0c930f6b96e45bd550ccb"
+      },
+      "score_min": 0.014945633709430695,
+      "score_max": 0.39943429827690125,
+      "score_mean": 0.21993041038513184,
+      "top1_cosine_mean": 0.3351273834705353,
+      "top1_cosine_min": 0.24555909633636475,
+      "top1_cosine_max": 0.39943429827690125
+    },
+    "zs2": {
+      "variant": "zs2",
+      "n_images": 2933,
+      "n_classes": 50,
+      "scores": {
+        "path": "data/phase5_zero_shot/predictions/scores_zs2.npy",
+        "size_bytes": 586728,
+        "mtime_utc": "2026-12-08T16:24:33Z",
+        "sha256": "d5ea366c8768ec40c94e3225c49006bcd0ee03433e8d617cfb3617c60f6672c8"
+      },
+      "predictions": {
+        "path": "data/phase5_zero_shot/predictions/predictions_zs2_label_free.csv",
+        "size_bytes": 472235,
+        "mtime_utc": "2026-12-08T16:24:33Z",
+        "sha256": "20f4253ea12a8f10f1241293dd91367243c405d91dd582b1849225d65b3a5033"
+      },
+      "score_min": 0.024298083037137985,
+      "score_max": 0.4038994610309601,
+      "score_mean": 0.2279750555753708,
+      "top1_cosine_mean": 0.342538446187973,
+      "top1_cosine_min": 0.25414514541625977,
+      "top1_cosine_max": 0.4038994610309601
+    }
+  },
+  "n_images_expected": 2933,
+  "n_classes_expected": 50
+}

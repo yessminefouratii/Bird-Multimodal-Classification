@@ -1,0 +1,370 @@
+{
+  "model": "image_only",
+  "checkpoint": {
+    "path": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\models\\phase3\\image_only\\best.pt",
+    "stage": "finetune",
+    "epoch": 14,
+    "global_epoch": 19,
+    "best_val_macro_f1": 0.4441085742719668
+  },
+  "validation_best_f1_macro": 0.4441085742719668,
+  "test": {
+    "n": 1329,
+    "accuracy": 0.4469525959367946,
+    "precision_macro": 0.489439690798824,
+    "recall_macro": 0.44800264550264546,
+    "f1_macro": 0.4440453319045088,
+    "f1_weighted": 0.4433687150089626,
+    "top3_accuracy": 0.6471030850263356,
+    "top5_accuracy": 0.7268623024830699,
+    "loss_ce": 2.218021792159931
+  },
+  "warmup_best_f1_macro": 0.2737235596539717,
+  "finetune_best_f1_macro": 0.4441085742719668,
+  "finetune_gain": 0.1703850146179951,
+  "best_species": [
+    {
+      "species": "Eared_Grebe",
+      "precision": 1.0,
+      "recall": 0.888889,
+      "f1": 0.941176,
+      "support": 9
+    },
+    {
+      "species": "Rose_breasted_Grosbeak",
+      "precision": 1.0,
+      "recall": 0.888889,
+      "f1": 0.941176,
+      "support": 9
+    },
+    {
+      "species": "Hooded_Merganser",
+      "precision": 0.888889,
+      "recall": 0.888889,
+      "f1": 0.888889,
+      "support": 9
+    },
+    {
+      "species": "Pied_Kingfisher",
+      "precision": 0.8,
+      "recall": 0.888889,
+      "f1": 0.842105,
+      "support": 9
+    },
+    {
+      "species": "Red_breasted_Merganser",
+      "precision": 0.8,
+      "recall": 0.888889,
+      "f1": 0.842105,
+      "support": 9
+    },
+    {
+      "species": "Frigatebird",
+      "precision": 0.875,
+      "recall": 0.777778,
+      "f1": 0.823529,
+      "support": 9
+    },
+    {
+      "species": "Horned_Lark",
+      "precision": 0.875,
+      "recall": 0.777778,
+      "f1": 0.823529,
+      "support": 9
+    },
+    {
+      "species": "Red_bellied_Woodpecker",
+      "precision": 0.875,
+      "recall": 0.777778,
+      "f1": 0.823529,
+      "support": 9
+    },
+    {
+      "species": "Downy_Woodpecker",
+      "precision": 0.875,
+      "recall": 0.777778,
+      "f1": 0.823529,
+      "support": 9
+    },
+    {
+      "species": "Brown_Creeper",
+      "precision": 1.0,
+      "recall": 0.666667,
+      "f1": 0.8,
+      "support": 9
+    }
+  ],
+  "worst_species": [
+    {
+      "species": "Shiny_Cowbird",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9
+    },
+    {
+      "species": "Fish_Crow",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9
+    },
+    {
+      "species": "California_Gull",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9
+    },
+    {
+      "species": "House_Sparrow",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9
+    },
+    {
+      "species": "Orange_crowned_Warbler",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 9
+    },
+    {
+      "species": "Least_Flycatcher",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8
+    },
+    {
+      "species": "Blue_Grosbeak",
+      "precision": 0.166667,
+      "recall": 0.111111,
+      "f1": 0.133333,
+      "support": 9
+    },
+    {
+      "species": "Philadelphia_Vireo",
+      "precision": 0.166667,
+      "recall": 0.111111,
+      "f1": 0.133333,
+      "support": 9
+    },
+    {
+      "species": "Louisiana_Waterthrush",
+      "precision": 0.166667,
+      "recall": 0.111111,
+      "f1": 0.133333,
+      "support": 9
+    },
+    {
+      "species": "Tennessee_Warbler",
+      "precision": 0.2,
+      "recall": 0.111111,
+      "f1": 0.142857,
+      "support": 9
+    }
+  ],
+  "top_confused_pairs": [
+    {
+      "true_label": 103,
+      "true_species": "Caspian_Tern",
+      "predicted_label": 105,
+      "predicted_species": "Elegant_Tern",
+      "count": 5,
+      "true_support": 9,
+      "rate_within_species": 0.555556
+    },
+    {
+      "true_label": 39,
+      "true_species": "California_Gull",
+      "predicted_label": 44,
+      "predicted_species": "Ring_billed_Gull",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 74,
+      "true_species": "Common_Raven",
+      "predicted_label": 75,
+      "predicted_species": "White_necked_Raven",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 21,
+      "true_species": "Fish_Crow",
+      "predicted_label": 74,
+      "predicted_species": "Common_Raven",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 40,
+      "true_species": "Glaucous_winged_Gull",
+      "predicted_label": 39,
+      "predicted_species": "California_Gull",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 146,
+      "true_species": "House_Wren",
+      "predicted_label": 148,
+      "predicted_species": "Winter_Wren",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 123,
+      "true_species": "Kentucky_Warbler",
+      "predicted_label": 149,
+      "predicted_species": "Common_Yellowthroat",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 0,
+      "true_species": "Laysan_Albatross",
+      "predicted_label": 50,
+      "predicted_species": "Long_tailed_Jaeger",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 3,
+      "true_species": "Parakeet_Auklet",
+      "predicted_label": 2,
+      "predicted_species": "Crested_Auklet",
+      "count": 3,
+      "true_support": 8,
+      "rate_within_species": 0.375
+    },
+    {
+      "true_label": 17,
+      "true_species": "Pelagic_Cormorant",
+      "predicted_label": 16,
+      "predicted_species": "Red_faced_Cormorant",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 33,
+      "true_species": "Pied_billed_Grebe",
+      "predicted_label": 29,
+      "predicted_species": "Gadwall",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 47,
+      "true_species": "Ruby_throated_Hummingbird",
+      "predicted_label": 46,
+      "predicted_species": "Annas_Hummingbird",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 48,
+      "true_species": "Rufous_Hummingbird",
+      "predicted_label": 47,
+      "predicted_species": "Ruby_throated_Hummingbird",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 26,
+      "true_species": "Vermilion_Flycatcher",
+      "predicted_label": 10,
+      "predicted_species": "Cardinal",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 93,
+      "true_species": "Vesper_Sparrow",
+      "predicted_label": 109,
+      "predicted_species": "Sage_Thrasher",
+      "count": 3,
+      "true_support": 9,
+      "rate_within_species": 0.333333
+    },
+    {
+      "true_label": 30,
+      "true_species": "American_Goldfinch",
+      "predicted_label": 35,
+      "predicted_species": "Evening_Grosbeak",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.222222
+    },
+    {
+      "true_label": 46,
+      "true_species": "Annas_Hummingbird",
+      "predicted_label": 47,
+      "predicted_species": "Ruby_throated_Hummingbird",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.222222
+    },
+    {
+      "true_label": 101,
+      "true_species": "Artic_Tern",
+      "predicted_label": 104,
+      "predicted_species": "Common_Tern",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.222222
+    },
+    {
+      "true_label": 143,
+      "true_species": "Bewicks_Wren",
+      "predicted_label": 146,
+      "predicted_species": "House_Wren",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.222222
+    },
+    {
+      "true_label": 51,
+      "true_species": "Blue_Jay",
+      "predicted_label": 96,
+      "predicted_species": "Cape_Glossy_Starling",
+      "count": 2,
+      "true_support": 9,
+      "rate_within_species": 0.222222
+    }
+  ],
+  "counts": {
+    "species_f1_ge_090": 2,
+    "species_f1_ge_075": 15,
+    "species_f1_ge_050": 60,
+    "species_f1_zero": 6
+  },
+  "generated_at": "2026-12-05 22:49:53",
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 6,
+    "cpu_count": 12,
+    "device": "cpu",
+    "torchvision": "0.29.2+cpu",
+    "ram_total_gb": 14.88,
+    "ram_available_gb": 1.74
+  },
+  "report": "C:\\Users\\21624\\Downloads\\projetmultimodal\\bird_multimodal_project\\data\\reports\\03_model_training\\image_only\\03_image_only_report.md"
+}

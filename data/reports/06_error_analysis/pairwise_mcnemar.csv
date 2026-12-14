@@ -1,0 +1,4 @@
+model_a,model_b,both_correct,a_only_correct,b_only_correct,discordant,p_value
+Image-only,Text-only E2,465,129,448,577,3.25996e-42
+Fusion F2,Image-only,524,426,70,496,2.83181e-63
+Fusion F2,Text-only E2,836,114,77,191,0.00901393

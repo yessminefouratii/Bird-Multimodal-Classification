@@ -1,0 +1,77 @@
+{
+  "n_files": 18,
+  "files": {
+    "bootstrap_ci_test.json": {
+      "size_bytes": 832,
+      "sha256": "654e6864669a91ee8dd329e7cada580f494ce231d271b5e4a114145b99f1219f"
+    },
+    "classification_report_test.csv": {
+      "size_bytes": 8207,
+      "sha256": "2bb2af6e11d731c2f26907f3c3c047c5643cc9f9cca5363883b5985bd3456d69"
+    },
+    "confusion_matrix_test.csv": {
+      "size_bytes": 48622,
+      "sha256": "4d071ab7008c2dc3bc2c393394aa681a47e104950f1580e42a74c8fc142665a3"
+    },
+    "confusion_matrix_test_normalized.csv": {
+      "size_bytes": 206122,
+      "sha256": "3a61b8815f04482b1c4ab5136a7c540f0a98cfe81ca798882f59538ab19b3dde"
+    },
+    "final_test_report.md": {
+      "size_bytes": 12430,
+      "sha256": "8903fea4d130792bef159437bf6ec3b30621b90b59d1e1756862d008e1e4dbe1"
+    },
+    "input_manifest.json": {
+      "size_bytes": 5634,
+      "sha256": "767f53d0ac4a0e149a7a3bf5008de9569dc3b7039a97836fd6b0918385888be1"
+    },
+    "metrics.json": {
+      "size_bytes": 17982,
+      "sha256": "c8047ade39d668d2acd9263675f9c78deae48969e3371431ec4f94f2c1e87d1e"
+    },
+    "metrics_summary.csv": {
+      "size_bytes": 1318,
+      "sha256": "709807760a47280925202620cdf189233c8401d24655dd982c44151cf327ffd1"
+    },
+    "per_class_extremes_test.json": {
+      "size_bytes": 1797,
+      "sha256": "51d895ac5fa46a41971bdb9062e5aa414ea9658ff99c4ecf4f3f9889c1554d8d"
+    },
+    "per_species_report_test.csv": {
+      "size_bytes": 7498,
+      "sha256": "ce84835ec01d9c8b0d5e4a275af60ba1c1687b8596e1e132b9dbfb8279bf65ee"
+    },
+    "predictions_test.csv": {
+      "size_bytes": 144831,
+      "sha256": "4c8ac5fec2871cb0ae281e2ae9c3ba45c5a968012fe09136b2c745b67bf892ca"
+    },
+    "preserved_artifacts_manifest.json": {
+      "size_bytes": 49005,
+      "sha256": "83d64a8c55ce1e9ce7dec05003e4c41c98a9daa9ecf4780378778c202f2c6167"
+    },
+    "probabilities_test.csv": {
+      "size_bytes": 2205360,
+      "sha256": "2fd1f5f34c10a306386d6806eae415c8f5654f22692b9e7ddd81295c988e2145"
+    },
+    "probabilities_test.npy": {
+      "size_bytes": 797528,
+      "sha256": "7c89f049123c33db0506ac21f5acae8d69d8d27532af5a7a873af0b8949ad5b6"
+    },
+    "run_manifest.json": {
+      "size_bytes": 2438,
+      "sha256": "28225a64b660e2a2f976eddd043d0c4c3cbfde0fdd8dbc509313334f385fa57d"
+    },
+    "top_confused_pairs_test.csv": {
+      "size_bytes": 1099,
+      "sha256": "413f64cbae1e27b2efaa1e5e6591d1be1b8e429f4b2d4d212e4e32087e968e5a"
+    },
+    "validation_vs_test.csv": {
+      "size_bytes": 2355,
+      "sha256": "b78e6f197a814ec8e8603db110a56c17638469bf7598deecaa4b47ff5ed7285f"
+    },
+    "verification.json": {
+      "size_bytes": 31203,
+      "sha256": "fb7ebbdf987aa2d86baa6ab9ab8041edc8145376bf57c0b24a0221ad21e3a9a9"
+    }
+  }
+}
